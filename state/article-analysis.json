@@ -213,7 +213,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442518",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "d65bb9731681d063527994c01e44fa17faf2a7c4d904d453b9199b9cd4db5e48",
-      "body_fetched_at": "2026-11-18T04:26:23.952185+00:00",
+      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-06T07:57:51.808337+00:00",
@@ -1473,7 +1473,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4444404",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "108282bdcd194a6edc23cc976b7246c0b6393adbe9915555368802be987205e0",
-      "body_fetched_at": "2026-11-18T04:26:23.952185+00:00",
+      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-13T09:04:05.070773+00:00",
@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-11-28T02:45:02.416412+00:00",
+      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -1770,7 +1770,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445702",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-11-26T08:23:30.358054+00:00",
+      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
@@ -2541,7 +2541,7 @@
     },
     "issue-a7a9b220314dfbd5acef": {
       "metadata_fingerprint": "1d5daa6ffcd84c518fe16f5981662c7a7194760b0882b28347a6f78ae4986c06",
-      "checked_at": "2026-11-18T04:26:23.952185+00:00",
+      "checked_at": "2026-11-29T09:50:46.505656+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2649,7 +2649,7 @@
     },
     "issue-9afe8a3580c201c9f1bf": {
       "metadata_fingerprint": "7e788150d6359a1bcddb31d2fdc25a7b627512bb7668103deb23796ed5799c8f",
-      "checked_at": "2026-11-18T04:26:23.952185+00:00",
+      "checked_at": "2026-11-29T09:50:46.505656+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2675,7 +2675,7 @@
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-11-28T02:45:02.416412+00:00",
+      "checked_at": "2026-11-29T09:50:46.505656+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2687,7 +2687,7 @@
     },
     "issue-5c71332f8908ccf9855f": {
       "metadata_fingerprint": "57fd1f94d4584c844e199c4686c28e0bfdb2b4caac5dbfde9e7fdcfe7019e414",
-      "checked_at": "2026-11-26T08:23:30.358054+00:00",
+      "checked_at": "2026-11-29T09:50:46.505656+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2707,7 +2707,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-11-28T02:45:02.416412+00:00",
+      "checked_at": "2026-11-29T09:50:46.505656+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -2777,14 +2777,14 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-11-28T02:45:02.416412+00:00",
-    "completed_at": "2026-11-28T02:45:14.269401+00:00",
+    "attempted_at": "2026-11-29T09:50:46.505656+00:00",
+    "completed_at": "2026-11-29T09:50:53.465390+00:00",
     "status": "partial_success",
     "error_code": null,
-    "request_count": 1,
+    "request_count": 0,
     "fetch_count": 5,
-    "completed_count": 3,
-    "cached_count": 1,
+    "completed_count": 0,
+    "cached_count": 4,
     "failed_count": 1
   }
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date_kst": "2026-11-28",
-  "started_at": "2026-11-28T02:44:21.624328+00:00",
-  "completed_at": "2026-11-28T02:45:16.989655+00:00",
+  "date_kst": "2026-11-29",
+  "started_at": "2026-11-29T09:50:00.019487+00:00",
+  "completed_at": "2026-11-29T09:50:57.346895+00:00",
   "status": "partial_success",
   "stages": {
     "collection": {
@@ -10,7 +10,7 @@
       "error_code": null
     },
     "titles": {
-      "status": "success",
+      "status": "cached",
       "error_code": null
     },
     "articles": {

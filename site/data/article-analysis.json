@@ -1,47 +1,131 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-6c523f2d94ba3a7ea6e0",
-  "generated_at": "2026-11-30T01:27:43.066902+00:00",
+  "generation_id": "live-59e7da6b899e489e2d6a",
+  "generated_at": "2026-11-30T11:01:31.227403+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "unavailable": 1,
     "not_applicable": 13,
-    "failed": 8,
-    "completed": 30,
+    "unavailable": 1,
+    "completed": 31,
     "stale": 0,
-    "pending": 1,
+    "failed": 8,
+    "pending": 0,
     "eligible": 40
   },
   "last_attempt": {
-    "attempted_at": "2026-11-29T09:50:46.505656+00:00",
-    "completed_at": "2026-11-29T09:50:53.465390+00:00",
+    "attempted_at": "2026-11-30T11:01:23.540371+00:00",
+    "completed_at": "2026-11-30T11:01:31.216607+00:00",
     "status": "partial_success",
     "error_code": null,
-    "request_count": 0,
+    "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 0,
-    "cached_count": 4,
+    "completed_count": 1,
+    "cached_count": 3,
     "failed_count": 1
   },
   "items": {
     "issue-c90b3fd3aba55c43f5a2": {
-      "status": "pending",
+      "status": "completed",
       "reason_code": null,
       "evidence_ids": [
         "version-34893ebb4817a12b46fd"
       ],
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447188",
       "source_name": "연합인포맥스(기사) · 증권",
-      "input_fingerprint": null,
-      "result_fingerprint": null,
-      "analyzed_at": null,
-      "body_hash": null,
-      "body_fetched_at": null,
+      "input_fingerprint": "fad1014307a7724d7408010f87de473a58e9fa01ce5a28ca131e554e89212df9",
+      "result_fingerprint": "fad1014307a7724d7408010f87de473a58e9fa01ce5a28ca131e554e89212df9",
+      "analyzed_at": "2026-11-30T11:01:31.216574+00:00",
+      "body_hash": "471461e4d2a1deef2c8ad767ae7457dddda0f03379da4c60d8084f05f442bde0",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
-      "result": null
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2",
+              "p7"
+            ],
+            "text": "2030년 지속가능 ROE 15% 이상 달성 추진"
+          },
+          {
+            "evidence_ids": [
+              "p4",
+              "p7"
+            ],
+            "text": "2030년 주주환원율 50% 달성 목표 구체화"
+          },
+          {
+            "evidence_ids": [
+              "p9"
+            ],
+            "text": "발행어음을 연간 매출 1천억원 이상의 핵심 사업으로 안착 계획 발표"
+          },
+          {
+            "evidence_ids": [
+              "p10"
+            ],
+            "text": "종합투자계좌(IMA)와 사모운용업, 디지털자산 등 신사업 개척 및 해외사업 확대 추진"
+          },
+          {
+            "evidence_ids": [
+              "p12"
+            ],
+            "text": "고배당기업 지위 유지와 자사주 매입·소각 추진 및 배당기준일 변경 병행 방침"
+          },
+          {
+            "evidence_ids": [
+              "p14"
+            ],
+            "text": "경영진의 IR 참여 확대와 영문 공시를 통한 외국인 투자자 접근성 강화 방침"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p4",
+            "p5"
+          ],
+          "text": "삼성증권이 기업가치 제고 계획 공시를 통해 자사주 매입·소각 등 주주환원 수단 확대와 2030년 주주환원율 50% 달성 목표를 발표"
+        },
+        "stage": "추진·협약",
+        "why_candidate": "삼성증권의 밸류업 공시 및 중장기 주주환원·사업전략 목표 수립 내용을 파악하기 위함.",
+        "evidence": [
+          {
+            "id": "p4",
+            "quote": "을 확대한다. 2030년까지 주주환원율 50%"
+          },
+          {
+            "id": "p5",
+            "quote": "0일 삼성증권은 '기업가치 제고 계획' 공시를"
+          },
+          {
+            "id": "p2",
+            "quote": "\"2030년 지속가능 ROE 15% 이상\""
+          },
+          {
+            "id": "p7",
+            "quote": "온 주주환원율 50%의 달성 시점을 2030년"
+          },
+          {
+            "id": "p9",
+            "quote": "위 중인 발행어음을 연간 매출 1천억원 이상의"
+          },
+          {
+            "id": "p10",
+            "quote": "종합투자계좌(IMA)와 사모운용업, 디지털자산"
+          },
+          {
+            "id": "p12",
+            "quote": "된 고배당기업 지위를 지속해 유지하고, 자사주"
+          },
+          {
+            "id": "p14",
+            "quote": ". 영문 공시 확대 등 외국인 투자자의 접근성"
+          }
+        ]
+      }
     },
     "issue-10da84c1c177da3ff052": {
       "status": "completed",
@@ -724,7 +808,7 @@
       "result_fingerprint": "fedbbac597720d7a2da2ebe89279391ebee754558201c15c07ae0dc35910f6d3",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -907,7 +991,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
       "result": {
         "key_change": {
@@ -1064,7 +1148,7 @@
       "result_fingerprint": "732f682a5275ec9679689f7ec6a90d71053fc10c60a7f4e3208923070c6fe16b",
       "analyzed_at": "2026-11-18T04:26:54.631032+00:00",
       "body_hash": "f8452be1ec323c83ecc85673e427df86523795f73f63404bcd2afc4a1aaba933",
-      "body_fetched_at": "2026-11-18T04:26:23.952185+00:00",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
       "result": {
         "key_change": {

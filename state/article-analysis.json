@@ -1543,7 +1543,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445205",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f8452be1ec323c83ecc85673e427df86523795f73f63404bcd2afc4a1aaba933",
-      "body_fetched_at": "2026-11-18T04:26:23.952185+00:00",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-18T04:26:54.631032+00:00",
@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -1770,7 +1770,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445702",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-11-29T09:50:46.505656+00:00",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
@@ -2522,6 +2522,105 @@
           }
         ]
       }
+    },
+    "issue-c90b3fd3aba55c43f5a2": {
+      "metadata_fingerprint": "aa52bfe07d21a1c938499e26ca0c95e00833c679742e7ace365844ac3b8044b0",
+      "input_fingerprint": "fad1014307a7724d7408010f87de473a58e9fa01ce5a28ca131e554e89212df9",
+      "evidence_ids": [
+        "version-34893ebb4817a12b46fd"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447188",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "471461e4d2a1deef2c8ad767ae7457dddda0f03379da4c60d8084f05f442bde0",
+      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-11-30T11:01:31.216574+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2",
+              "p7"
+            ],
+            "text": "2030년 지속가능 ROE 15% 이상 달성 추진"
+          },
+          {
+            "evidence_ids": [
+              "p4",
+              "p7"
+            ],
+            "text": "2030년 주주환원율 50% 달성 목표 구체화"
+          },
+          {
+            "evidence_ids": [
+              "p9"
+            ],
+            "text": "발행어음을 연간 매출 1천억원 이상의 핵심 사업으로 안착 계획 발표"
+          },
+          {
+            "evidence_ids": [
+              "p10"
+            ],
+            "text": "종합투자계좌(IMA)와 사모운용업, 디지털자산 등 신사업 개척 및 해외사업 확대 추진"
+          },
+          {
+            "evidence_ids": [
+              "p12"
+            ],
+            "text": "고배당기업 지위 유지와 자사주 매입·소각 추진 및 배당기준일 변경 병행 방침"
+          },
+          {
+            "evidence_ids": [
+              "p14"
+            ],
+            "text": "경영진의 IR 참여 확대와 영문 공시를 통한 외국인 투자자 접근성 강화 방침"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p4",
+            "p5"
+          ],
+          "text": "삼성증권이 기업가치 제고 계획 공시를 통해 자사주 매입·소각 등 주주환원 수단 확대와 2030년 주주환원율 50% 달성 목표를 발표"
+        },
+        "stage": "추진·협약",
+        "why_candidate": "삼성증권의 밸류업 공시 및 중장기 주주환원·사업전략 목표 수립 내용을 파악하기 위함.",
+        "evidence": [
+          {
+            "id": "p4",
+            "quote": "을 확대한다. 2030년까지 주주환원율 50%"
+          },
+          {
+            "id": "p5",
+            "quote": "0일 삼성증권은 '기업가치 제고 계획' 공시를"
+          },
+          {
+            "id": "p2",
+            "quote": "\"2030년 지속가능 ROE 15% 이상\""
+          },
+          {
+            "id": "p7",
+            "quote": "온 주주환원율 50%의 달성 시점을 2030년"
+          },
+          {
+            "id": "p9",
+            "quote": "위 중인 발행어음을 연간 매출 1천억원 이상의"
+          },
+          {
+            "id": "p10",
+            "quote": "종합투자계좌(IMA)와 사모운용업, 디지털자산"
+          },
+          {
+            "id": "p12",
+            "quote": "된 고배당기업 지위를 지속해 유지하고, 자사주"
+          },
+          {
+            "id": "p14",
+            "quote": ". 영문 공시 확대 등 외국인 투자자의 접근성"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -2669,13 +2768,13 @@
     },
     "issue-7949ba6c7cb3b24211e2": {
       "metadata_fingerprint": "3ff61ffe063b6fb1dd2b2d72f869c3e791c1a7b9817641655f368dab160e2589",
-      "checked_at": "2026-11-18T04:26:23.952185+00:00",
+      "checked_at": "2026-11-30T11:01:23.540371+00:00",
       "reason_code": null,
       "status": "completed"
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-11-29T09:50:46.505656+00:00",
+      "checked_at": "2026-11-30T11:01:23.540371+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2687,7 +2786,7 @@
     },
     "issue-5c71332f8908ccf9855f": {
       "metadata_fingerprint": "57fd1f94d4584c844e199c4686c28e0bfdb2b4caac5dbfde9e7fdcfe7019e414",
-      "checked_at": "2026-11-29T09:50:46.505656+00:00",
+      "checked_at": "2026-11-30T11:01:23.540371+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2707,7 +2806,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-11-29T09:50:46.505656+00:00",
+      "checked_at": "2026-11-30T11:01:23.540371+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -2774,17 +2873,23 @@
       "checked_at": "2026-11-28T02:45:02.416412+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-c90b3fd3aba55c43f5a2": {
+      "metadata_fingerprint": "aa52bfe07d21a1c938499e26ca0c95e00833c679742e7ace365844ac3b8044b0",
+      "checked_at": "2026-11-30T11:01:23.540371+00:00",
+      "reason_code": null,
+      "status": "completed"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-11-29T09:50:46.505656+00:00",
-    "completed_at": "2026-11-29T09:50:53.465390+00:00",
+    "attempted_at": "2026-11-30T11:01:23.540371+00:00",
+    "completed_at": "2026-11-30T11:01:31.216607+00:00",
     "status": "partial_success",
     "error_code": null,
-    "request_count": 0,
+    "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 0,
-    "cached_count": 4,
+    "completed_count": 1,
+    "cached_count": 3,
     "failed_count": 1
   }
 }

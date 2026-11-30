@@ -1040,19 +1040,44 @@
         "suggested_topic_id": "risk"
       },
       "duplicate_context": {}
+    },
+    "1b1174e60bc3ad958f8dba286e64c4d0e7d9cd416d089becdfd2589f178e9809": {
+      "issue_id": "issue-c90b3fd3aba55c43f5a2",
+      "input_fingerprint": "1b1174e60bc3ad958f8dba286e64c4d0e7d9cd416d089becdfd2589f178e9809",
+      "input_evidence_ids": [
+        "version-34893ebb4817a12b46fd"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-11-30T11:01:23.528866+00:00",
+      "result": {
+        "check_points": [
+          "기사에 언급된 목표 연도별 주주환원율 계획을 원문에서 확인하시기 바랍니다.",
+          "자사주 매입 및 소각 관련 구체적인 추진 일정이 제시되었는지 확인하시기 바랍니다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "기사에 따르면 삼성증권은 주주환원율 목표를 설정하고 자사주 매입과 소각을 추진할 계획이므로, 회사의 자본 및 주주정책 변화를 검토하기 위한 후보로 적합합니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "performance"
+      },
+      "duplicate_context": {}
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-11-29T09:50:46.491756+00:00",
-    "completed_at": "2026-11-29T09:50:46.491756+00:00",
-    "status": "cached",
+    "attempted_at": "2026-11-30T11:01:22.276937+00:00",
+    "completed_at": "2026-11-30T11:01:23.528866+00:00",
+    "status": "success",
     "error_code": null,
-    "request_count": 0,
-    "eligible_count": 39,
-    "completed_count": 0,
+    "request_count": 1,
+    "eligible_count": 40,
+    "completed_count": 1,
     "cached_count": 39,
     "failed_count": 0,
-    "fingerprints": []
+    "fingerprints": [
+      "1b1174e60bc3ad958f8dba286e64c4d0e7d9cd416d089becdfd2589f178e9809"
+    ]
   },
   "failures": {
     "101df6aece80efda1804316fe3517d5260db894c3f51acb3521fa0f7b116dbf3": {

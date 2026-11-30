@@ -1,8 +1,50 @@
 {
   "schema_version": "1.0",
   "is_demo": false,
-  "generation_id": "live-1bb07ac3695c105dfa9a",
+  "generation_id": "live-6c523f2d94ba3a7ea6e0",
   "issues": [
+    {
+      "issue_id": "issue-c90b3fd3aba55c43f5a2",
+      "title": "삼성증권, 2030년 주주환원율 50%…자사주 매입·소각 추진",
+      "company": "삼성증권",
+      "company_ids": [
+        "company-4"
+      ],
+      "companies": [
+        "삼성증권"
+      ],
+      "topic_id": "performance",
+      "topic": "실적·자본·주주정책",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(자사주, 주주환원)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-34893ebb4817a12b46fd"
+      ],
+      "detail_path": "data/issues/issue-c90b3fd3aba55c43f5a2.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "matched_keywords": [
+        "자사주",
+        "주주환원"
+      ],
+      "matched_topic_ids": [
+        "performance"
+      ],
+      "tags": [
+        "주주정책"
+      ],
+      "event_stage": "계획·추진",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_4f5b3edf25e4ff4a"
+    },
     {
       "issue_id": "issue-10da84c1c177da3ff052",
       "title": "금융시장 동향 및 증시안정조치 진행상황 점검",

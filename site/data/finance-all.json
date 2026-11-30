@@ -1,11 +1,102 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-5648ecf6b07fbdcc89e0",
-  "generated_at": "2026-11-28T02:44:21.624328+00:00",
+  "generation_id": "finance-5eb8d52e7008475645a4",
+  "generated_at": "2026-11-30T01:27:43.066902+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 201,
+  "count": 207,
   "articles": [
+    {
+      "article_id": "article-f8efd79406c5b06aea3d",
+      "version_id": "version-97ad2bd8c1ad1e8f7479",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한국거래소도 뚫렸다…공시시스템 해킹에 138명 정보 유출(상보)",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447171",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "institutions": [
+        "한국거래소"
+      ]
+    },
+    {
+      "article_id": "article-f0f0572e2920c04efbbd",
+      "version_id": "version-adf65387ac4f93a421a3",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한국거래소도 뚫렸다…공시시스템 해킹에 138명 정보 유출",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447163",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "institutions": [
+        "한국거래소"
+      ]
+    },
+    {
+      "article_id": "article-c90b3fd3aba55c43f5a2",
+      "version_id": "version-34893ebb4817a12b46fd",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "삼성증권, 2030년 주주환원율 50%…자사주 매입·소각 추진",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447188",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "institutions": [
+        "삼성증권"
+      ]
+    },
+    {
+      "article_id": "article-a5952c25725defac1a47",
+      "version_id": "version-015f82bf075adb8992ac",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證 \"메모리 공급과잉은 가정일 뿐…고객사는 장기 공급부족 대비\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447184",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-411ea59f4ce42a52f179",
+      "version_id": "version-728a9ff5f002e20442f4",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "닥사, 제3대 의장에 차명훈 코인원 대표",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447146",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "institutions": [
+        "디지털자산거래소 공동협의체",
+        "코인원"
+      ]
+    },
+    {
+      "article_id": "article-0702680dd6158eb91e24",
+      "version_id": "version-844e2f8cc5db8588d1e0",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "유창수 유진투자증권 부회장 장남 유동진, 유진PE서 '경영수업'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447176",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-11-30T01:27:43.066902+00:00",
+      "institutions": [
+        "유진투자증권"
+      ]
+    },
     {
       "article_id": "article-8572d708a953fefd8d8b",
       "version_id": "version-d6046bb355bf532e1e7c",

@@ -2713,6 +2713,340 @@
           }
         ]
       }
+    },
+    "issue-36d6efa8b1632108c219": {
+      "metadata_fingerprint": "b47f975130714f66ac5fe7184936d120134bb137ec07a451d027fb1f7043046b",
+      "input_fingerprint": "edcb585b898892b38f906f52cd6b5596f254f66a510f99cf6dc1d9e5280b7323",
+      "evidence_ids": [
+        "version-fe9e247e449f744b6f52"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447482",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "b35abcaa06a79aae4dd0fe0f7e5e7c5b31705e458269016da26b82042ee8fecc",
+      "body_fetched_at": "2026-12-01T18:36:32.444765+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-01T18:36:46.688893+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "유진증권은 1일 타법인 주식 및 출자증권 취득결정 공시에서 3천64만여 주의 주식을 취득함."
+          },
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "취득 금액은 3천1억6천985만 원이며 유진증권 자기자본 대비 26.51%에 해당함."
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "지분 취득 목적은 인수 이후 합병을 통한 자기자본 증대로 기존 사업 영역의 수익성 개선 및 경쟁력 강화, 계열사간 시너지 창출을 통한 지속적인 성장 추진임."
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "이번 주식 취득으로 유진증권은 다올증권 주식 3천183만3천78주를 소유하여 약 52.26%의 지분을 확보함."
+          },
+          {
+            "evidence_ids": [
+              "p5"
+            ],
+            "text": "이병철 다올금융그룹 회장의 지분 28.99%에 추가로 주요 주주 지분까지 함께 매수한 것으로 예상됨."
+          },
+          {
+            "evidence_ids": [
+              "p6"
+            ],
+            "text": "취득예정일자와 관련해 법에 따른 대주주 변경 승인과 출자 승인이 완료될 시에 정정공시할 예정임."
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "유진투자증권이 다올투자증권 지분을 절반 이상 확보하면서 양사 간 인수합병(M&A)을 추진함."
+        },
+        "stage": "추진·협약",
+        "why_candidate": "유진투자증권의 다올투자증권 인수합병 추진 및 지분 취득 규모와 목적을 파악하기 위함",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "= 유진투자증권이 다올투자증권 지분을 절반 이상 확보하면서"
+          },
+          {
+            "id": "p2",
+            "quote": "취득 금액은 3천1억6천985만 원으로, 유진증권의 자기자본"
+          },
+          {
+            "id": "p3",
+            "quote": "영역의 수익성 개선 및 경쟁력 강화, 계열사간 시너지 창출을"
+          },
+          {
+            "id": "p4",
+            "quote": "다올증권 주식 수는 3천183만3천78주로 약 52.26%"
+          },
+          {
+            "id": "p5",
+            "quote": ". 이 회장의 지분 28.99%에 추가로 주요 주주 지분까지"
+          },
+          {
+            "id": "p6",
+            "quote": "따른 대주주 변경 승인과 출자 승인이 완료될 시에 정정공시할"
+          }
+        ]
+      }
+    },
+    "issue-51c1f2e5ee9f2fe90a94": {
+      "metadata_fingerprint": "714e5a5ab3a86d7301ab9c453910053d4006788cb8200035788646c94cc0408b",
+      "input_fingerprint": "7d4460cd3bd29fa0f67c08d9d630a32049bacb4c2eb7869e2d01552a78d2cc02",
+      "evidence_ids": [
+        "version-14c44db1d62eb33ae3b7"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447452",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "e09bf889f358958a6545844d667d44a1a2e7f4fa8f3327e0246d5b471b6f3937",
+      "body_fetched_at": "2026-12-01T18:36:32.444765+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-01T18:36:46.688919+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "유진투자증권은 이병철 다올금융그룹 회장이 보유한 다올투자증권의 최대주주 지분을 매입하기 위한 협상을 진행 중임."
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "유진증권은 유진그룹 산하 계열사로 올해 3분기 말 자기자본 규모는 1조2천497억 원인 중형 증권사임."
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "이병철 회장은 다올투자증권 지분 28.99%를 보유한 최대주주임."
+          },
+          {
+            "evidence_ids": [
+              "p5"
+            ],
+            "text": "다올투자증권은 다올자산운용, 다올저축은행, 다올프라이빗에쿼티 등을 자회사로 둔 그룹 내 지배구조상 정점에 있는 회사임."
+          },
+          {
+            "evidence_ids": [
+              "p6"
+            ],
+            "text": "유진투자증권이 다올증권을 인수할 경우 다올증권의 3분기 말 연결 기준 자본 규모 8천201억 원을 바탕으로 증권업 경쟁력을 강화할 수 있을 것으로 예상됨."
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "유진투자증권이 다올투자증권의 경영권을 직접 인수하기 위한 작업에 착수함."
+        },
+        "stage": "추진·협약",
+        "why_candidate": "유진투자증권의 다올투자증권 경영권 인수 추진 배경과 양사 자본 규모를 검토하기 위함",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "기자 = 유진투자증권이 다올투자증권의 경영권을 직접 인수하기"
+          },
+          {
+            "id": "p2",
+            "quote": "은 이병철 다올금융그룹 회장이 보유한 다올투자증권의 최대주주"
+          },
+          {
+            "id": "p3",
+            "quote": "권사다. 올해 3분기 말 자기자본 규모는 1조2천497억 원"
+          },
+          {
+            "id": "p4",
+            "quote": "이병철 회장은 다올투자증권 지분 28.99%를 보유한 최대주"
+          },
+          {
+            "id": "p5",
+            "quote": "다올투자증권은 다올자산운용과 다올저축은행, 다올프라이빗에쿼티"
+          },
+          {
+            "id": "p6",
+            "quote": "다올증권의 3분기 말 연결 기준 자본 규모는 8천201억 원"
+          }
+        ]
+      }
+    },
+    "issue-b988fa280ee6db21d62b": {
+      "metadata_fingerprint": "cd7d4da8381ea0cecf8cd746688999eeca17935be67fa195e4882cfac0c822c7",
+      "input_fingerprint": "8ff459a2dc2068c96f9f2fd9f90798fa4ec4151b8a4a272407e5e3503d393555",
+      "evidence_ids": [
+        "version-60c1b68b50e9440297c0"
+      ],
+      "source_url": "https://www.fsc.go.kr/no010101/88283",
+      "source_name": "금융위원회 · 보도자료",
+      "body_hash": "5f0dacd5f47aea21d59ed4421ed7ea70b02528a1fe6eb30bcfa6cd86c3296a8b",
+      "body_fetched_at": "2026-12-01T18:36:32.444765+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-01T18:36:46.688925+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "합병가액 산정 방식을 공정가액으로 변경하고 외부평가를 의무화하는 자본시장법 개정안의 후속조치로 자본시장법 시행령 개정안이 국무회의에서 의결됨."
+          },
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "개정 자본시장법은 합병가액 산정 시 시가, 자산가치, 수익가치 등을 종합적으로 고려한 공정가액을 적용하도록 함."
+          },
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "이사회가 합병 등의 목적, 기대효과, 가액의 적정성 등에 대하여 의견서를 작성·공시하고 제3자로부터 적정성 평가를 받을 의무가 부과됨."
+          },
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "주식매수청구권 매수가격 산정 시에도 시가, 자산가치, 수익가치 등을 고려한 금액을 제시하도록 변경됨."
+          },
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "외부평가기관의 평가항목에 가액 및 거래조건의 적정성뿐만 아니라 사용된 평가방법의 적정성, 가액산정의 기초가 된 주요 가정의 합리성 등이 추가됨."
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "시행령 개정안은 26.9.8일 개정·공포된 자본시장법 시행 일자에 맞추어 26.12.9(수)부터 시행될 예정임."
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "금융위원회는 제도개선이 시장에 안착될 수 있도록 법률 및 재무전문가 등과 함께 법령해석 자문단을 향후 1개월 간 집중 운영할 예정임."
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "기업조직개편의 공정성 및 투명성을 강화하기 위한 자본시장법 시행령 개정안이 국무회의에서 의결됨."
+        },
+        "stage": "출시·시행",
+        "why_candidate": "자본시장법 시행령 개정에 따른 합병가액 산정 방식 변경 및 공시 의무 강화를 파악하기 위함",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "산정한 가치 ➋ 이사회가 합병 등의 목적, 기대효과, 가액의 적정성 등에 대하여 의견서를 작성·공시하고, 객관적인 제3"
+          },
+          {
+            "id": "p2",
+            "quote": "강화 외부평가기관의 평가항목에 가액 및 거래조건의 적정성 뿐만 아니라 “사용된 평가방법의 적정성”, “가액산정의 기초가"
+          },
+          {
+            "id": "p3",
+            "quote": "본시장법 시행령 개정안은 ’26.9.8일 개정·공포된 「자본시장법」 시행 일자에 맞추어 ’26.12.9(수)부터 시행될"
+          }
+        ]
+      }
+    },
+    "issue-c2cf38f4243f42860995": {
+      "metadata_fingerprint": "3cbab553e1fa68186245bac822191e49ed4d3d746876137b7c67a8f5d630df8f",
+      "input_fingerprint": "84644d260eab859216e493290c4ca262a50c63380367d7b9b64ac56213533b89",
+      "evidence_ids": [
+        "version-793575ec269bad7cce00"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447442",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "d1d38f36c30619a2f4565b9709e4f72b9bb05d1595ab52745b82b32cec3fa91e",
+      "body_fetched_at": "2026-12-01T18:36:32.444765+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-01T18:36:46.688928+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "NH투자증권은 1일 외부의 비정상적인 접근으로 임직원 및 협력사 직원 등 5천42명의 성명과 사번, 부서명 등의 정보가 유출된 사실을 확인함."
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "고객 60여명의 정보도 유출되면서 피해 대상은 총 5천102명이며 유출 항목은 고객 이름과 내부 관리용 고객관리번호 등임."
+          },
+          {
+            "evidence_ids": [
+              "p5"
+            ],
+            "text": "유출 대상의 주민등록번호와 계좌번호, 연락처 등 주요 개인정보 피해는 없었던 것으로 전해짐."
+          },
+          {
+            "evidence_ids": [
+              "p6"
+            ],
+            "text": "NH투자증권 측은 사고 인지 직후 외부 접근을 차단하고 금융위원회와 금융감독원 등 관계기관에 신고를 마침."
+          },
+          {
+            "evidence_ids": [
+              "p7"
+            ],
+            "text": "회사 측은 현재까지 금전적 피해나 2차 피해 사례는 확인되지 않았으며 보안 강화 조치에 따라 일부 서비스 조회가 제한될 수 있으나 곧 정상화될 예정이라고 설명함."
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p2"
+          ],
+          "text": "NH투자증권에 외부 해킹 공격이 발생해 5천102명의 개인 정보가 유출됨."
+        },
+        "stage": "점검·조사",
+        "why_candidate": "NH투자증권 해킹 사고에 따른 개인정보 유출 규모와 회사의 대응 조치를 확인하기 위함",
+        "evidence": [
+          {
+            "id": "p2",
+            "quote": "기자 = NH투자증권에 외부 해킹 공격이 발생해 5천102명"
+          },
+          {
+            "id": "p3",
+            "quote": "접근으로 당사 임직원 및 협력사 직원 등 5천42명의 성명과"
+          },
+          {
+            "id": "p4",
+            "quote": "객 60여명의 정보도 유출되면서 피해 대상은 총 5천102명"
+          },
+          {
+            "id": "p5",
+            "quote": "출 대상의 주민등록번호와 계좌번호, 연락처 등 주요 개인정보"
+          },
+          {
+            "id": "p6",
+            "quote": "외부 접근을 차단하고, 금융위원회와 금융감독원 등 관계기관에"
+          },
+          {
+            "id": "p7",
+            "quote": "관계자는 \"현재까지 금전적 피해나 2차 피해 사례도 확인되지"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -2898,7 +3232,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-01T02:10:55.675893+00:00",
+      "checked_at": "2026-12-01T18:36:32.444765+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -2977,17 +3311,41 @@
       "checked_at": "2026-12-01T02:10:55.675893+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-36d6efa8b1632108c219": {
+      "metadata_fingerprint": "b47f975130714f66ac5fe7184936d120134bb137ec07a451d027fb1f7043046b",
+      "checked_at": "2026-12-01T18:36:32.444765+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-51c1f2e5ee9f2fe90a94": {
+      "metadata_fingerprint": "714e5a5ab3a86d7301ab9c453910053d4006788cb8200035788646c94cc0408b",
+      "checked_at": "2026-12-01T18:36:32.444765+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-b988fa280ee6db21d62b": {
+      "metadata_fingerprint": "cd7d4da8381ea0cecf8cd746688999eeca17935be67fa195e4882cfac0c822c7",
+      "checked_at": "2026-12-01T18:36:32.444765+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-c2cf38f4243f42860995": {
+      "metadata_fingerprint": "3cbab553e1fa68186245bac822191e49ed4d3d746876137b7c67a8f5d630df8f",
+      "checked_at": "2026-12-01T18:36:32.444765+00:00",
+      "reason_code": null,
+      "status": "completed"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-01T02:10:55.675893+00:00",
-    "completed_at": "2026-12-01T02:11:06.693499+00:00",
+    "attempted_at": "2026-12-01T18:36:32.444765+00:00",
+    "completed_at": "2026-12-01T18:36:46.688933+00:00",
     "status": "partial_success",
     "error_code": null,
     "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 1,
-    "cached_count": 7,
+    "completed_count": 4,
+    "cached_count": 4,
     "failed_count": 1
   }
 }

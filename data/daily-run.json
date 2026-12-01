@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date_kst": "2026-12-01",
-  "started_at": "2026-12-01T02:10:12.610883+00:00",
-  "completed_at": "2026-12-01T02:11:10.069873+00:00",
+  "date_kst": "2026-12-02",
+  "started_at": "2026-12-01T18:35:54.781156+00:00",
+  "completed_at": "2026-12-01T18:36:49.696043+00:00",
   "status": "partial_success",
   "stages": {
     "collection": {

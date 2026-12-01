@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-610052302c04a914e4bd",
-  "generated_at": "2026-12-01T02:10:12.610883+00:00",
+  "generation_id": "finance-ee95f97489bef81ebed9",
+  "generated_at": "2026-12-01T18:35:54.781156+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 216,
+  "count": 222,
   "articles": [
     {
       "article_id": "article-e13a10fb043a16a85a71",
@@ -22,6 +22,21 @@
       ]
     },
     {
+      "article_id": "article-d519acf39c56ebc8039c",
+      "version_id": "version-388b41229689f5729c45",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "유진투자증권, 다올證 합병 추진…최대주주 지분 포함 52.26% 획득(종합)",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447488",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T18:35:54.781156+00:00",
+      "institutions": [
+        "유진투자증권"
+      ]
+    },
+    {
       "article_id": "article-c93e85b7abc8ab72dd4e",
       "version_id": "version-be9e1a20567f565ee30e",
       "source_id": "einfomax-s1n2",
@@ -34,6 +49,36 @@
       "fetched_at": "2026-12-01T02:10:12.610883+00:00",
       "institutions": [
         "KB자산운용"
+      ]
+    },
+    {
+      "article_id": "article-c2cf38f4243f42860995",
+      "version_id": "version-793575ec269bad7cce00",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "NH투자증권에 해킹 피해…고객 포함 '5천102명' 정보 유출",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447442",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T18:35:54.781156+00:00",
+      "institutions": [
+        "NH투자증권"
+      ]
+    },
+    {
+      "article_id": "article-bf7a5ad8ecd52ee1c5c3",
+      "version_id": "version-75adb368702f4405cdbd",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"높은 분배율만 믿었다간\"…금감원, 커버드콜 ETF 주의보",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447426",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T18:35:54.781156+00:00",
+      "institutions": [
+        "금융감독원"
       ]
     },
     {
@@ -68,6 +113,21 @@
       ]
     },
     {
+      "article_id": "article-6ac84e65461b526908fb",
+      "version_id": "version-404928f837d4b3434b0e",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다. - FIU, 12.1(화) 「신종 가상자산 영업행위 대응 관련 민간 전문가 간담회」 개최",
+      "source_url": "https://www.fsc.go.kr/no010101/88280",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T18:35:54.781156+00:00",
+      "institutions": [
+        "금융정보분석원"
+      ]
+    },
+    {
       "article_id": "article-544756fb7dda8ae3f889",
       "version_id": "version-c801f2f0c00e9e87aeb4",
       "source_id": "einfomax-s1n2",
@@ -80,6 +140,38 @@
       "fetched_at": "2026-12-01T02:10:12.610883+00:00",
       "institutions": [
         "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-51c1f2e5ee9f2fe90a94",
+      "version_id": "version-14c44db1d62eb33ae3b7",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "유진투자증권, 다올투자증권 인수 추진…이병철 회장 지분 협상",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447452",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T18:35:54.781156+00:00",
+      "institutions": [
+        "유진투자증권",
+        "다올투자증권"
+      ]
+    },
+    {
+      "article_id": "article-36d6efa8b1632108c219",
+      "version_id": "version-fe9e247e449f744b6f52",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "유진투자증권, 다올증권과의 합병 추진…지분 52.26% 획득",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447482",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T18:35:54.781156+00:00",
+      "institutions": [
+        "유진투자증권",
+        "다올투자증권"
       ]
     },
     {

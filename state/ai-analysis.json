@@ -1063,20 +1063,42 @@
         "suggested_topic_id": "performance"
       },
       "duplicate_context": {}
+    },
+    "387f2a9d9883c87c2683ac0301debc6bcbf336d2dbe059f7c8c56d399c40d248": {
+      "issue_id": "issue-b5ec3c39187fd046568d",
+      "input_fingerprint": "387f2a9d9883c87c2683ac0301debc6bcbf336d2dbe059f7c8c56d399c40d248",
+      "input_evidence_ids": [
+        "version-31e75a05fee5fa55a4bb"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-12-01T02:10:55.662815+00:00",
+      "result": {
+        "check_points": [
+          "기사 제목에 언급된 한화증권과 KB증권의 토큰증권 제도화 대비 사모사채 및 사모 MMF 준비 동향 확인"
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "기사 제목에 따르면 한화증권과 KB증권이 토큰증권 제도화를 앞두고 사모사채 및 사모 MMF를 함께 준비하고 있는 것으로 나타나 신사업 및 상품 전략 측면의 검토 후보가 됩니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "digital"
+      },
+      "duplicate_context": {}
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-11-30T11:01:22.276937+00:00",
-    "completed_at": "2026-11-30T11:01:23.528866+00:00",
+    "attempted_at": "2026-12-01T02:10:54.600639+00:00",
+    "completed_at": "2026-12-01T02:10:55.662815+00:00",
     "status": "success",
     "error_code": null,
     "request_count": 1,
-    "eligible_count": 40,
+    "eligible_count": 41,
     "completed_count": 1,
-    "cached_count": 39,
+    "cached_count": 40,
     "failed_count": 0,
     "fingerprints": [
-      "1b1174e60bc3ad958f8dba286e64c4d0e7d9cd416d089becdfd2589f178e9809"
+      "387f2a9d9883c87c2683ac0301debc6bcbf336d2dbe059f7c8c56d399c40d248"
     ]
   },
   "failures": {

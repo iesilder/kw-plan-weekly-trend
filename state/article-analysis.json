@@ -78,7 +78,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442565",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "4a2f12f5f3c3104be0fae7ad9a611c43f522c4880b37babd07eff19b6c023a8b",
-      "body_fetched_at": "2026-11-19T03:32:00.127410+00:00",
+      "body_fetched_at": "2026-12-01T02:10:55.675893+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-06T07:57:51.808360+00:00",
@@ -311,7 +311,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442483",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f75f7a9deb199bc45dd1f76d2ff7c72d1ee3b3d0bfc7c995cd7c731737e2d9a3",
-      "body_fetched_at": "2026-11-19T03:32:00.127410+00:00",
+      "body_fetched_at": "2026-12-01T02:10:55.675893+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-06T07:57:51.808351+00:00",
@@ -1385,7 +1385,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4444475",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "c5c91abd3f77d464bbe5aa883f16c7ede12d757c7d50250f922ca974e1e43500",
-      "body_fetched_at": "2026-11-19T03:32:00.127410+00:00",
+      "body_fetched_at": "2026-12-01T02:10:55.675893+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-13T09:04:05.070749+00:00",
@@ -2621,6 +2621,98 @@
           }
         ]
       }
+    },
+    "issue-b5ec3c39187fd046568d": {
+      "metadata_fingerprint": "67fa19fdca4ff8399e98951f0a6e26e75b184ce669b8cb7e7babf4cd8409836c",
+      "input_fingerprint": "69445e8415d7cb1df071f4d42c6c6019b2f21661e6dd38d6bc1e9f05086ab5de",
+      "evidence_ids": [
+        "version-31e75a05fee5fa55a4bb"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447405",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "acba7f5b8b8bfc01f2bc4847d717ed02528e30d03a99919a07e96891de79edd8",
+      "body_fetched_at": "2026-12-01T02:10:55.675893+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-01T02:11:06.693472+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "한화투자증권과 KB증권이 토큰증권 상품 발굴부터 발행 및 판매까지 협력하기로 추진"
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "한화투자증권이 지난달 30일 본사에서 KB증권과 토큰증권 컨소시엄 협약식을 열고 관련 업무협약을 1일 발표"
+          },
+          {
+            "evidence_ids": [
+              "p5"
+            ],
+            "text": "양사가 서로의 블록체인 메인넷에 참여하여 거래 내역을 검증 및 보관하는 노드 운영자 방안을 논의"
+          },
+          {
+            "evidence_ids": [
+              "p6",
+              "p7"
+            ],
+            "text": "금융위원회가 내년 2월 4일 개정 전자증권법 및 자본시장법 시행에 맞춰 사모사채와 사모 머니마켓펀드 관련 토큰증권 사업을 협력"
+          },
+          {
+            "evidence_ids": [
+              "p8",
+              "p9"
+            ],
+            "text": "발행 공동 주관 및 인수, 판매 채널 공급 방안을 검토하며 다른 금융기관과 컨소시엄 확대와 해외 네트워크 연계를 모색"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p3"
+          ],
+          "text": "한화투자증권과 KB증권이 토큰증권 발행 네트워크 연계와 신규 상품 상호 공급을 위한 업무협약을 추진"
+        },
+        "stage": "추진·협약",
+        "why_candidate": "증권사 간 토큰증권 컨소시엄 결성과 제도 시행 맞춤형 상품 발굴 협력 동향으로 경영기획 업무에 유용함.",
+        "evidence": [
+          {
+            "id": "p3",
+            "quote": "사는 토큰증권 발행에 쓰이는 블록체인 네트워크"
+          },
+          {
+            "id": "p2",
+            "quote": "훈 기자 = 한화투자증권과 KB증권이 토큰증권"
+          },
+          {
+            "id": "p4",
+            "quote": "30일 본사에서 KB증권과 '토큰증권 컨소시엄"
+          },
+          {
+            "id": "p5",
+            "quote": "증권이 거래 내역을 검증·보관하는 노드 운영자"
+          },
+          {
+            "id": "p6",
+            "quote": "사채·사모 머니마켓펀드(MMF) 관련 토큰증권"
+          },
+          {
+            "id": "p7",
+            "quote": "2월 4일 개정 전자증권법과 자본시장법 시행에"
+          },
+          {
+            "id": "p8",
+            "quote": "이외에도 발행을 공동으로 주관하거나 인수하는"
+          },
+          {
+            "id": "p9",
+            "quote": "양사는 다른 금융기관과 컨소시엄으로 협력 범위"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -2646,13 +2738,13 @@
     },
     "issue-a99980f5c72b33d80750": {
       "metadata_fingerprint": "52e761b9a35c7cfa230252d55b84fdd7770a2ba1b8ca81a8d40712d94111b1f7",
-      "checked_at": "2026-11-19T03:32:00.127410+00:00",
+      "checked_at": "2026-12-01T02:10:55.675893+00:00",
       "reason_code": null,
       "status": "completed"
     },
     "issue-ec88113fec2c699faaf5": {
       "metadata_fingerprint": "849c85730d48fee56a52eaef4161ec042485c1b679a778ce6967d35ee88e7247",
-      "checked_at": "2026-11-19T03:32:00.127410+00:00",
+      "checked_at": "2026-12-01T02:10:55.675893+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2762,7 +2854,7 @@
     },
     "issue-fbc4946e540a4c2d61ff": {
       "metadata_fingerprint": "c1b2ad50687186c37ae1faeeefe31e5b15e13b60db759e052210ea7e69229204",
-      "checked_at": "2026-11-19T03:32:00.127410+00:00",
+      "checked_at": "2026-12-01T02:10:55.675893+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -2806,7 +2898,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-11-30T11:01:23.540371+00:00",
+      "checked_at": "2026-12-01T02:10:55.675893+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -2879,17 +2971,23 @@
       "checked_at": "2026-11-30T11:01:23.540371+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-b5ec3c39187fd046568d": {
+      "metadata_fingerprint": "67fa19fdca4ff8399e98951f0a6e26e75b184ce669b8cb7e7babf4cd8409836c",
+      "checked_at": "2026-12-01T02:10:55.675893+00:00",
+      "reason_code": null,
+      "status": "completed"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-11-30T11:01:23.540371+00:00",
-    "completed_at": "2026-11-30T11:01:31.216607+00:00",
+    "attempted_at": "2026-12-01T02:10:55.675893+00:00",
+    "completed_at": "2026-12-01T02:11:06.693499+00:00",
     "status": "partial_success",
     "error_code": null,
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 1,
-    "cached_count": 3,
+    "cached_count": 7,
     "failed_count": 1
   }
 }

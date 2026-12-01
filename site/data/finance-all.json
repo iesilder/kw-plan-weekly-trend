@@ -1,11 +1,102 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-dc6103bfbe80dae7d836",
-  "generated_at": "2026-11-30T11:00:47.410966+00:00",
+  "generation_id": "finance-610052302c04a914e4bd",
+  "generated_at": "2026-12-01T02:10:12.610883+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 210,
+  "count": 216,
   "articles": [
+    {
+      "article_id": "article-e13a10fb043a16a85a71",
+      "version_id": "version-ed1abc6efb56338cc2d4",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[2027 증시전망] 삼성證 \"코스피 상단 8,500…2분기 반도체 증설이 변곡점\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447390",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T02:10:12.610883+00:00",
+      "institutions": [
+        "삼성증권"
+      ]
+    },
+    {
+      "article_id": "article-c93e85b7abc8ab72dd4e",
+      "version_id": "version-be9e1a20567f565ee30e",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국내 최대 채권형펀드 새 주인에 KB운용…'내일드림 초단기채' 1.9조",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447365",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T02:10:12.610883+00:00",
+      "institutions": [
+        "KB자산운용"
+      ]
+    },
+    {
+      "article_id": "article-b5ec3c39187fd046568d",
+      "version_id": "version-31e75a05fee5fa55a4bb",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한화증권·KB증권, 토큰증권 제도화 앞두고 사모사채·사모 MMF 함께 준비",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447405",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T02:10:12.610883+00:00",
+      "institutions": [
+        "한화투자증권",
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-acfb22ae95218de3f810",
+      "version_id": "version-9f8d7cb5ec35cee4aca6",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금융정보업체까지 뚫렸다…거래소·금투협 이어 에프앤가이드도 연쇄 해킹",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447369",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T02:10:12.610883+00:00",
+      "institutions": [
+        "금융투자협회"
+      ]
+    },
+    {
+      "article_id": "article-544756fb7dda8ae3f889",
+      "version_id": "version-c801f2f0c00e9e87aeb4",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[자본시장委 출범 임박] 전권 받은 김용범…금융위와 '불편한 동거'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447353",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T02:10:12.610883+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-043c909fcf2294b803f6",
+      "version_id": "version-b5bdd833981e519cecad",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB증권, HD하이드로젠 2천억 투자…중복 상장 뚫는 엑시트 플랜은",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447322",
+      "published_date": "2026-12-01",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-01T02:10:12.610883+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
     {
       "article_id": "article-fba17d735c5b1f924f40",
       "version_id": "version-e168835175f9e7e49d9b",

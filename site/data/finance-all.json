@@ -1,11 +1,71 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-ee95f97489bef81ebed9",
-  "generated_at": "2026-12-01T18:35:54.781156+00:00",
+  "generation_id": "finance-da81a14391ddb622dbf6",
+  "generated_at": "2026-12-02T16:10:40.347409+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 222,
+  "count": 226,
   "articles": [
+    {
+      "article_id": "article-25a4d405b86f81b614fd",
+      "version_id": "version-c9166ce21204273457ed",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "신한투자증권, 미국주식 24시간 거래 서비스 오픈",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1048546",
+      "published_date": null,
+      "published_at": "2026-12-02T04:16:48.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T16:10:40.347409+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
+    {
+      "article_id": "article-c75c5ef39de52d5768b3",
+      "version_id": "version-163f8ab97ca48f68c51f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금융위, 가상자산 시세조종 2건 적발…핀플루언서·API 악용",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447707",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T16:10:40.347409+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-6cf16ebdc0fe47c864cf",
+      "version_id": "version-043dbd321f658d4d2860",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금감원 \"증권사 PRS, 주식·파생상품 아닌 대출채권\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447715",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T16:10:40.347409+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-1995cd6f5e38d6729038",
+      "version_id": "version-5c40a695c33c0402983b",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[부고] 최병확(NH투자증권 인프라투자1부장)씨 부친상",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447688",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T16:10:40.347409+00:00",
+      "institutions": [
+        "NH투자증권"
+      ]
+    },
     {
       "article_id": "article-e13a10fb043a16a85a71",
       "version_id": "version-ed1abc6efb56338cc2d4",

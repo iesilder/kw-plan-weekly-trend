@@ -1185,23 +1185,44 @@
         "suggested_topic_id": "risk"
       },
       "duplicate_context": {}
+    },
+    "a75520d828aaf62e34f1f9d6d6f542544a536b545eea23895bf629a886336fde": {
+      "issue_id": "issue-2fed432063276d910870",
+      "input_fingerprint": "a75520d828aaf62e34f1f9d6d6f542544a536b545eea23895bf629a886336fde",
+      "input_evidence_ids": [
+        "version-9368d2595dd7f14cdb34"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-12-02T23:53:36.977926+00:00",
+      "result": {
+        "check_points": [
+          "원문 보도자료에서 수사기관 통보 대상과 사유를 확인",
+          "해당 금융위원회 회의의 의결 내용을 검토",
+          "가상자산시장 시세조종 관련 후속 조치 사항을 파악"
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "금융위원회 정례회의 보도자료 제목에 따르면 가상자산시장 시세조종 혐의자에 대한 수사기관 통보가 의결되어, 관련 정책 및 규제 리스크 점검이 필요하므로 검토 후보로 적절합니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      },
+      "duplicate_context": {}
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-01T18:36:30.454180+00:00",
-    "completed_at": "2026-12-01T18:36:32.434978+00:00",
+    "attempted_at": "2026-12-02T23:53:35.857626+00:00",
+    "completed_at": "2026-12-02T23:53:36.977926+00:00",
     "status": "success",
     "error_code": null,
     "request_count": 1,
-    "eligible_count": 45,
-    "completed_count": 4,
-    "cached_count": 41,
+    "eligible_count": 46,
+    "completed_count": 1,
+    "cached_count": 45,
     "failed_count": 0,
     "fingerprints": [
-      "44a71cf0e887cd093e9b3701f2840b3bf7d38841c977fd8f45720e8d6d962bc8",
-      "1a3a3ee2769d1200e4ecdd8377accd6a9480adfa39e3337bc0932a8c328373ca",
-      "3d6148bc9a6e4a5aa75c42bd7fc276cb2f238da6a0fd836fcad6abc08f5bcc23",
-      "8e5b8b142160810ea145d661c17265c0f8a8bc15dd9a49994e9d1764a4d42758"
+      "a75520d828aaf62e34f1f9d6d6f542544a536b545eea23895bf629a886336fde"
     ]
   },
   "failures": {

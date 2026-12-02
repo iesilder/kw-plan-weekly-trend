@@ -1,32 +1,54 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-353df0490ed8d5f98f9d",
-  "generated_at": "2026-12-02T16:10:40.347409+00:00",
+  "generation_id": "live-12ff2e62e67fd2d7b2db",
+  "generated_at": "2026-12-02T23:53:36.985189+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-01T18:36:30.454180+00:00",
-    "completed_at": "2026-12-01T18:36:32.434978+00:00",
+    "attempted_at": "2026-12-02T23:53:35.857626+00:00",
+    "completed_at": "2026-12-02T23:53:36.977926+00:00",
     "status": "success",
     "error_code": null,
     "request_count": 1,
-    "eligible_count": 45,
-    "completed_count": 4,
-    "cached_count": 41,
+    "eligible_count": 46,
+    "completed_count": 1,
+    "cached_count": 45,
     "failed_count": 0
   },
   "counts": {
     "blocked": 13,
-    "completed": 45,
+    "completed": 46,
     "stale": 0,
     "failed": 0,
     "not_analyzed": 0,
-    "eligible": 45
+    "eligible": 46
   },
   "items": {
+    "issue-2fed432063276d910870": {
+      "status": "completed",
+      "reason_code": null,
+      "input_fingerprint": "a75520d828aaf62e34f1f9d6d6f542544a536b545eea23895bf629a886336fde",
+      "input_evidence_ids": [
+        "version-9368d2595dd7f14cdb34"
+      ],
+      "result_fingerprint": "a75520d828aaf62e34f1f9d6d6f542544a536b545eea23895bf629a886336fde",
+      "analyzed_at": "2026-12-02T23:53:36.977926+00:00",
+      "error_code": null,
+      "result": {
+        "check_points": [
+          "원문 보도자료에서 수사기관 통보 대상과 사유를 확인",
+          "해당 금융위원회 회의의 의결 내용을 검토",
+          "가상자산시장 시세조종 관련 후속 조치 사항을 파악"
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "금융위원회 정례회의 보도자료 제목에 따르면 가상자산시장 시세조종 혐의자에 대한 수사기관 통보가 의결되어, 관련 정책 및 규제 리스크 점검이 필요하므로 검토 후보로 적절합니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      }
+    },
     "issue-c2cf38f4243f42860995": {
       "status": "completed",
       "reason_code": null,

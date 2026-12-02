@@ -1,11 +1,41 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-da81a14391ddb622dbf6",
-  "generated_at": "2026-12-02T16:10:40.347409+00:00",
+  "generation_id": "finance-7454dc459a39f9ad0774",
+  "generated_at": "2026-12-02T23:52:42.266031+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 226,
+  "count": 229,
   "articles": [
+    {
+      "article_id": "article-fe9297f4e7cfded5d0cf",
+      "version_id": "version-f3a52f66731c2795cc52",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證 \"美 전력 인프라 규제완화, 삼성전자·SK하이닉스 수혜\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447763",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T23:52:42.266031+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-1f256db20aaa8fb234f7",
+      "version_id": "version-2ff77eb7d879714aca68",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "새마을금고중앙회, 내년 상반기 주식 거래증권사 9곳 뽑는다",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447785",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T23:52:42.266031+00:00",
+      "institutions": [
+        "새마을금고중앙회"
+      ]
+    },
     {
       "article_id": "article-25a4d405b86f81b614fd",
       "version_id": "version-c9166ce21204273457ed",
@@ -49,6 +79,21 @@
       "fetched_at": "2026-12-02T16:10:40.347409+00:00",
       "institutions": [
         "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-2fed432063276d910870",
+      "version_id": "version-9368d2595dd7f14cdb34",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결",
+      "source_url": "https://www.fsc.go.kr/no010101/88297",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-02T23:52:42.266031+00:00",
+      "institutions": [
+        "금융위원회"
       ]
     },
     {

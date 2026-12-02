@@ -1,32 +1,93 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-353df0490ed8d5f98f9d",
-  "generated_at": "2026-12-02T16:10:40.347409+00:00",
+  "generation_id": "live-12ff2e62e67fd2d7b2db",
+  "generated_at": "2026-12-02T23:53:51.924302+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "completed": 36,
-    "pending": 0,
-    "stale": 0,
-    "failed": 8,
     "unavailable": 1,
     "not_applicable": 13,
-    "eligible": 45
+    "failed": 8,
+    "pending": 0,
+    "completed": 37,
+    "stale": 0,
+    "eligible": 46
   },
   "last_attempt": {
-    "attempted_at": "2026-12-01T18:36:32.444765+00:00",
-    "completed_at": "2026-12-01T18:36:46.688933+00:00",
+    "attempted_at": "2026-12-02T23:53:36.994872+00:00",
+    "completed_at": "2026-12-02T23:53:51.909607+00:00",
     "status": "partial_success",
     "error_code": null,
     "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 4,
-    "cached_count": 4,
+    "completed_count": 1,
+    "cached_count": 3,
     "failed_count": 1
   },
   "items": {
+    "issue-2fed432063276d910870": {
+      "status": "completed",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-9368d2595dd7f14cdb34"
+      ],
+      "source_url": "https://www.fsc.go.kr/no010101/88297",
+      "source_name": "금융위원회 · 보도자료",
+      "input_fingerprint": "fb2094ffa829eb270dc2cfc611e9dc4cf21fda00a31fbd2d7bb088585445219a",
+      "result_fingerprint": "fb2094ffa829eb270dc2cfc611e9dc4cf21fda00a31fbd2d7bb088585445219a",
+      "analyzed_at": "2026-12-02T23:53:51.909583+00:00",
+      "body_hash": "4a1bc594772a449b08e99e53f5a654b0fa0da559f29355767d626b70dfde59fe",
+      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "금융위원회는 ’26.12.2일 제21차 정례회의에서 가상자산시장 시세조종 사건 2건의 혐의자에 대해 수사기관 통보 조치를 의결함"
+          },
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "첫 번째 사건은 핀플루언서 투자자가 고가매수와 허수매수 주문 및 본인의 투자기법을 역이용해 일반투자자를 유인하여 시세를 조종한 사건임"
+          },
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "두 번째 사건은 혐의자가 다수의 타인 API 키를 대여받아 타인 계정으로 주문을 반복하고 본인 계정으로 고가매수 주문을 병행 제출하여 시세조종한 사건임"
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "금융당국은 가상자산시장 불공정거래 사전 예방과 이용자 보호에 총력을 기울이고 적발된 불공정거래 행위를 엄중히 조치할 계획임"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "금융위원회가 ’26.12.2일 제21차 정례회의에서 가상자산시장 시세조종 사건(2건) 혐의자에 대해 수사기관 통보 조치를 의결함"
+        },
+        "stage": "인가·승인",
+        "why_candidate": "가상자산시장 시세조종 혐의자에 대한 수사기관 통보 의결 내용을 증권사 경영기획 차원에서 모니터링하기 위함",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "1. 조치 개요 금융위원회는 ’26.12.2일 제21차 정례회의에서 가상자산시장 시세조종 사건(2건) 혐의자에 대해 ‘수사기관 통보’ 조치를 의"
+          },
+          {
+            "id": "p3",
+            "quote": "있음 앞으로도 금융당국은 가상자산시장의 불공정거래의 사전 예방과 이용자 보호에 총력을 기울이는 한편, 적발된 불공정거래 행위에 대해서는 엄중히"
+          }
+        ]
+      }
+    },
     "issue-c2cf38f4243f42860995": {
       "status": "completed",
       "reason_code": null,
@@ -1239,7 +1300,7 @@
       "result_fingerprint": "fedbbac597720d7a2da2ebe89279391ebee754558201c15c07ae0dc35910f6d3",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
+      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -1422,7 +1483,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-11-30T11:01:23.540371+00:00",
+      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
       "truncated": false,
       "result": {
         "key_change": {
@@ -1500,7 +1561,7 @@
       "result_fingerprint": "d2e436cce605442af0202da9045197da0003a5b17c83c3090b5a636f0a92b6b2",
       "analyzed_at": "2026-11-19T03:32:08.791345+00:00",
       "body_hash": "fec15d1be09549c08feded39a1e26ddcae402b977d4f7d6f75f35cdd0875cb6a",
-      "body_fetched_at": "2026-11-19T03:32:00.127410+00:00",
+      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
       "truncated": false,
       "result": {
         "key_change": {

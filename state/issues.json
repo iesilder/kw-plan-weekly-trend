@@ -1,8 +1,47 @@
 {
   "schema_version": "1.0",
   "is_demo": false,
-  "generation_id": "live-353df0490ed8d5f98f9d",
+  "generation_id": "live-12ff2e62e67fd2d7b2db",
   "issues": [
+    {
+      "issue_id": "issue-2fed432063276d910870",
+      "title": "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결",
+      "company": "금융위원회",
+      "company_ids": [],
+      "companies": [
+        "금융위원회"
+      ],
+      "topic_id": "digital",
+      "topic": "신사업·상품·고객전략",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(가상자산)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-9368d2595dd7f14cdb34"
+      ],
+      "detail_path": "data/issues/issue-2fed432063276d910870.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "금융위원회 · 보도자료",
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T23:52:42.266031+00:00",
+      "matched_keywords": [
+        "가상자산"
+      ],
+      "matched_topic_ids": [
+        "digital"
+      ],
+      "tags": [
+        "디지털자산"
+      ],
+      "event_stage": "변경·확대",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_06ff3f3f95045b8f"
+    },
     {
       "issue_id": "issue-c2cf38f4243f42860995",
       "title": "NH투자증권에 해킹 피해…고객 포함 '5천102명' 정보 유출",

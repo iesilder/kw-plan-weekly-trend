@@ -1,8 +1,48 @@
 {
   "schema_version": "1.0",
   "is_demo": false,
-  "generation_id": "live-12ff2e62e67fd2d7b2db",
+  "generation_id": "live-b454f3efa3e13336d22f",
   "issues": [
+    {
+      "issue_id": "issue-dc4a3b369c5ba96c941c",
+      "title": "디지털자산법 놓고 모인 정무위…논의는 '거래소 지분 제한'에 쏠려",
+      "company": "국회",
+      "company_ids": [],
+      "companies": [
+        "국회"
+      ],
+      "topic_id": "digital",
+      "topic": "신사업·상품·고객전략",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(디지털, 디지털자산)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-ea58700fe3b3376bf8c6"
+      ],
+      "detail_path": "data/issues/issue-dc4a3b369c5ba96c941c.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "published_at": null,
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "matched_keywords": [
+        "디지털",
+        "디지털자산"
+      ],
+      "matched_topic_ids": [
+        "digital"
+      ],
+      "tags": [
+        "디지털자산"
+      ],
+      "event_stage": "검토",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_4f5b3edf25e4ff4a"
+    },
     {
       "issue_id": "issue-2fed432063276d910870",
       "title": "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결",

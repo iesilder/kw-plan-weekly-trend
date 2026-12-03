@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-12ff2e62e67fd2d7b2db",
-  "generated_at": "2026-12-02T23:53:36.985189+00:00",
+  "generation_id": "live-b454f3efa3e13336d22f",
+  "generated_at": "2026-12-03T18:13:05.405529+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
@@ -23,10 +23,22 @@
     "completed": 46,
     "stale": 0,
     "failed": 0,
-    "not_analyzed": 0,
-    "eligible": 46
+    "not_analyzed": 1,
+    "eligible": 47
   },
   "items": {
+    "issue-dc4a3b369c5ba96c941c": {
+      "status": "not_analyzed",
+      "reason_code": null,
+      "input_fingerprint": "b1060984f0668979a6b5fd3f54459e7edac257b3bdd6542c1546d90ad885c0de",
+      "input_evidence_ids": [
+        "version-ea58700fe3b3376bf8c6"
+      ],
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "error_code": null,
+      "result": null
+    },
     "issue-2fed432063276d910870": {
       "status": "completed",
       "reason_code": null,

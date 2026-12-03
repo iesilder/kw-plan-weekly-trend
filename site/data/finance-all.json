@@ -1,11 +1,43 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-7454dc459a39f9ad0774",
-  "generated_at": "2026-12-02T23:52:42.266031+00:00",
+  "generation_id": "finance-40aec877baa06e38ec4d",
+  "generated_at": "2026-12-03T18:13:05.405529+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 229,
+  "count": 237,
   "articles": [
+    {
+      "article_id": "article-06172026baf9b8e158cb",
+      "version_id": "version-dae2df37791342b97bf2",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "하나금융그룹, 하나증권·하나캐피탈 CEO 후보 추천 단행",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1048697",
+      "published_date": null,
+      "published_at": "2026-12-03T08:19:53.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "하나금융지주",
+        "하나증권",
+        "하나캐피탈"
+      ]
+    },
+    {
+      "article_id": "article-b9f141e8da258d03d041",
+      "version_id": "version-2644799672129cc54e1f",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "신한투자증권, 미성년자 신규 계좌개설 전년 동기 대비 157% 증가… 자녀 투자 관심 확대",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1048617",
+      "published_date": null,
+      "published_at": "2026-12-03T00:58:32.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
     {
       "article_id": "article-fe9297f4e7cfded5d0cf",
       "version_id": "version-f3a52f66731c2795cc52",
@@ -22,6 +54,81 @@
       ]
     },
     {
+      "article_id": "article-f393bed32a0eaae239cc",
+      "version_id": "version-e0752d22c6eee8ce6801",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"회장 후보 모두 자본시장으로\"…신한증권 존재감 커진다",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447946",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "신한증권"
+      ]
+    },
+    {
+      "article_id": "article-cade181a51f99bc75c99",
+      "version_id": "version-5ef58c5b9e2c57cdba16",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "하나증권, '투톱 체제' 전환 승부수…실적 반등 발판으로 IB·WM 강화(종합)",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447953",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "하나증권"
+      ]
+    },
+    {
+      "article_id": "article-588836c0217a4779f894",
+      "version_id": "version-a4b6893d8f7f0ca9ab44",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "하나증권, 각자대표 체제로…관리대표 정영균·WM 박재현 내정(상보)",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447948",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "하나증권"
+      ]
+    },
+    {
+      "article_id": "article-49a2cffedb465d8fd4da",
+      "version_id": "version-706431c02581f8235ec8",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "'국민연금 소재' 전주 거점 금융기관 53개사…연초 대비 3배",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447929",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
+    {
+      "article_id": "article-467212537c9a34523c5a",
+      "version_id": "version-3281670ccec4687d65f1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한국금융지주, 회사채 수요예측서 모집액의 5배 주문…2·3년물 모두 언더",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447941",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "한국투자금융지주"
+      ]
+    },
+    {
       "article_id": "article-1f256db20aaa8fb234f7",
       "version_id": "version-2ff77eb7d879714aca68",
       "source_id": "einfomax-s1n2",
@@ -34,6 +141,21 @@
       "fetched_at": "2026-12-02T23:52:42.266031+00:00",
       "institutions": [
         "새마을금고중앙회"
+      ]
+    },
+    {
+      "article_id": "article-1b3fb23648fc296453f3",
+      "version_id": "version-15dce60fc8e9bf12a13e",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "신한투자증권, 정상혁·이선훈 각자대표 체제로",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447947",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-03T18:13:05.405529+00:00",
+      "institutions": [
+        "신한투자증권"
       ]
     },
     {

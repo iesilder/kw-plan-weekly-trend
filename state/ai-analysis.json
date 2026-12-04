@@ -1209,20 +1209,94 @@
         "suggested_topic_id": "risk"
       },
       "duplicate_context": {}
+    },
+    "4dc91c5300662d1c076fc078c8abb6185ea6114a4649db20d90bc66bd33877de": {
+      "issue_id": "issue-ccb5483e895dc236866f",
+      "input_fingerprint": "4dc91c5300662d1c076fc078c8abb6185ea6114a4649db20d90bc66bd33877de",
+      "input_evidence_ids": [
+        "version-7a3d12863a87cdacbefb"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-12-04T02:53:08.159724+00:00",
+      "result": {
+        "check_points": [
+          "자본시장 대전환위원회의 출범 목적과 주요 논의 사항을 원문에서 확인해야 한다.",
+          "글로벌 스탠더드 부합을 위한 구체적인 제도 개선 계획이 포함되어 있는지 살펴봐야 한다.",
+          "우리 경제 위상에 걸맞는 자본시장 도약을 위한 향후 일정과 과제를 점검해야 한다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "보도참고 제목에 따르면 자본시장 대전환위원회가 출범하여 글로벌 스탠더드에 부합하고 우리 경제 위상에 걸맞는 자본시장 도약 계기를 마련한다고 언급되므로, 정책 및 제도 변화 가능성을 검토할 필요가 있다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      },
+      "duplicate_context": {}
+    },
+    "b1060984f0668979a6b5fd3f54459e7edac257b3bdd6542c1546d90ad885c0de": {
+      "issue_id": "issue-dc4a3b369c5ba96c941c",
+      "input_fingerprint": "b1060984f0668979a6b5fd3f54459e7edac257b3bdd6542c1546d90ad885c0de",
+      "input_evidence_ids": [
+        "version-ea58700fe3b3376bf8c6"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-12-04T02:53:08.159724+00:00",
+      "result": {
+        "check_points": [
+          "정무위원회 회의에서 디지털자산법과 관련하여 어떤 쟁점이 논의되었는지 원문 기사에서 확인해야 한다.",
+          "거래소 지분 제한과 관련된 의원들의 주요 발언과 입장을 살펴봐야 한다.",
+          "향후 디지털자산 관련 입법 논의의 향방을 점검해야 한다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "기사 제목에 따르면 정무위원회에서 디지털자산법 논의 중 거래소 지분 제한에 논의가 쏠렸다고 하므로, 관련 규제 및 정책 변화를 검토할 필요가 있다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      },
+      "duplicate_context": {}
+    },
+    "4ded117e67f8182f3d41a79e5cb3196701b21a47987115bac7d66f85284d05e3": {
+      "issue_id": "issue-8023aca103a0a9cf5221",
+      "input_fingerprint": "4ded117e67f8182f3d41a79e5cb3196701b21a47987115bac7d66f85284d05e3",
+      "input_evidence_ids": [
+        "version-239b0a159a46616d31c6"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-12-04T02:53:08.159724+00:00",
+      "result": {
+        "check_points": [
+          "토스증권이 획득한 해외주식 소수점 거래 본인가의 구체적인 의미를 원문 기사에서 확인해야 한다.",
+          "혁신금융 서비스 지정 이후 본인가에 이르는 과정에서 변화된 내용을 살펴봐야 한다.",
+          "향후 서비스 운영과 관련하여 추가로 요구되는 사항이 있는지 점검해야 한다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "기사 제목에 따르면 토스증권이 해외주식 소수점 거래 본인가를 획득했다고 하므로, 신사업 및 관련 서비스의 제도적 승인 사항을 검토할 필요가 있다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "digital"
+      },
+      "duplicate_context": {}
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-02T23:53:35.857626+00:00",
-    "completed_at": "2026-12-02T23:53:36.977926+00:00",
+    "attempted_at": "2026-12-04T02:53:04.780430+00:00",
+    "completed_at": "2026-12-04T02:53:08.159724+00:00",
     "status": "success",
     "error_code": null,
     "request_count": 1,
-    "eligible_count": 46,
-    "completed_count": 1,
-    "cached_count": 45,
+    "eligible_count": 49,
+    "completed_count": 3,
+    "cached_count": 46,
     "failed_count": 0,
     "fingerprints": [
-      "a75520d828aaf62e34f1f9d6d6f542544a536b545eea23895bf629a886336fde"
+      "4dc91c5300662d1c076fc078c8abb6185ea6114a4649db20d90bc66bd33877de",
+      "b1060984f0668979a6b5fd3f54459e7edac257b3bdd6542c1546d90ad885c0de",
+      "4ded117e67f8182f3d41a79e5cb3196701b21a47987115bac7d66f85284d05e3"
     ]
   },
   "failures": {

@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
+      "body_fetched_at": "2026-12-04T02:53:08.177462+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -3107,6 +3107,69 @@
           }
         ]
       }
+    },
+    "issue-8023aca103a0a9cf5221": {
+      "metadata_fingerprint": "6b10e77aba01285ac71de820890ea1c774df181e93913caea2d1a479b949bd57",
+      "input_fingerprint": "304c323e0a38600c84b6a40c8062fcf22b82d877b5ae386a6655a75f6d9732d1",
+      "evidence_ids": [
+        "version-239b0a159a46616d31c6"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448059",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "37201838ec27f5387f46724db06a6fad7b1a6a4d6dfea53497adc9140d18bc81",
+      "body_fetched_at": "2026-12-04T02:53:08.177462+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-04T02:53:21.697517+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "토스증권은 지난 3월 인가를 신청한 지 약 9개월 만인 전날 금융위원회 의결로 투자매매업 인가를 획득함"
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "인가 단위는 지분증권 및 집합투자증권에 대한 투자매매업이며 업무 범위는 해외 상장 주권과 집합투자증권의 소수점 거래 매매로 한정됨"
+          },
+          {
+            "evidence_ids": [
+              "p2",
+              "p7"
+            ],
+            "text": "혁신금융서비스 특례로 운영해 오던 해외주식 소수점 거래를 2년마다 지정 기간을 연장할 필요 없이 정식 제공할 수 있게 됨"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p2"
+          ],
+          "text": "토스증권이 해외주식 소수점 거래를 위한 투자매매업 본인가를 획득함"
+        },
+        "stage": "인가·승인",
+        "why_candidate": "토스증권의 해외주식 소수점 거래 서비스 본인가 획득 및 제도적 지위 변경 내용을 다룸",
+        "evidence": [
+          {
+            "id": "p2",
+            "quote": "투자매매업 본인가를 받았다. 그동안 혁신금융서비스로 운영해 온 소수점 거래를 앞으로는 2년"
+          },
+          {
+            "id": "p3",
+            "quote": "전날 금융위원회 의결로 투자매매업 인가를 획득했다. 지난 3월 인가를 신청한 지 약 9개월"
+          },
+          {
+            "id": "p4",
+            "quote": "집합투자증권에 대한 투자매매업 두 가지다. 업무 범위는 해외에 상장된 주권과 집합투자증권의"
+          },
+          {
+            "id": "p7",
+            "quote": "기존에는 2년마다 지정 기간을 연장해야 했지만, 이번에 정식 인가를 받으면서 별도 연장 절"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -3260,7 +3323,7 @@
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-12-02T23:53:36.994872+00:00",
+      "checked_at": "2026-12-04T02:53:08.177462+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3292,7 +3355,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-02T23:53:36.994872+00:00",
+      "checked_at": "2026-12-04T02:53:08.177462+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -3401,17 +3464,39 @@
       "checked_at": "2026-12-02T23:53:36.994872+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-8023aca103a0a9cf5221": {
+      "metadata_fingerprint": "6b10e77aba01285ac71de820890ea1c774df181e93913caea2d1a479b949bd57",
+      "checked_at": "2026-12-04T02:53:08.177462+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-ccb5483e895dc236866f": {
+      "metadata_fingerprint": "af30db2a5ed5ab1746493015da128820d58ca57a52164457d80459e8feb02b50",
+      "checked_at": "2026-12-04T02:53:08.177462+00:00",
+      "reason_code": "output_invalid_shape",
+      "status": "failed",
+      "input_fingerprint": "8b2c1478a1faefc8d038529cb644f734c57ca774159c4e1622a861ea5b6ce090",
+      "body_hash": "978d371da3c6a9d27796bb1278d0f5f7003e63c04a2e83fd2534b3d0e9585fe6"
+    },
+    "issue-dc4a3b369c5ba96c941c": {
+      "metadata_fingerprint": "20755e51876691ab8bd0215513ba72664f50babdfcf6d3cec2851539906ff90b",
+      "checked_at": "2026-12-04T02:53:08.177462+00:00",
+      "reason_code": "output_number_mismatch",
+      "status": "failed",
+      "input_fingerprint": "e8cc85db6c11eb8b089e5b029a4f09606431b4f0d015e9f5e8a66d78c99555c6",
+      "body_hash": "b59d0263627b4b39022172b127e75022b936e4855d6e2c3e48ebb56de538ed03"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-02T23:53:36.994872+00:00",
-    "completed_at": "2026-12-02T23:53:51.909607+00:00",
+    "attempted_at": "2026-12-04T02:53:08.177462+00:00",
+    "completed_at": "2026-12-04T02:53:21.697543+00:00",
     "status": "partial_success",
-    "error_code": null,
+    "error_code": "partial_invalid_output",
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 1,
-    "cached_count": 3,
-    "failed_count": 1
+    "cached_count": 1,
+    "failed_count": 3
   }
 }

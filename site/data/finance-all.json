@@ -1,11 +1,71 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-40aec877baa06e38ec4d",
-  "generated_at": "2026-12-03T18:13:05.405529+00:00",
+  "generation_id": "finance-0daf838814d5584444d2",
+  "generated_at": "2026-12-04T02:52:11.726082+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 237,
+  "count": 242,
   "articles": [
+    {
+      "article_id": "article-8023aca103a0a9cf5221",
+      "version_id": "version-239b0a159a46616d31c6",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "토스증권, 해외주식 소수점 거래 본인가…혁신금융으로 시작한 지 4년여만",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448059",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-04T02:52:11.726082+00:00",
+      "institutions": [
+        "토스증권"
+      ]
+    },
+    {
+      "article_id": "article-6b25d1b488d665876720",
+      "version_id": "version-705d831bfb46fb9c6226",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "금융위원회 인사보도(사무처장)",
+      "source_url": "https://www.fsc.go.kr/no010101/88313",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-04T02:52:11.726082+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-254e80fafae344f8cf28",
+      "version_id": "version-638b402cd0f1d3f03e69",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한국투자증권, 美 주식 시세 서비스 전면 확대…주간 거래 시간대까지",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448049",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-04T02:52:11.726082+00:00",
+      "institutions": [
+        "한국투자증권"
+      ]
+    },
+    {
+      "article_id": "article-14c4b4e818248056f0a8",
+      "version_id": "version-b7e8ab90d0522f74dcd5",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB증권, 한투 'K-파워 3' 펀드 PBS 전량 수주…728억 규모",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448022",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-04T02:52:11.726082+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
     {
       "article_id": "article-06172026baf9b8e158cb",
       "version_id": "version-dae2df37791342b97bf2",
@@ -66,6 +126,21 @@
       "fetched_at": "2026-12-03T18:13:05.405529+00:00",
       "institutions": [
         "신한증권"
+      ]
+    },
+    {
+      "article_id": "article-e308b416cc15fd6077ca",
+      "version_id": "version-369c1b45171c3e5da6de",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "source_url": "https://www.fsc.go.kr/no010101/88308",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-04T02:52:11.726082+00:00",
+      "institutions": [
+        "금융위원회"
       ]
     },
     {

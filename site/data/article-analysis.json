@@ -1,35 +1,115 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-b454f3efa3e13336d22f",
-  "generated_at": "2026-12-03T18:13:05.405529+00:00",
+  "generation_id": "live-741e2c1a8c9c036e30a1",
+  "generated_at": "2026-12-04T02:53:21.713235+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "failed": 8,
-    "unavailable": 1,
-    "pending": 1,
-    "completed": 37,
     "stale": 0,
+    "failed": 10,
+    "pending": 0,
+    "completed": 38,
+    "unavailable": 1,
     "not_applicable": 13,
-    "eligible": 47
+    "eligible": 49
   },
   "last_attempt": {
-    "attempted_at": "2026-12-02T23:53:36.994872+00:00",
-    "completed_at": "2026-12-02T23:53:51.909607+00:00",
+    "attempted_at": "2026-12-04T02:53:08.177462+00:00",
+    "completed_at": "2026-12-04T02:53:21.697543+00:00",
     "status": "partial_success",
-    "error_code": null,
+    "error_code": "partial_invalid_output",
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 1,
-    "cached_count": 3,
-    "failed_count": 1
+    "cached_count": 1,
+    "failed_count": 3
   },
   "items": {
-    "issue-dc4a3b369c5ba96c941c": {
-      "status": "pending",
+    "issue-8023aca103a0a9cf5221": {
+      "status": "completed",
       "reason_code": null,
+      "evidence_ids": [
+        "version-239b0a159a46616d31c6"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448059",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": "304c323e0a38600c84b6a40c8062fcf22b82d877b5ae386a6655a75f6d9732d1",
+      "result_fingerprint": "304c323e0a38600c84b6a40c8062fcf22b82d877b5ae386a6655a75f6d9732d1",
+      "analyzed_at": "2026-12-04T02:53:21.697517+00:00",
+      "body_hash": "37201838ec27f5387f46724db06a6fad7b1a6a4d6dfea53497adc9140d18bc81",
+      "body_fetched_at": "2026-12-04T02:53:08.177462+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "토스증권은 지난 3월 인가를 신청한 지 약 9개월 만인 전날 금융위원회 의결로 투자매매업 인가를 획득함"
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "인가 단위는 지분증권 및 집합투자증권에 대한 투자매매업이며 업무 범위는 해외 상장 주권과 집합투자증권의 소수점 거래 매매로 한정됨"
+          },
+          {
+            "evidence_ids": [
+              "p2",
+              "p7"
+            ],
+            "text": "혁신금융서비스 특례로 운영해 오던 해외주식 소수점 거래를 2년마다 지정 기간을 연장할 필요 없이 정식 제공할 수 있게 됨"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p2"
+          ],
+          "text": "토스증권이 해외주식 소수점 거래를 위한 투자매매업 본인가를 획득함"
+        },
+        "stage": "인가·승인",
+        "why_candidate": "토스증권의 해외주식 소수점 거래 서비스 본인가 획득 및 제도적 지위 변경 내용을 다룸",
+        "evidence": [
+          {
+            "id": "p2",
+            "quote": "투자매매업 본인가를 받았다. 그동안 혁신금융서비스로 운영해 온 소수점 거래를 앞으로는 2년"
+          },
+          {
+            "id": "p3",
+            "quote": "전날 금융위원회 의결로 투자매매업 인가를 획득했다. 지난 3월 인가를 신청한 지 약 9개월"
+          },
+          {
+            "id": "p4",
+            "quote": "집합투자증권에 대한 투자매매업 두 가지다. 업무 범위는 해외에 상장된 주권과 집합투자증권의"
+          },
+          {
+            "id": "p7",
+            "quote": "기존에는 2년마다 지정 기간을 연장해야 했지만, 이번에 정식 인가를 받으면서 별도 연장 절"
+          }
+        ]
+      }
+    },
+    "issue-ccb5483e895dc236866f": {
+      "status": "failed",
+      "reason_code": "output_invalid_shape",
+      "evidence_ids": [
+        "version-7a3d12863a87cdacbefb"
+      ],
+      "source_url": "https://www.fsc.go.kr/no010101/88306",
+      "source_name": "금융위원회 · 보도자료",
+      "input_fingerprint": null,
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "body_hash": null,
+      "body_fetched_at": null,
+      "truncated": false,
+      "result": null
+    },
+    "issue-dc4a3b369c5ba96c941c": {
+      "status": "failed",
+      "reason_code": "output_number_mismatch",
       "evidence_ids": [
         "version-ea58700fe3b3376bf8c6"
       ],
@@ -1499,7 +1579,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
+      "body_fetched_at": "2026-12-04T02:53:08.177462+00:00",
       "truncated": false,
       "result": {
         "key_change": {

@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-0daf838814d5584444d2",
-  "generated_at": "2026-12-04T02:52:11.726082+00:00",
+  "generation_id": "finance-772daafa27bfdcb1ff8d",
+  "generated_at": "2026-12-05T01:51:13.118775+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 242,
+  "count": 243,
   "articles": [
+    {
+      "article_id": "article-c2807deb3e610795fc68",
+      "version_id": "version-a09b8134bf25ddcc5e4a",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "'KRX 반도체' 거래증거금률 2.8%p 인상…전 기초자산 중 최대폭 상향",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448169",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-05T01:51:13.118775+00:00",
+      "institutions": [
+        "한국거래소"
+      ]
+    },
     {
       "article_id": "article-8023aca103a0a9cf5221",
       "version_id": "version-239b0a159a46616d31c6",

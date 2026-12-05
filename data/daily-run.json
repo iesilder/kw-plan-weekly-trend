@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date_kst": "2026-12-04",
-  "started_at": "2026-12-04T02:52:11.726082+00:00",
-  "completed_at": "2026-12-04T02:53:26.360571+00:00",
+  "date_kst": "2026-12-05",
+  "started_at": "2026-12-05T10:10:19.730045+00:00",
+  "completed_at": "2026-12-05T10:11:32.716120+00:00",
   "status": "partial_success",
   "stages": {
     "collection": {
@@ -10,12 +10,12 @@
       "error_code": null
     },
     "titles": {
-      "status": "success",
+      "status": "cached",
       "error_code": null
     },
     "articles": {
       "status": "partial_success",
-      "error_code": "partial_invalid_output"
+      "error_code": null
     }
   }
 }

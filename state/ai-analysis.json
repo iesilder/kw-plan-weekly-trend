@@ -1284,20 +1284,16 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-04T02:53:04.780430+00:00",
-    "completed_at": "2026-12-04T02:53:08.159724+00:00",
-    "status": "success",
+    "attempted_at": "2026-12-05T10:11:18.442470+00:00",
+    "completed_at": "2026-12-05T10:11:18.442470+00:00",
+    "status": "cached",
     "error_code": null,
-    "request_count": 1,
+    "request_count": 0,
     "eligible_count": 49,
-    "completed_count": 3,
-    "cached_count": 46,
+    "completed_count": 0,
+    "cached_count": 49,
     "failed_count": 0,
-    "fingerprints": [
-      "4dc91c5300662d1c076fc078c8abb6185ea6114a4649db20d90bc66bd33877de",
-      "b1060984f0668979a6b5fd3f54459e7edac257b3bdd6542c1546d90ad885c0de",
-      "4ded117e67f8182f3d41a79e5cb3196701b21a47987115bac7d66f85284d05e3"
-    ]
+    "fingerprints": []
   },
   "failures": {
     "101df6aece80efda1804316fe3517d5260db894c3f51acb3521fa0f7b116dbf3": {

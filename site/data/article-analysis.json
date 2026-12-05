@@ -1,30 +1,30 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-336fa931cb872d9cb60e",
-  "generated_at": "2026-12-05T01:51:13.118775+00:00",
+  "generation_id": "live-3060b89801efc3529a8c",
+  "generated_at": "2026-12-05T10:11:28.062717+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "stale": 0,
-    "pending": 0,
     "unavailable": 1,
-    "not_applicable": 13,
+    "pending": 0,
     "completed": 38,
+    "not_applicable": 13,
     "failed": 10,
+    "stale": 0,
     "eligible": 49
   },
   "last_attempt": {
-    "attempted_at": "2026-12-04T02:53:08.177462+00:00",
-    "completed_at": "2026-12-04T02:53:21.697543+00:00",
+    "attempted_at": "2026-12-05T10:11:18.458992+00:00",
+    "completed_at": "2026-12-05T10:11:28.047046+00:00",
     "status": "partial_success",
-    "error_code": "partial_invalid_output",
-    "request_count": 1,
+    "error_code": null,
+    "request_count": 0,
     "fetch_count": 5,
-    "completed_count": 1,
-    "cached_count": 1,
-    "failed_count": 3
+    "completed_count": 0,
+    "cached_count": 4,
+    "failed_count": 1
   },
   "items": {
     "issue-8023aca103a0a9cf5221": {
@@ -1396,7 +1396,7 @@
       "result_fingerprint": "fedbbac597720d7a2da2ebe89279391ebee754558201c15c07ae0dc35910f6d3",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-02T23:53:36.994872+00:00",
+      "body_fetched_at": "2026-12-05T10:11:18.458992+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -1579,7 +1579,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-04T02:53:08.177462+00:00",
+      "body_fetched_at": "2026-12-05T10:11:18.458992+00:00",
       "truncated": false,
       "result": {
         "key_change": {
@@ -2790,7 +2790,7 @@
       "result_fingerprint": "cb10ef22d2a43ef00174d6501d85a07e0ef8552d78538ff0172778903493838c",
       "analyzed_at": "2026-11-07T08:18:04.689996+00:00",
       "body_hash": "d55ec6cc956b91f9db6c9997b3fff0ee42ff2fcb33badb65b16844f8393933fc",
-      "body_fetched_at": "2026-11-20T03:20:11.152146+00:00",
+      "body_fetched_at": "2026-12-05T10:11:18.458992+00:00",
       "truncated": false,
       "result": {
         "key_change": {
@@ -3441,7 +3441,7 @@
       "result_fingerprint": "b5033f2831a7f1affa6dea69ed8b3968571d7cbb693f9f0f798f3b0f1bf33c8b",
       "analyzed_at": "2026-11-08T06:05:15.549147+00:00",
       "body_hash": "04369dff2b40e9162604772cd8a3ea581bbfd3de58f2d5edef78ebc4ff4f835f",
-      "body_fetched_at": "2026-11-20T03:20:11.152146+00:00",
+      "body_fetched_at": "2026-12-05T10:11:18.458992+00:00",
       "truncated": false,
       "result": {
         "key_change": {

@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-d43ca2012bfb0744377e",
-  "generated_at": "2026-12-06T01:03:03.540953+00:00",
+  "generation_id": "live-1648787c4bd04b8e1872",
+  "generated_at": "2026-12-06T08:56:19.797639+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
+    "not_applicable": 13,
     "unavailable": 1,
     "stale": 0,
     "completed": 38,
-    "not_applicable": 13,
     "failed": 10,
     "pending": 0,
     "eligible": 49
   },
   "last_attempt": {
-    "attempted_at": "2026-12-05T10:11:18.458992+00:00",
-    "completed_at": "2026-12-05T10:11:28.047046+00:00",
+    "attempted_at": "2026-12-06T08:56:11.029397+00:00",
+    "completed_at": "2026-12-06T08:56:19.786396+00:00",
     "status": "partial_success",
     "error_code": null,
     "request_count": 0,
     "fetch_count": 5,
     "completed_count": 0,
-    "cached_count": 4,
+    "cached_count": 6,
     "failed_count": 1
   },
   "items": {
@@ -1469,7 +1469,7 @@
       "result_fingerprint": "9d98cce9d00d2e8498e030cccff2eef6f4147ee6957d39eda1e84d59a76e9a6b",
       "analyzed_at": "2026-11-20T03:20:24.191520+00:00",
       "body_hash": "f4ff7c761ca13e2d5780fd0beb51aaeecf7e0a3c67a62e4d4a32cd4476bc2702",
-      "body_fetched_at": "2026-11-20T03:20:11.152146+00:00",
+      "body_fetched_at": "2026-12-06T08:56:11.029397+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -2703,7 +2703,7 @@
       "result_fingerprint": "d0fd903fa15399ffcc26a3b4e2f991397d99a80a25770a1ed306500c7ba5fd1c",
       "analyzed_at": "2026-11-07T08:18:04.690029+00:00",
       "body_hash": "5af1dfd9e0a2d3869ad39029c6712d07201f992b809a7647c97e1213555431ee",
-      "body_fetched_at": "2026-11-21T02:19:25.534197+00:00",
+      "body_fetched_at": "2026-12-06T08:56:11.029397+00:00",
       "truncated": false,
       "result": {
         "key_change": {

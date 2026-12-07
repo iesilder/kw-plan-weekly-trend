@@ -1,11 +1,56 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-772daafa27bfdcb1ff8d",
-  "generated_at": "2026-12-05T01:51:13.118775+00:00",
+  "generation_id": "finance-8b144fe875d8b51b3d91",
+  "generated_at": "2026-12-07T00:18:09.416908+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 243,
+  "count": 246,
   "articles": [
+    {
+      "article_id": "article-e5963b628f225947d971",
+      "version_id": "version-d9793c4bfadab407eded",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "하나證 \"증안펀드 커져도 은행 CET1 2bp↓…우려 과도\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448239",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T00:18:09.416908+00:00",
+      "institutions": [
+        "하나증권"
+      ]
+    },
+    {
+      "article_id": "article-3bb52fbacb14e127a33d",
+      "version_id": "version-1040c1cd3b44bfa059e6",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "LS증권 \"코스피 5,000선 아래는 매수 기회…전력·원전 주목\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448257",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T00:18:09.416908+00:00",
+      "institutions": [
+        "LS증권"
+      ]
+    },
+    {
+      "article_id": "article-1ab0368a51aa5c7f6137",
+      "version_id": "version-70e36b50ea767b9c064d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "iM증권 \"엔비디아 악재에 AI 경계감 지속…코스피, 하락 출발 전망\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448246",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T00:18:09.416908+00:00",
+      "institutions": [
+        "iM증권"
+      ]
+    },
     {
       "article_id": "article-c2807deb3e610795fc68",
       "version_id": "version-a09b8134bf25ddcc5e4a",

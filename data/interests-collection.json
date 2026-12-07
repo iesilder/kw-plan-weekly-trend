@@ -3,30 +3,30 @@
   "entries": {
     "interest-10": {
       "filter_fingerprint": "a9718ce4779c91651ac6b6eff281fef28917eb20f15aa030142db774974c0088",
-      "last_success_at": "2026-12-06T17:56:33.930521+00:00",
+      "last_success_at": "2026-12-07T00:18:09.416908+00:00",
       "sources": {
         "einfomax-s1n2": {
           "filter_fingerprint": "a9718ce4779c91651ac6b6eff281fef28917eb20f15aa030142db774974c0088",
-          "last_success_at": "2026-12-06T17:56:33.930521+00:00",
-          "next_collection_start": "2026-12-04T17:56:33.930521+00:00",
-          "etag": "\"5290-661fac2294f19\"",
-          "last_modified": "Sun, 06 Dec 2026 17:51:27 GMT",
+          "last_success_at": "2026-12-07T00:18:09.416908+00:00",
+          "next_collection_start": "2026-12-05T00:18:09.416908+00:00",
+          "etag": "\"52c0-662002769e667\"",
+          "last_modified": "Mon, 07 Dec 2026 00:17:41 GMT",
           "status": "success",
           "error_code": null
         },
         "einfomax-s1n7": {
           "filter_fingerprint": "a9718ce4779c91651ac6b6eff281fef28917eb20f15aa030142db774974c0088",
-          "last_success_at": "2026-12-06T17:56:33.930521+00:00",
-          "next_collection_start": "2026-12-04T17:56:33.930521+00:00",
-          "etag": "\"5603-661fad27dfca8\"",
-          "last_modified": "Sun, 06 Dec 2026 17:56:01 GMT",
+          "last_success_at": "2026-12-07T00:18:09.416908+00:00",
+          "next_collection_start": "2026-12-05T00:18:09.416908+00:00",
+          "etag": "\"5650-66200276a09a3\"",
+          "last_modified": "Mon, 07 Dec 2026 00:17:41 GMT",
           "status": "success",
           "error_code": null
         },
         "newswire-securities": {
           "filter_fingerprint": "a9718ce4779c91651ac6b6eff281fef28917eb20f15aa030142db774974c0088",
-          "last_success_at": "2026-12-06T17:56:33.930521+00:00",
-          "next_collection_start": "2026-12-04T17:56:33.930521+00:00",
+          "last_success_at": "2026-12-07T00:18:09.416908+00:00",
+          "next_collection_start": "2026-12-05T00:18:09.416908+00:00",
           "etag": null,
           "last_modified": null,
           "status": "success",
@@ -38,8 +38,8 @@
   },
   "last_attempt": {
     "mode": "daily",
-    "started_at": "2026-12-06T17:56:33.930521+00:00",
-    "completed_at": "2026-12-06T17:56:33.930521+00:00",
+    "started_at": "2026-12-07T00:18:09.416908+00:00",
+    "completed_at": "2026-12-07T00:18:09.416908+00:00",
     "status": "success",
     "request_url": null,
     "error_code": null

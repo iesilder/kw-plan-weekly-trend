@@ -1,32 +1,48 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-ade8c0db24f51177965d",
-  "generated_at": "2026-12-07T00:18:09.416908+00:00",
+  "generation_id": "live-5e3c249e5c8925d2b619",
+  "generated_at": "2026-12-07T08:35:20.489153+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
+    "failed": 11,
     "completed": 38,
-    "failed": 10,
+    "stale": 0,
     "pending": 0,
     "not_applicable": 13,
-    "stale": 0,
     "unavailable": 1,
-    "eligible": 49
+    "eligible": 50
   },
   "last_attempt": {
-    "attempted_at": "2026-12-06T08:56:11.029397+00:00",
-    "completed_at": "2026-12-06T08:56:19.786396+00:00",
+    "attempted_at": "2026-12-07T08:35:09.476251+00:00",
+    "completed_at": "2026-12-07T08:35:20.476761+00:00",
     "status": "partial_success",
-    "error_code": null,
-    "request_count": 0,
+    "error_code": "invalid_output",
+    "request_count": 1,
     "fetch_count": 5,
     "completed_count": 0,
-    "cached_count": 6,
-    "failed_count": 1
+    "cached_count": 4,
+    "failed_count": 2
   },
   "items": {
+    "issue-20f21aa366ce5bb3596e": {
+      "status": "failed",
+      "reason_code": "output_number_mismatch",
+      "evidence_ids": [
+        "version-0ee00481fbe4234cdf28"
+      ],
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1048849",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "input_fingerprint": null,
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "body_hash": null,
+      "body_fetched_at": null,
+      "truncated": false,
+      "result": null
+    },
     "issue-8023aca103a0a9cf5221": {
       "status": "completed",
       "reason_code": null,
@@ -1396,7 +1412,7 @@
       "result_fingerprint": "fedbbac597720d7a2da2ebe89279391ebee754558201c15c07ae0dc35910f6d3",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-05T10:11:18.458992+00:00",
+      "body_fetched_at": "2026-12-07T08:35:09.476251+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -1579,7 +1595,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-05T10:11:18.458992+00:00",
+      "body_fetched_at": "2026-12-07T08:35:09.476251+00:00",
       "truncated": false,
       "result": {
         "key_change": {

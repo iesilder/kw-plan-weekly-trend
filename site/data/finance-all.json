@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-8b144fe875d8b51b3d91",
-  "generated_at": "2026-12-07T00:18:09.416908+00:00",
+  "generation_id": "finance-eb0c08b34046109ad2a1",
+  "generated_at": "2026-12-07T08:34:24.430058+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 246,
+  "count": 253,
   "articles": [
+    {
+      "article_id": "article-20f21aa366ce5bb3596e",
+      "version_id": "version-0ee00481fbe4234cdf28",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "신한투자증권, 자체 개발 AI 기술 3건 특허 등록… 금융 AI 경쟁력 강화",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1048849",
+      "published_date": null,
+      "published_at": "2026-12-07T01:06:34.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
     {
       "article_id": "article-e5963b628f225947d971",
       "version_id": "version-d9793c4bfadab407eded",
@@ -19,6 +34,51 @@
       "fetched_at": "2026-12-07T00:18:09.416908+00:00",
       "institutions": [
         "하나증권"
+      ]
+    },
+    {
+      "article_id": "article-b0a2f18a7889c9fc8c3e",
+      "version_id": "version-0e056103acb1c712ea86",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "대전환위 보도참고 > > 다올투자증권 지분거래 관련 자본시장대전환위원회 입장",
+      "source_url": "https://www.fsc.go.kr/no010101/88317",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "다올투자증권"
+      ]
+    },
+    {
+      "article_id": "article-95f68fdd8051630497ef",
+      "version_id": "version-97345123dd704247f878",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "유진투자증권, 다올 인수 논란에 \"주주가치 보호\"…공개매수는 미정",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448338",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "유진투자증권"
+      ]
+    },
+    {
+      "article_id": "article-907e909e31906a0f0447",
+      "version_id": "version-d7e4e3ed8b1159096efb",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "수수료 수입 반토막에 비트코인 급락까지…두나무·빗썸 '이중고'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448286",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "빗썸"
       ]
     },
     {
@@ -49,6 +109,51 @@
       "fetched_at": "2026-12-07T00:18:09.416908+00:00",
       "institutions": [
         "iM증권"
+      ]
+    },
+    {
+      "article_id": "article-19b7f9dd3da9f7d2548e",
+      "version_id": "version-7fb43ba6edcda96c3710",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "SK이노-SKIET 합병 삼수 끝 금감원 승인…내년 2월 1일 합병",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448297",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-1124c74b8589b3b2cbc8",
+      "version_id": "version-0643a46802e19cc85b08",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448327",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "한국은행"
+      ]
+    },
+    {
+      "article_id": "article-0f03e0997b010ef4555e",
+      "version_id": "version-64f1c082d2ea7ab98d2f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB증권, 모험자본 공급 다변화…상생결제·코벤펀드·지역 기술지주 출자",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448351",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "institutions": [
+        "KB증권"
       ]
     },
     {

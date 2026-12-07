@@ -1,0 +1,65 @@
+{
+  "issue_id": "issue-20f21aa366ce5bb3596e",
+  "title": "신한투자증권, 자체 개발 AI 기술 3건 특허 등록… 금융 AI 경쟁력 강화",
+  "company": "신한투자증권",
+  "company_ids": [
+    "company-6"
+  ],
+  "companies": [
+    "신한투자증권"
+  ],
+  "topic_id": "digital",
+  "topic": "신사업·상품·고객전략",
+  "priority": "unranked",
+  "report_status": "no_history",
+  "why_now": "제목의 회사·업권 정보와 주제 키워드(AI)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+  "bullets": [],
+  "evidence_ids": [
+    "version-0ee00481fbe4234cdf28"
+  ],
+  "detail_path": "data/issues/issue-20f21aa366ce5bb3596e.json",
+  "is_demo": false,
+  "analysis_status": "pending_ai",
+  "evidence_confidence": "metadata_only",
+  "source_name": "뉴스와이어(보도자료) · 증권",
+  "published_at": "2026-12-07T01:06:34.000000+00:00",
+  "published_date": null,
+  "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+  "matched_keywords": [
+    "AI"
+  ],
+  "matched_topic_ids": [
+    "digital"
+  ],
+  "tags": [
+    "AI",
+    "인허가",
+    "최근 관심 주제"
+  ],
+  "event_stage": "관심사 키워드",
+  "classification_rules_version": "news-events-v2",
+  "content_filter": "topics",
+  "content_policy_version": "news-events-v2_48aef1a34efc0955",
+  "schema_version": "1.0",
+  "generation_id": "live-5e3c249e5c8925d2b619",
+  "change_summary": "본문·기보고 대비 변화는 분석하지 않았습니다.",
+  "last_report": null,
+  "evidence": [
+    {
+      "title": "신한투자증권, 자체 개발 AI 기술 3건 특허 등록… 금융 AI 경쟁력 강화",
+      "published_at": "2026-12-07T01:06:34.000000+00:00",
+      "published_date": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-07T08:34:24.430058+00:00",
+      "content_level": "metadata_only",
+      "content_text": "",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "retention_basis": "공식 RSS 안내가 설명하는 웹사이트 표시 용도로 보도자료 제목·출처·발행일·원문 링크만 보존합니다. description·본문·이미지·요약은 저장하지 않습니다. 전문 재배포·상업적 판매 허가로 확대하지 않으며 수정·삭제 요청에 대응합니다.",
+      "retention_url": "https://www.newswire.co.kr/?nd=31",
+      "evidence_id": "version-0ee00481fbe4234cdf28",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1048849",
+      "is_demo": false
+    }
+  ]
+}

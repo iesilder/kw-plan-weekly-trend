@@ -1284,16 +1284,18 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-06T08:56:11.017713+00:00",
-    "completed_at": "2026-12-06T08:56:11.017713+00:00",
-    "status": "cached",
-    "error_code": null,
-    "request_count": 0,
-    "eligible_count": 49,
+    "attempted_at": "2026-12-07T08:35:08.339755+00:00",
+    "completed_at": "2026-12-07T08:35:09.463025+00:00",
+    "status": "failed",
+    "error_code": "invalid_output",
+    "request_count": 1,
+    "eligible_count": 50,
     "completed_count": 0,
     "cached_count": 49,
-    "failed_count": 0,
-    "fingerprints": []
+    "failed_count": 1,
+    "fingerprints": [
+      "38658627f441d8800d90d11dd78db5222cc735df438715b392272c327b364b37"
+    ]
   },
   "failures": {
     "101df6aece80efda1804316fe3517d5260db894c3f51acb3521fa0f7b116dbf3": {
@@ -1325,6 +1327,11 @@
       "issue_id": "issue-ee1808d185516fc0bef6",
       "error_code": "invalid_output",
       "failed_at": "2026-11-04T06:12:52.589671+00:00"
+    },
+    "38658627f441d8800d90d11dd78db5222cc735df438715b392272c327b364b37": {
+      "issue_id": "issue-20f21aa366ce5bb3596e",
+      "error_code": "invalid_output",
+      "failed_at": "2026-12-07T08:35:09.463025+00:00"
     }
   }
 }

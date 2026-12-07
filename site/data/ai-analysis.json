@@ -1,32 +1,44 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-ade8c0db24f51177965d",
-  "generated_at": "2026-12-07T00:18:09.416908+00:00",
+  "generation_id": "live-5e3c249e5c8925d2b619",
+  "generated_at": "2026-12-07T08:35:09.468826+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-06T08:56:11.017713+00:00",
-    "completed_at": "2026-12-06T08:56:11.017713+00:00",
-    "status": "cached",
-    "error_code": null,
-    "request_count": 0,
-    "eligible_count": 49,
+    "attempted_at": "2026-12-07T08:35:08.339755+00:00",
+    "completed_at": "2026-12-07T08:35:09.463025+00:00",
+    "status": "failed",
+    "error_code": "invalid_output",
+    "request_count": 1,
+    "eligible_count": 50,
     "completed_count": 0,
     "cached_count": 49,
-    "failed_count": 0
+    "failed_count": 1
   },
   "counts": {
     "blocked": 13,
     "completed": 49,
     "stale": 0,
-    "failed": 0,
+    "failed": 1,
     "not_analyzed": 0,
-    "eligible": 49
+    "eligible": 50
   },
   "items": {
+    "issue-20f21aa366ce5bb3596e": {
+      "status": "failed",
+      "reason_code": null,
+      "input_fingerprint": "38658627f441d8800d90d11dd78db5222cc735df438715b392272c327b364b37",
+      "input_evidence_ids": [
+        "version-0ee00481fbe4234cdf28"
+      ],
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "error_code": "invalid_output",
+      "result": null
+    },
     "issue-8023aca103a0a9cf5221": {
       "status": "completed",
       "reason_code": null,

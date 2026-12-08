@@ -1,11 +1,177 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-eb0c08b34046109ad2a1",
-  "generated_at": "2026-12-07T08:34:24.430058+00:00",
+  "generation_id": "finance-5c278ac594d5cfc6ac7c",
+  "generated_at": "2026-12-08T08:15:57.402716+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 253,
+  "count": 264,
   "articles": [
+    {
+      "article_id": "article-f767382e8c159f04fcb6",
+      "version_id": "version-17a744834f7cfbea257e",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "삼성자산운용, ETF운용본부 2개로 확대…김두남 CIO 선임(종합)",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448582",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "삼성자산운용"
+      ]
+    },
+    {
+      "article_id": "article-e9015529c01125f31ef1",
+      "version_id": "version-6ba519940aa7c8e0d719",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "라이프자산운용, 한미약품 황상연 펀드 제안 논란에 맞고소 예고",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448529",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "라이프자산운용"
+      ]
+    },
+    {
+      "article_id": "article-e7b36d31e629506463d2",
+      "version_id": "version-fb472e60b55d254249f3",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "맥쿼리증권, 신임 리서치본부장에 홍광표 선임",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448507",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "맥쿼리증권"
+      ]
+    },
+    {
+      "article_id": "article-de5f4a90d1cacf705d14",
+      "version_id": "version-1d424d336d68a8f80764",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "iM증권 \"메모리 피크아웃 우려 재점화… AI '불확실성' 완화 필요\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448439",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "iM증권"
+      ]
+    },
+    {
+      "article_id": "article-d40486d8738e1e22931b",
+      "version_id": "version-810208cf586f3e3685ce",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證, 서민금융진흥원 OCIO 우협 선정…2천억 위탁운용 예정",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448480",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "KB증권",
+        "서민금융진흥원"
+      ]
+    },
+    {
+      "article_id": "article-bd82b74e8c23d41897e3",
+      "version_id": "version-4087f8dfa840d9ef7b4a",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "삼성자산운용, ETF운용본부 1개→2개 체제로 확대",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448581",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "삼성자산운용"
+      ]
+    },
+    {
+      "article_id": "article-7dbe3aa1d4b2bdee0f9a",
+      "version_id": "version-fb79c3b5c4e350deedf9",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "김용범號 자대위 출범에 차기 금융위 자본과장 '촉각'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448443",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-6a7400d198a0db2ab62a",
+      "version_id": "version-4c15c1069d532f7eaa91",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한국투자증권, 토큰증권 전 유형 발행 추진…시장 선점 나섰다",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448551",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "한국투자증권"
+      ]
+    },
+    {
+      "article_id": "article-27543994f2fb05456f7c",
+      "version_id": "version-239898381cd5cbc8d236",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"아이를 위해 어디까지 준비할까\"…토스가 짚은 초보 부모의 돈 걱정",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448578",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "토스"
+      ]
+    },
+    {
+      "article_id": "article-21dd3ccf4d9f07faa2fc",
+      "version_id": "version-5b3557294fa959bda9b2",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "'홍콩 개미 들어오나'…'리테일 최강자' 키움증권, 외국인통합계좌 진출",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448503",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "키움증권"
+      ]
+    },
+    {
+      "article_id": "article-1225ce70e7298baea189",
+      "version_id": "version-408a712654f8cb9e3605",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "경찰, 삼성·NH투자증권 '개인정보 유출' 내사 착수",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448553",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T08:15:57.402716+00:00",
+      "institutions": [
+        "NH투자증권"
+      ]
+    },
     {
       "article_id": "article-20f21aa366ce5bb3596e",
       "version_id": "version-0ee00481fbe4234cdf28",

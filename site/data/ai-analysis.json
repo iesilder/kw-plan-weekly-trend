@@ -1,32 +1,74 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-57d993b78ebc858130d1",
-  "generated_at": "2026-12-07T22:55:17.432816+00:00",
+  "generation_id": "live-2dedf894eb93806636f4",
+  "generated_at": "2026-12-08T08:16:57.757426+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-07T08:35:08.339755+00:00",
-    "completed_at": "2026-12-07T08:35:09.463025+00:00",
-    "status": "failed",
-    "error_code": "invalid_output",
+    "attempted_at": "2026-12-08T08:16:56.241056+00:00",
+    "completed_at": "2026-12-08T08:16:57.749560+00:00",
+    "status": "success",
+    "error_code": null,
     "request_count": 1,
-    "eligible_count": 50,
-    "completed_count": 0,
+    "eligible_count": 52,
+    "completed_count": 2,
     "cached_count": 49,
-    "failed_count": 1
+    "failed_count": 0
   },
   "counts": {
     "blocked": 13,
-    "completed": 49,
+    "completed": 51,
     "stale": 0,
     "failed": 1,
     "not_analyzed": 0,
-    "eligible": 50
+    "eligible": 52
   },
   "items": {
+    "issue-6a7400d198a0db2ab62a": {
+      "status": "completed",
+      "reason_code": null,
+      "input_fingerprint": "eb614a60e16e8a5af48a2fddbc767fa5f973f1f0b87ddf85763f23b0b366c016",
+      "input_evidence_ids": [
+        "version-4c15c1069d532f7eaa91"
+      ],
+      "result_fingerprint": "eb614a60e16e8a5af48a2fddbc767fa5f973f1f0b87ddf85763f23b0b366c016",
+      "analyzed_at": "2026-12-08T08:16:57.749560+00:00",
+      "error_code": null,
+      "result": {
+        "check_points": [
+          "기사에 언급된 토큰증권 전 유형 발행 추진의 구체적 내용을 원문에서 확인하시기 바랍니다.",
+          "시장 선점을 위한 향후 계획이나 추진 방식이 기사에 어떻게 서술되어 있는지 확인하시기 바랍니다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "기사에 따르면 한국투자증권이 토큰증권 전 유형 발행을 추진하며 시장 선점에 나섰다고 하므로 신사업 및 상품 전략 관련 검토가 필요합니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "digital"
+      }
+    },
+    "issue-1225ce70e7298baea189": {
+      "status": "completed",
+      "reason_code": null,
+      "input_fingerprint": "ea568aa164de02b932a9e5bc2dcec3a8841de20816bb27f141c3cce4aeda7b91",
+      "input_evidence_ids": [
+        "version-408a712654f8cb9e3605"
+      ],
+      "result_fingerprint": "ea568aa164de02b932a9e5bc2dcec3a8841de20816bb27f141c3cce4aeda7b91",
+      "analyzed_at": "2026-12-08T08:16:57.749560+00:00",
+      "error_code": null,
+      "result": {
+        "check_points": [
+          "기사에 따르면 경찰의 내사 착수 배경이 무엇인지 원문을 통해 확인하시기 바랍니다.",
+          "개인정보 유출 관련하여 각 증권사가 언급된 구체적인 경위를 원문에서 확인하시기 바랍니다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "기사에 따르면 경찰이 삼성증권과 NH투자증권의 개인정보 유출 건으로 내사에 착수한 것으로 나타나 관련 리스크 점검이 필요합니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      }
+    },
     "issue-20f21aa366ce5bb3596e": {
       "status": "failed",
       "reason_code": null,

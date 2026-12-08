@@ -1,32 +1,198 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-57d993b78ebc858130d1",
-  "generated_at": "2026-12-07T22:55:17.432816+00:00",
+  "generation_id": "live-2dedf894eb93806636f4",
+  "generated_at": "2026-12-08T08:17:10.861138+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "failed": 11,
-    "not_applicable": 13,
-    "unavailable": 1,
-    "stale": 0,
     "pending": 0,
-    "completed": 38,
-    "eligible": 50
+    "unavailable": 1,
+    "completed": 40,
+    "failed": 11,
+    "stale": 0,
+    "not_applicable": 13,
+    "eligible": 52
   },
   "last_attempt": {
-    "attempted_at": "2026-12-07T08:35:09.476251+00:00",
-    "completed_at": "2026-12-07T08:35:20.476761+00:00",
+    "attempted_at": "2026-12-08T08:16:57.767963+00:00",
+    "completed_at": "2026-12-08T08:17:10.844024+00:00",
     "status": "partial_success",
-    "error_code": "invalid_output",
+    "error_code": null,
     "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 0,
+    "completed_count": 2,
     "cached_count": 4,
-    "failed_count": 2
+    "failed_count": 1
   },
   "items": {
+    "issue-6a7400d198a0db2ab62a": {
+      "status": "completed",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-4c15c1069d532f7eaa91"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448551",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": "9e39f398113cb20cbcd40ca5cc96a86f5d4816e471782e4cfa759ea4e19f21c7",
+      "result_fingerprint": "9e39f398113cb20cbcd40ca5cc96a86f5d4816e471782e4cfa759ea4e19f21c7",
+      "analyzed_at": "2026-12-08T08:17:10.844016+00:00",
+      "body_hash": "5396d0363c069179cbf7caf993fe356c3e563a2b6923569e7cad42d90db9d15c",
+      "body_fetched_at": "2026-12-08T08:16:57.767963+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "금융위원회의 토큰증권 정책방향에 따른 1단계 토큰화 대상은 기관투자자 전용 사모 머니마켓펀드(MMF), 사모사채, 비상장주식 등 정형증권과 비금전신탁 수익증권, 투자계약증권 형태의 공모 조각투자증권임"
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "한국투자증권은 내년 2월 4일 제도 시행에 맞춰 정형증권 발행사 및 투자자를 확보하고 비상장주식 선정을 마쳐 정형증권 토큰화를 완료할 계획임"
+          },
+          {
+            "evidence_ids": [
+              "p5"
+            ],
+            "text": "비정형증권 분야에서는 탄소배출권 사업과 연계한 투자계약증권 발행을 추진하며 전기 시내버스 전환 사업의 온실가스 감축 실적 매각 수익과 연계한 상품을 선보일 예정임"
+          },
+          {
+            "evidence_ids": [
+              "p7"
+            ],
+            "text": "복수 금융기관이 참여하는 분산원장을 기반으로 토큰증권 발행부터 총량관리기관 연동, 권리관리, 상환에 이르는 전 과정의 업무 체계를 구축함"
+          },
+          {
+            "evidence_ids": [
+              "p9"
+            ],
+            "text": "향후 관련 법령과 제도 정비에 발맞춰 스테이블코인을 활용한 거래, 결제 인프라 등으로 사업 영역을 확대하는 방안을 검토할 방침임"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "한국투자증권은 내년 2월 토큰증권 관련 법률 시행에 맞춰 금융위원회 토큰증권 정책방향의 1단계 허용 대상 전 유형에서 상품 발행을 추진함"
+        },
+        "stage": "추진·협약",
+        "why_candidate": "토큰증권 법률 시행에 대응하여 전 유형 상품 발행 추진 및 디지털자산 시장 선점 전략을 분석하기 위함.",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "금융위원회 토큰증권 정책방향의 1단계 허용 대상 전 유형에서"
+          },
+          {
+            "id": "p2",
+            "quote": "금융위원회의 토큰증권 정책방향에 따르면 1단계 토큰화 대상은"
+          },
+          {
+            "id": "p4",
+            "quote": "내년 2월 4일 제도 시행에 맞춰 정형증권 토큰화를 완료할"
+          },
+          {
+            "id": "p5",
+            "quote": "비정형증권 분야에서는 탄소배출권 사업과 연계한 투자계약증권"
+          },
+          {
+            "id": "p7",
+            "quote": "참여하는 분산원장을 기반으로 토큰증권의 발행부터 총량관리기관"
+          },
+          {
+            "id": "p9",
+            "quote": "정비에 발맞춰 스테이블코인을 활용한 거래·결제 인프라 등으로"
+          }
+        ]
+      }
+    },
+    "issue-1225ce70e7298baea189": {
+      "status": "completed",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-408a712654f8cb9e3605"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448553",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": "3a005c823b1ad59a796070ce849da93f22ac52ed3c7ae4037df98fdb20d6d47a",
+      "result_fingerprint": "3a005c823b1ad59a796070ce849da93f22ac52ed3c7ae4037df98fdb20d6d47a",
+      "analyzed_at": "2026-12-08T08:17:10.843993+00:00",
+      "body_hash": "f147f004f37c09b11ecd384b43fbb0651c45730e16acb93ee3f187505e0ed28b",
+      "body_fetched_at": "2026-12-08T08:16:57.767963+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "경찰은 8일 금융투자 업계에 따라 최근 발생한 개인정보 유출 사고에 대한 입건 전 조사에 착수함"
+          },
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "이번 조사는 개인정보 유출범위와 정확한 해킹 경위를 파악하고 해킹 범죄 피의자를 특정하기 위한 취지로 진행됨"
+          },
+          {
+            "evidence_ids": [
+              "p7"
+            ],
+            "text": "NH투자증권에서는 앞서 총 7천961명의 고객 민감정보가 유출됨"
+          },
+          {
+            "evidence_ids": [
+              "p8"
+            ],
+            "text": "NH투자증권은 지난달 28~30일 외부 해킹으로 임직원 5042명과 고객 60명 등 5102명의 정보가 유출됐다고 밝힌 데 이어 사후 점검 과정에서 2천859명의 추가 유출사실을 파악함"
+          },
+          {
+            "evidence_ids": [
+              "p9"
+            ],
+            "text": "삼성증권은 고객의소리(VOC) 시스템 해킹으로 총 1만3천895명의 개인정보가 유출됨"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p2"
+          ],
+          "text": "경찰이 최근 금융권의 해킹 및 개인정보 유출 사고와 관련해 NH투자증권과 삼성증권을 대상으로 입건 전 조사(내사)에 착수함"
+        },
+        "stage": "점검·조사",
+        "why_candidate": "증권사의 개인정보 유출 사고 및 경찰 내사 착수에 따른 리스크와 보안 관리 실태를 파악하기 위함.",
+        "evidence": [
+          {
+            "id": "p2",
+            "quote": "정보 유출 사고가 잇따르고 있는 가운데 경찰이 NH투자증권과"
+          },
+          {
+            "id": "p3",
+            "quote": "8일 금융투자 업계에 따르면 경찰은 최근 NH투자증권과 삼성"
+          },
+          {
+            "id": "p4",
+            "quote": "개인정보 유출범위와 정확한 해킹 경위를 파악하고 해킹 범죄"
+          },
+          {
+            "id": "p7",
+            "quote": "앞서 NH투자증권에서는 총 7천961명의 고객 민감정보가 유"
+          },
+          {
+            "id": "p8",
+            "quote": "28~30일 외부 해킹으로 임직원 5042명과 고객 60명"
+          },
+          {
+            "id": "p9",
+            "quote": "권은 고객의소리(VOC) 시스템 해킹으로 총 1만3천895명"
+          }
+        ]
+      }
+    },
     "issue-20f21aa366ce5bb3596e": {
       "status": "failed",
       "reason_code": "output_number_mismatch",
@@ -2579,7 +2745,7 @@
       "result_fingerprint": "8c1fcf2daf240c01dd2f5aae3835f7e1f93d03006ab5ab050e5caa0cd66c654e",
       "analyzed_at": "2026-11-07T08:18:04.690042+00:00",
       "body_hash": "653da901e0cf3ee3983c7a404394d8d0323179b43fe767d3ebf888ebe59c52f5",
-      "body_fetched_at": "2026-11-21T02:19:25.534197+00:00",
+      "body_fetched_at": "2026-12-08T08:16:57.767963+00:00",
       "truncated": false,
       "result": {
         "key_change": {
@@ -3390,7 +3556,7 @@
       "result_fingerprint": "6688a5de39d755bfa6957bb62c4c215e2034635090dfe82862b3ba8eb9a13561",
       "analyzed_at": "2026-11-08T06:05:15.549153+00:00",
       "body_hash": "1cbfe184fc67c6c74d82c4cd036c9fbe016b5dfdb60f22e3a15c4ae3766ea478",
-      "body_fetched_at": "2026-11-22T06:52:35.713459+00:00",
+      "body_fetched_at": "2026-12-08T08:16:57.767963+00:00",
       "truncated": false,
       "result": {
         "key_change": {

@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-5c278ac594d5cfc6ac7c",
-  "generated_at": "2026-12-08T08:15:57.402716+00:00",
+  "generation_id": "finance-f28b4370d5f36f43fc53",
+  "generated_at": "2026-12-08T20:32:32.744096+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 264,
+  "count": 265,
   "articles": [
     {
       "article_id": "article-f767382e8c159f04fcb6",
@@ -155,6 +155,21 @@
       "fetched_at": "2026-12-08T08:15:57.402716+00:00",
       "institutions": [
         "키움증권"
+      ]
+    },
+    {
+      "article_id": "article-1d04b6ba810f5402b236",
+      "version_id": "version-2a711fe14a8b21b736c1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "JP모건, 내년 코스피 전망 12,500에서 7,200으로 대폭 낮춰",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448614",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-08T20:32:32.744096+00:00",
+      "institutions": [
+        "JP모건"
       ]
     },
     {

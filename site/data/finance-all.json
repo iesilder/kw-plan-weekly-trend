@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-6480b2bfa42031d3a715",
-  "generated_at": "2026-12-09T05:51:08.263834+00:00",
+  "generation_id": "finance-a690d0c4f3ba71ce78b7",
+  "generated_at": "2026-12-09T21:06:00.815756+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 268,
+  "count": 269,
   "articles": [
+    {
+      "article_id": "article-ca73dd8dce7c0a474c2d",
+      "version_id": "version-27e7ba226ee500a04a01",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "상폐 피하려 회사 돈 돌려 유상증자…증선위, 코스닥 전 대표 고발",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448808",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-09T21:06:00.815756+00:00",
+      "institutions": [
+        "증권선물위원회"
+      ]
+    },
     {
       "article_id": "article-ae9b82b5a9cc25ef4db6",
       "version_id": "version-da66d163cffcde4aa882",

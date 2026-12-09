@@ -1,11 +1,56 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-f28b4370d5f36f43fc53",
-  "generated_at": "2026-12-08T20:32:32.744096+00:00",
+  "generation_id": "finance-6480b2bfa42031d3a715",
+  "generated_at": "2026-12-09T05:51:08.263834+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 265,
+  "count": 268,
   "articles": [
+    {
+      "article_id": "article-ae9b82b5a9cc25ef4db6",
+      "version_id": "version-da66d163cffcde4aa882",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금감원, 사모펀드 겸영 증권사 내부통제 점검…미흡 사례 다수 확인",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448754",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-09T05:51:08.263834+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-7a065c020d38b5e953d0",
+      "version_id": "version-714970f51271e41b0c18",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證 \"中 메모리 주문 축소, 수요 이슈 아냐…수급 불균형 지속\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448670",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-09T05:51:08.263834+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-45aafc42b63f97cc6df0",
+      "version_id": "version-b2bf6ad70652505e6380",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국민연금 거래증권사 리서치 평가 깐깐해진다…특화 세미나 신설",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448768",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-09T05:51:08.263834+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
     {
       "article_id": "article-f767382e8c159f04fcb6",
       "version_id": "version-17a744834f7cfbea257e",
@@ -159,15 +204,15 @@
     },
     {
       "article_id": "article-1d04b6ba810f5402b236",
-      "version_id": "version-2a711fe14a8b21b736c1",
+      "version_id": "version-e56392883cf5773671b1",
       "source_id": "einfomax-s1n2",
       "source_name": "연합인포맥스(기사) · 증권",
-      "title": "JP모건, 내년 코스피 전망 12,500에서 7,200으로 대폭 낮춰",
+      "title": "[2027 증시전망]JP모건, 내년 코스피 전망 12,500에서 7,200으로 대폭 낮춰",
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448614",
       "published_date": "2026-12-08",
       "published_at": null,
       "source_updated_at": null,
-      "fetched_at": "2026-12-08T20:32:32.744096+00:00",
+      "fetched_at": "2026-12-09T05:51:08.263834+00:00",
       "institutions": [
         "JP모건"
       ]

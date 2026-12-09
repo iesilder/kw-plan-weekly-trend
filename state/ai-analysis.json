@@ -1330,18 +1330,18 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-08T08:16:56.241056+00:00",
-    "completed_at": "2026-12-08T08:16:57.749560+00:00",
-    "status": "success",
-    "error_code": null,
+    "attempted_at": "2026-12-09T05:51:54.638149+00:00",
+    "completed_at": "2026-12-09T05:51:56.694586+00:00",
+    "status": "failed",
+    "error_code": "invalid_output",
     "request_count": 1,
-    "eligible_count": 52,
-    "completed_count": 2,
-    "cached_count": 49,
-    "failed_count": 0,
+    "eligible_count": 54,
+    "completed_count": 0,
+    "cached_count": 51,
+    "failed_count": 2,
     "fingerprints": [
-      "ea568aa164de02b932a9e5bc2dcec3a8841de20816bb27f141c3cce4aeda7b91",
-      "eb614a60e16e8a5af48a2fddbc767fa5f973f1f0b87ddf85763f23b0b366c016"
+      "662b9aa1a4613af6e2e951770c0cbb726e03f4e7f4c5896d3c581de24b1b0328",
+      "5ced8a6854c44ad193cac125d282619e67712c170af638646f21be0b961f48d6"
     ]
   },
   "failures": {
@@ -1379,6 +1379,16 @@
       "issue_id": "issue-20f21aa366ce5bb3596e",
       "error_code": "invalid_output",
       "failed_at": "2026-12-07T08:35:09.463025+00:00"
+    },
+    "662b9aa1a4613af6e2e951770c0cbb726e03f4e7f4c5896d3c581de24b1b0328": {
+      "issue_id": "issue-90ed3a9644d5c3d93a18",
+      "error_code": "invalid_output",
+      "failed_at": "2026-12-09T05:51:56.694586+00:00"
+    },
+    "5ced8a6854c44ad193cac125d282619e67712c170af638646f21be0b961f48d6": {
+      "issue_id": "issue-ae9b82b5a9cc25ef4db6",
+      "error_code": "invalid_output",
+      "failed_at": "2026-12-09T05:51:56.694586+00:00"
     }
   }
 }

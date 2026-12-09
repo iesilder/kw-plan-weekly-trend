@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-07T08:35:09.476251+00:00",
+      "body_fetched_at": "2026-12-09T05:51:56.708882+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -1770,7 +1770,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445702",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-07T08:35:09.476251+00:00",
+      "body_fetched_at": "2026-12-09T05:51:56.708882+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
@@ -3334,6 +3334,145 @@
           }
         ]
       }
+    },
+    "issue-90ed3a9644d5c3d93a18": {
+      "metadata_fingerprint": "4de26d15440ca5fbc69b8d9aa67bbe1fce6b669b8cb45d1eb842b225f4d1d453",
+      "input_fingerprint": "029c078a5fa0a1c92617d6b86a9ff06ae618bf726ef8214291c64184d3b377c9",
+      "evidence_ids": [
+        "version-835fba7d8d7b9f5a3b34"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448682",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "fdd2f7916c5c6c085cc34e36350d859832e15ddb45462e7c71c70f28e9d0d72b",
+      "body_fetched_at": "2026-12-09T05:51:56.708882+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-09T05:52:09.946228+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "대전환위는 보도해명자료를 통해 유진투자증권의 소액주주 지분을 포함한 100% 인수 요구 방향 논의는 전혀 사실무근이라고 밝혔다."
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "앞서 대전환위는 7일 유진투자증권의 다올투자증권 인수 방식에 대해 대주주와 일반주주 간 불평등을 초래하는 거래라며 우려를 표명했다."
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "자본시장대전환위원회가 유진투자증권에 다올투자증권 지분 100% 인수를 요구하는 방안을 논의하고 있다는 보도를 부인했다."
+        },
+        "stage": "검토",
+        "why_candidate": "지분 인수 관련 보도의 사실관계 확인 및 대전환위의 공식 입장을 파악하기 위함이다.",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "자본시장대전환위원회가 유진투자증권에 다올투자증권 지분 100% 인수를 요구하는 방안을 논의하고 있다는 보도를 부인했다"
+          },
+          {
+            "id": "p2",
+            "quote": "대전환위는 9일 보도해명자료를 내고 \"유진투자증권의 다올투자증권 인수와 관련해 소액주주 지분을 포함한 100% 인수를"
+          },
+          {
+            "id": "p3",
+            "quote": "앞서 대전환위는 지난 7일 유진투자증권의 다올투자증권 인수 방식에 대해 대주주와 일반주주 간 불평등을 초래하는 거래라며"
+          }
+        ]
+      }
+    },
+    "issue-ae9b82b5a9cc25ef4db6": {
+      "metadata_fingerprint": "1861d7c1ee6afbcf5a3aa050e796d9fe622d1ceed37c3731497d9fed2100909e",
+      "input_fingerprint": "d5ca1e74b7a381e5a9a3f53e7faf41c95a10bc91b719f269f4e8c45d84479a46",
+      "evidence_ids": [
+        "version-da66d163cffcde4aa882"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448754",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "4c013f36b697d3368448ff3c6a319b32599cc51454bbdaf8f9a4dd2b8283b210",
+      "body_fetched_at": "2026-12-09T05:51:56.708882+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-09T05:52:09.946255+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "금감원은 10일 사모펀드 겸영 증권사를 대상으로 한 컨설팅 검사 결과를 반영한 표준설명자료를 배포한다고 밝혔다."
+          },
+          {
+            "evidence_ids": [
+              "p6",
+              "p7"
+            ],
+            "text": "2021년 5월 개정된 자본시장법 이후 회사 자율에 맡겨진 점과 2023년 채권형 랩·신탁 손실 전가 사태가 점검 배경으로 작용했다."
+          },
+          {
+            "evidence_ids": [
+              "p8",
+              "p13"
+            ],
+            "text": "표준설명자료는 점검항목 10개로 구성되며 정보교류 차단, 예외적 정보교류, 이해상충 방지, 유동성 리스크 관리 등을 주요 사례로 다뤘다."
+          },
+          {
+            "evidence_ids": [
+              "p19",
+              "p20"
+            ],
+            "text": "금감원은 겸영 증권사가 내부통제 체계를 자체 점검하고 개선하는 데 표준설명자료를 활용하도록 유도할 방침이다."
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p2"
+          ],
+          "text": "금융감독원이 사모펀드를 직접 운용하는 증권사의 내부통제를 점검한 결과 정보교류 차단과 이해상충 관리 등에서 다수의 미흡 사례가 발견됐다."
+        },
+        "stage": "점검·조사",
+        "why_candidate": "사모펀드 겸영 증권사의 내부통제 취약점을 진단하고 개선을 유도하기 위한 금감원의 검사 결과 및 가이드라인 배포 내용을 다룬다.",
+        "evidence": [
+          {
+            "id": "p2",
+            "quote": "기자 = 금융감독원이 사모펀드를 직접 운용하는"
+          },
+          {
+            "id": "p3",
+            "quote": "10일 사모펀드 겸영 증권사를 대상으로 컨설팅"
+          },
+          {
+            "id": "p6",
+            "quote": "지난 2021년 5월 개정된 자본시장법이 정보"
+          },
+          {
+            "id": "p7",
+            "quote": "금감원은 지난 2023년 일부 증권사가 채권형"
+          },
+          {
+            "id": "p8",
+            "quote": "표준설명자료는 점검항목 10개로 구성됐으며,"
+          },
+          {
+            "id": "p13",
+            "quote": "정보교류를 3년간 승인받고도 실제 교류는 최초"
+          },
+          {
+            "id": "p19",
+            "quote": "내부통제 체계를 점검·개선하는 데 활용하도록"
+          },
+          {
+            "id": "p20",
+            "quote": "\"겸영 증권사가 투자자 보호를 위해 내부통제"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -3487,7 +3626,7 @@
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-12-07T08:35:09.476251+00:00",
+      "checked_at": "2026-12-09T05:51:56.708882+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3499,7 +3638,7 @@
     },
     "issue-5c71332f8908ccf9855f": {
       "metadata_fingerprint": "57fd1f94d4584c844e199c4686c28e0bfdb2b4caac5dbfde9e7fdcfe7019e414",
-      "checked_at": "2026-12-07T08:35:09.476251+00:00",
+      "checked_at": "2026-12-09T05:51:56.708882+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3519,7 +3658,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-08T08:16:57.767963+00:00",
+      "checked_at": "2026-12-09T05:51:56.708882+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -3670,17 +3809,29 @@
       "checked_at": "2026-12-08T08:16:57.767963+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-90ed3a9644d5c3d93a18": {
+      "metadata_fingerprint": "4de26d15440ca5fbc69b8d9aa67bbe1fce6b669b8cb45d1eb842b225f4d1d453",
+      "checked_at": "2026-12-09T05:51:56.708882+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-ae9b82b5a9cc25ef4db6": {
+      "metadata_fingerprint": "1861d7c1ee6afbcf5a3aa050e796d9fe622d1ceed37c3731497d9fed2100909e",
+      "checked_at": "2026-12-09T05:51:56.708882+00:00",
+      "reason_code": null,
+      "status": "completed"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-08T08:16:57.767963+00:00",
-    "completed_at": "2026-12-08T08:17:10.844024+00:00",
+    "attempted_at": "2026-12-09T05:51:56.708882+00:00",
+    "completed_at": "2026-12-09T05:52:09.946262+00:00",
     "status": "partial_success",
     "error_code": null,
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 2,
-    "cached_count": 4,
+    "cached_count": 6,
     "failed_count": 1
   }
 }

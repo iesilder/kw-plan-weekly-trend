@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-19ab9ac8fb8726d02627",
-  "generated_at": "2026-12-08T20:32:32.744096+00:00",
+  "generation_id": "live-144440eed8b92d007c39",
+  "generated_at": "2026-12-09T05:51:08.263834+00:00",
   "report_week": "2026-W50",
   "is_demo": false,
   "topics": [
@@ -27,6 +27,84 @@
     }
   ],
   "candidates": [
+    {
+      "issue_id": "issue-ae9b82b5a9cc25ef4db6",
+      "title": "금감원, 사모펀드 겸영 증권사 내부통제 점검…미흡 사례 다수 확인",
+      "company": "금융감독원",
+      "company_ids": [],
+      "companies": [
+        "금융감독원"
+      ],
+      "topic_id": "risk",
+      "topic": "정책·인허가·리스크",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(내부통제, 점검)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-da66d163cffcde4aa882"
+      ],
+      "detail_path": "data/issues/issue-ae9b82b5a9cc25ef4db6.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "published_at": null,
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T05:51:08.263834+00:00",
+      "matched_keywords": [
+        "내부통제",
+        "점검"
+      ],
+      "matched_topic_ids": [
+        "risk"
+      ],
+      "tags": [
+        "리스크"
+      ],
+      "event_stage": "점검·조사",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_4f5b3edf25e4ff4a"
+    },
+    {
+      "issue_id": "issue-90ed3a9644d5c3d93a18",
+      "title": "자본시장대전환위 \"유진의 다올證 100% 인수 요구설, 사실무근\"",
+      "company": "증권업권 관련",
+      "company_ids": [],
+      "companies": [],
+      "topic_id": "expansion",
+      "topic": "제휴·인수·해외사업",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(인수)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-835fba7d8d7b9f5a3b34"
+      ],
+      "detail_path": "data/issues/issue-90ed3a9644d5c3d93a18.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "published_at": null,
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T05:51:08.263834+00:00",
+      "matched_keywords": [
+        "인수"
+      ],
+      "matched_topic_ids": [
+        "expansion"
+      ],
+      "tags": [
+        "인수합병",
+        "자본"
+      ],
+      "event_stage": "부인",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_4f5b3edf25e4ff4a"
+    },
     {
       "issue_id": "issue-6a7400d198a0db2ab62a",
       "title": "한국투자증권, 토큰증권 전 유형 발행 추진…시장 선점 나섰다",

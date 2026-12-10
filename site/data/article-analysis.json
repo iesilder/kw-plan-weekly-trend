@@ -1,32 +1,201 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-e4485346559eab1406ee",
-  "generated_at": "2026-12-09T21:06:00.815756+00:00",
+  "generation_id": "live-c5f0eece039f6c7eabc4",
+  "generated_at": "2026-12-10T09:43:33.290149+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "not_applicable": 13,
-    "completed": 42,
-    "unavailable": 1,
+    "failed": 12,
     "pending": 0,
-    "failed": 11,
+    "unavailable": 1,
+    "completed": 44,
     "stale": 0,
-    "eligible": 54
+    "not_applicable": 13,
+    "eligible": 57
   },
   "last_attempt": {
-    "attempted_at": "2026-12-09T05:51:56.708882+00:00",
-    "completed_at": "2026-12-09T05:52:09.946262+00:00",
+    "attempted_at": "2026-12-10T09:43:22.503595+00:00",
+    "completed_at": "2026-12-10T09:43:33.282070+00:00",
     "status": "partial_success",
-    "error_code": null,
+    "error_code": "partial_invalid_output",
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 2,
-    "cached_count": 6,
-    "failed_count": 1
+    "cached_count": 0,
+    "failed_count": 2
   },
   "items": {
+    "issue-ccd821f5554b4d833c27": {
+      "status": "completed",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-347839ed4207b6b8cb25"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449026",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": "c275a5bb3d0e9ede8845708c7fecdbdb5bfcd7196a5a9e3ad6277511f733ba38",
+      "result_fingerprint": "c275a5bb3d0e9ede8845708c7fecdbdb5bfcd7196a5a9e3ad6277511f733ba38",
+      "analyzed_at": "2026-12-10T09:43:33.282063+00:00",
+      "body_hash": "3861aafd670e9e067b42431dd4dbd9b921cd7df7adeadb80ea9a0d8926fd1de0",
+      "body_fetched_at": "2026-12-10T09:43:22.503595+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "자대위는 더불어민주당 K-자본시장 특별소속 의원들과 차담회를 갖고 자본시장 개혁 방향과 입법적 지원 방안을 논의함"
+          },
+          {
+            "evidence_ids": [
+              "p7"
+            ],
+            "text": "대주주와 일반주주의 가치 동등성 원칙 아래 시장 공정성 확립, 주주중심 경영 확산, 증시 수요 기반 확충에 공감대를 형성함"
+          },
+          {
+            "evidence_ids": [
+              "p10"
+            ],
+            "text": "자대위는 국회, 관계부처, 전문가와 수시로 소통하며 자본시장 개혁 킹핀 과제 중심으로 검토와 논의를 가속화할 계획임"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p3"
+          ],
+          "text": "자본시장대전환위원회가 10일 더불어민주당 K-자본시장 특별위원회 소속 의원들과 차담회를 개최함"
+        },
+        "stage": "추진·협약",
+        "why_candidate": "자본시장 개혁 과제의 제도화를 위한 국회 차원의 입법적·정책적 협력 모색",
+        "evidence": [
+          {
+            "id": "p3",
+            "quote": "자대위는 10일 더불어민주당 K-자본시장 특별위원회 소속 오기형·김남근·박홍배·이강일 의원과 차담회를 갖고 자본시장의"
+          },
+          {
+            "id": "p7",
+            "quote": "치는 같다'는 대원칙 아래 시장 공정성 확립과 주주중심 경영 확산, 증시 수요 기반 확충 등 핵심 추진 방향에 공감대를"
+          },
+          {
+            "id": "p10",
+            "quote": ", 관계부처, 각계 전문가 등과 수시로 소통하며 자본시장 개혁 킹핀(Kingpin) 과제 중심으로 검토·논의를 가속화할"
+          }
+        ]
+      }
+    },
+    "issue-a801151d0cecfd8a63bd": {
+      "status": "completed",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-b0c99074b8b3c12b4cad"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448915",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": "727b431427217735350af2c6de85a0460df47affdd717f8f048f1171e25902e4",
+      "result_fingerprint": "727b431427217735350af2c6de85a0460df47affdd717f8f048f1171e25902e4",
+      "analyzed_at": "2026-12-10T09:43:33.282036+00:00",
+      "body_hash": "3ff63ad8368583ce7d4061da0b1d255c8dbc22cf83a6d4160a979adc21d9ac63",
+      "body_fetched_at": "2026-12-10T09:43:22.503595+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "NH투자증권은 전사적 인공지능 전환과 리테일본부 최고경영자 직속 배치 등을 골자로 한 조직개편과 임원인사를 10일 단행함"
+          },
+          {
+            "evidence_ids": [
+              "p7",
+              "p8"
+            ],
+            "text": "종전 O&T부문을 AI&테크부문으로 개편하고 산하에 AX본부, AI개발솔루션부, AX추진부를 배치함"
+          },
+          {
+            "evidence_ids": [
+              "p9",
+              "p10"
+            ],
+            "text": "IB사업부는 Industry4본부와 기업성장금융부 및 Global투자금융부를 신설하여 생산적금융과 해외시장을 확대함"
+          },
+          {
+            "evidence_ids": [
+              "p14",
+              "p15"
+            ],
+            "text": "기존 디지털자산관리1센터를 재경센터로 개편하고 동부센터, 중서부센터, 디지털에셋추진부를 신설함"
+          },
+          {
+            "evidence_ids": [
+              "p17"
+            ],
+            "text": "리테일부문은 채널솔루션부문 산하 본부들을 대표이사 직속으로 재편하고 연금컨설팅3부를 신설함"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p4"
+          ],
+          "text": "NH투자증권은 전사적 인공지능 전환과 리테일본부 최고경영자 직속 배치 등을 골자로 한 조직개편과 임원인사를 10일 단행함"
+        },
+        "stage": "출시·시행",
+        "why_candidate": "급변하는 금융환경 대응 및 지속가능한 성장 기반 마련을 위한 조직 정비",
+        "evidence": [
+          {
+            "id": "p4",
+            "quote": "로 한 조직개편과 임원인사를 단행했다고 10일"
+          },
+          {
+            "id": "p7",
+            "quote": "로 개편하고 산하에 AX본부와 AI개발솔루션부"
+          },
+          {
+            "id": "p8",
+            "quote": "전략본부에 있던 AX추진부도 AI&테크부문으로"
+          },
+          {
+            "id": "p9",
+            "quote": "기 위해 Industry4본부와 기업성장금융부"
+          },
+          {
+            "id": "p10",
+            "quote": "제공할 계획이다. 또 Global투자금융부를"
+          },
+          {
+            "id": "p14",
+            "quote": "기존 디지털자산관리1센터를 재경센터로 개편하고"
+          },
+          {
+            "id": "p15",
+            "quote": "아울러 디지털에셋추진부를 신설한다. 디지털자산"
+          },
+          {
+            "id": "p17",
+            "quote": "사업 전반의 연계성을 강화한다. 연금컨설팅3"
+          }
+        ]
+      }
+    },
+    "issue-a7b4f35c0f3d8aa12dd7": {
+      "status": "failed",
+      "reason_code": "output_number_mismatch",
+      "evidence_ids": [
+        "version-c4792ac9801b0297dcd6"
+      ],
+      "source_url": "https://www.fsc.go.kr/no010101/88332",
+      "source_name": "금융위원회 · 보도자료",
+      "input_fingerprint": null,
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "body_hash": null,
+      "body_fetched_at": null,
+      "truncated": false,
+      "result": null
+    },
     "issue-ae9b82b5a9cc25ef4db6": {
       "status": "completed",
       "reason_code": null,

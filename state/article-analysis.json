@@ -3473,6 +3473,157 @@
           }
         ]
       }
+    },
+    "issue-a801151d0cecfd8a63bd": {
+      "metadata_fingerprint": "12319ceb5dc12b8a6c20d1cc16ac0ac89f2a2b79541d00cb1e3a87d3d7a90061",
+      "input_fingerprint": "727b431427217735350af2c6de85a0460df47affdd717f8f048f1171e25902e4",
+      "evidence_ids": [
+        "version-b0c99074b8b3c12b4cad"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448915",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "3ff63ad8368583ce7d4061da0b1d255c8dbc22cf83a6d4160a979adc21d9ac63",
+      "body_fetched_at": "2026-12-10T09:43:22.503595+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-10T09:43:33.282036+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p4"
+            ],
+            "text": "NH투자증권은 전사적 인공지능 전환과 리테일본부 최고경영자 직속 배치 등을 골자로 한 조직개편과 임원인사를 10일 단행함"
+          },
+          {
+            "evidence_ids": [
+              "p7",
+              "p8"
+            ],
+            "text": "종전 O&T부문을 AI&테크부문으로 개편하고 산하에 AX본부, AI개발솔루션부, AX추진부를 배치함"
+          },
+          {
+            "evidence_ids": [
+              "p9",
+              "p10"
+            ],
+            "text": "IB사업부는 Industry4본부와 기업성장금융부 및 Global투자금융부를 신설하여 생산적금융과 해외시장을 확대함"
+          },
+          {
+            "evidence_ids": [
+              "p14",
+              "p15"
+            ],
+            "text": "기존 디지털자산관리1센터를 재경센터로 개편하고 동부센터, 중서부센터, 디지털에셋추진부를 신설함"
+          },
+          {
+            "evidence_ids": [
+              "p17"
+            ],
+            "text": "리테일부문은 채널솔루션부문 산하 본부들을 대표이사 직속으로 재편하고 연금컨설팅3부를 신설함"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p4"
+          ],
+          "text": "NH투자증권은 전사적 인공지능 전환과 리테일본부 최고경영자 직속 배치 등을 골자로 한 조직개편과 임원인사를 10일 단행함"
+        },
+        "stage": "출시·시행",
+        "why_candidate": "급변하는 금융환경 대응 및 지속가능한 성장 기반 마련을 위한 조직 정비",
+        "evidence": [
+          {
+            "id": "p4",
+            "quote": "로 한 조직개편과 임원인사를 단행했다고 10일"
+          },
+          {
+            "id": "p7",
+            "quote": "로 개편하고 산하에 AX본부와 AI개발솔루션부"
+          },
+          {
+            "id": "p8",
+            "quote": "전략본부에 있던 AX추진부도 AI&테크부문으로"
+          },
+          {
+            "id": "p9",
+            "quote": "기 위해 Industry4본부와 기업성장금융부"
+          },
+          {
+            "id": "p10",
+            "quote": "제공할 계획이다. 또 Global투자금융부를"
+          },
+          {
+            "id": "p14",
+            "quote": "기존 디지털자산관리1센터를 재경센터로 개편하고"
+          },
+          {
+            "id": "p15",
+            "quote": "아울러 디지털에셋추진부를 신설한다. 디지털자산"
+          },
+          {
+            "id": "p17",
+            "quote": "사업 전반의 연계성을 강화한다. 연금컨설팅3"
+          }
+        ]
+      }
+    },
+    "issue-ccd821f5554b4d833c27": {
+      "metadata_fingerprint": "21cd07096fb1abfa753e14e3c1c02c3712e4efd446d6e0743c0b9a7ec9c90a74",
+      "input_fingerprint": "c275a5bb3d0e9ede8845708c7fecdbdb5bfcd7196a5a9e3ad6277511f733ba38",
+      "evidence_ids": [
+        "version-347839ed4207b6b8cb25"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449026",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "3861aafd670e9e067b42431dd4dbd9b921cd7df7adeadb80ea9a0d8926fd1de0",
+      "body_fetched_at": "2026-12-10T09:43:22.503595+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-10T09:43:33.282063+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "자대위는 더불어민주당 K-자본시장 특별소속 의원들과 차담회를 갖고 자본시장 개혁 방향과 입법적 지원 방안을 논의함"
+          },
+          {
+            "evidence_ids": [
+              "p7"
+            ],
+            "text": "대주주와 일반주주의 가치 동등성 원칙 아래 시장 공정성 확립, 주주중심 경영 확산, 증시 수요 기반 확충에 공감대를 형성함"
+          },
+          {
+            "evidence_ids": [
+              "p10"
+            ],
+            "text": "자대위는 국회, 관계부처, 전문가와 수시로 소통하며 자본시장 개혁 킹핀 과제 중심으로 검토와 논의를 가속화할 계획임"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p3"
+          ],
+          "text": "자본시장대전환위원회가 10일 더불어민주당 K-자본시장 특별위원회 소속 의원들과 차담회를 개최함"
+        },
+        "stage": "추진·협약",
+        "why_candidate": "자본시장 개혁 과제의 제도화를 위한 국회 차원의 입법적·정책적 협력 모색",
+        "evidence": [
+          {
+            "id": "p3",
+            "quote": "자대위는 10일 더불어민주당 K-자본시장 특별위원회 소속 오기형·김남근·박홍배·이강일 의원과 차담회를 갖고 자본시장의"
+          },
+          {
+            "id": "p7",
+            "quote": "치는 같다'는 대원칙 아래 시장 공정성 확립과 주주중심 경영 확산, 증시 수요 기반 확충 등 핵심 추진 방향에 공감대를"
+          },
+          {
+            "id": "p10",
+            "quote": ", 관계부처, 각계 전문가 등과 수시로 소통하며 자본시장 개혁 킹핀(Kingpin) 과제 중심으로 검토·논의를 가속화할"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -3658,7 +3809,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-09T05:51:56.708882+00:00",
+      "checked_at": "2026-12-10T09:43:22.503595+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -3792,7 +3943,7 @@
     },
     "issue-20f21aa366ce5bb3596e": {
       "metadata_fingerprint": "b185608c6b64b1f7d7efc6cd766f7380a797be1fd439beef9833fa1337f89e94",
-      "checked_at": "2026-12-07T08:35:09.476251+00:00",
+      "checked_at": "2026-12-10T09:43:22.503595+00:00",
       "reason_code": "output_number_mismatch",
       "status": "failed",
       "input_fingerprint": "d8f5e7054b91304212266815fe1d4eeb192c1685bdf7e202eb42510b752e3289",
@@ -3821,17 +3972,37 @@
       "checked_at": "2026-12-09T05:51:56.708882+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-a801151d0cecfd8a63bd": {
+      "metadata_fingerprint": "12319ceb5dc12b8a6c20d1cc16ac0ac89f2a2b79541d00cb1e3a87d3d7a90061",
+      "checked_at": "2026-12-10T09:43:22.503595+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-ccd821f5554b4d833c27": {
+      "metadata_fingerprint": "21cd07096fb1abfa753e14e3c1c02c3712e4efd446d6e0743c0b9a7ec9c90a74",
+      "checked_at": "2026-12-10T09:43:22.503595+00:00",
+      "reason_code": null,
+      "status": "completed"
+    },
+    "issue-a7b4f35c0f3d8aa12dd7": {
+      "metadata_fingerprint": "298ffa680f4dc6c58a4a645740d76c6e6b1ce2a3b0b476244dba6dd03b067239",
+      "checked_at": "2026-12-10T09:43:22.503595+00:00",
+      "reason_code": "output_number_mismatch",
+      "status": "failed",
+      "input_fingerprint": "8fb5991a87fb22eb0130aa432e1a1c1378717f82bf839965d35036f718474353",
+      "body_hash": "b0ddac797cee34a790c2deff493defb6bfcd0027efa306b0038ff2de3aa969f3"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-09T05:51:56.708882+00:00",
-    "completed_at": "2026-12-09T05:52:09.946262+00:00",
+    "attempted_at": "2026-12-10T09:43:22.503595+00:00",
+    "completed_at": "2026-12-10T09:43:33.282070+00:00",
     "status": "partial_success",
-    "error_code": null,
+    "error_code": "partial_invalid_output",
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 2,
-    "cached_count": 6,
-    "failed_count": 1
+    "cached_count": 0,
+    "failed_count": 2
   }
 }

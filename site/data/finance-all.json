@@ -1,11 +1,116 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a690d0c4f3ba71ce78b7",
-  "generated_at": "2026-12-09T21:06:00.815756+00:00",
+  "generation_id": "finance-a353531e022b709e6575",
+  "generated_at": "2026-12-10T09:42:41.615594+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 269,
+  "count": 277,
   "articles": [
+    {
+      "article_id": "article-efef2ee6b9abfcaf2e4f",
+      "version_id": "version-b6b77d631aa36bf37d68",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "삼성증권, 올해 IPO 대표주관 첫 1위 확정…범한메카텍 연기로 '쐐기'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448899",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "삼성증권"
+      ]
+    },
+    {
+      "article_id": "article-e5805c834c7952cf3267",
+      "version_id": "version-7e7f47fa7d5d409b1ade",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB증권, 강진두 단독 대표 체제로…10년 각자대표 마무리",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448990",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-ced848dccbd9e970851b",
+      "version_id": "version-3145e6b0de66c25f5f55",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "투톱 시대서 원톱 택한 KB증권…자본배분도 맡는 강진두 대표",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449018",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-b963ff4348fcf3b92177",
+      "version_id": "version-94ea042d2d4d5e879003",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] NH투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448918",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "NH투자증권"
+      ]
+    },
+    {
+      "article_id": "article-a801151d0cecfd8a63bd",
+      "version_id": "version-b0c99074b8b3c12b4cad",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "NH투자증권 조직개편…'전사적 AI 전환' 본격화",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448915",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "NH투자증권"
+      ]
+    },
+    {
+      "article_id": "article-a7b4f35c0f3d8aa12dd7",
+      "version_id": "version-c4792ac9801b0297dcd6",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 증권선물위원회(’26.12.9.) 조치 의결",
+      "source_url": "https://www.fsc.go.kr/no010101/88332",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "증권선물위원회"
+      ]
+    },
+    {
+      "article_id": "article-79e51344997157b14299",
+      "version_id": "version-cb7e2b48921bc90f9a2e",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "이마트, 삼성생명 주식 활용해 1조 조달…동서울터미널·센터필드 지분 인수",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448981",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "삼성생명"
+      ]
+    },
     {
       "article_id": "article-ca73dd8dce7c0a474c2d",
       "version_id": "version-27e7ba226ee500a04a01",
@@ -64,6 +169,21 @@
       "fetched_at": "2026-12-09T05:51:08.263834+00:00",
       "institutions": [
         "국민연금공단"
+      ]
+    },
+    {
+      "article_id": "article-0185d80caa53b105ca09",
+      "version_id": "version-fa1a062e79423a131281",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "상장폐지 등 회피 목적의 부정거래행위에 대한 조치 - 제22차 증권선물위원회(12.9.) 의결",
+      "source_url": "https://www.fsc.go.kr/no010101/88331",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-10T09:42:41.615594+00:00",
+      "institutions": [
+        "증권선물위원회"
       ]
     },
     {

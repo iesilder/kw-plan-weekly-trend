@@ -1330,19 +1330,21 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-09T05:51:54.638149+00:00",
-    "completed_at": "2026-12-09T05:51:56.694586+00:00",
+    "attempted_at": "2026-12-10T09:43:21.630389+00:00",
+    "completed_at": "2026-12-10T09:43:22.493333+00:00",
     "status": "failed",
-    "error_code": "invalid_output",
+    "error_code": "provider_unavailable",
     "request_count": 1,
-    "eligible_count": 54,
+    "eligible_count": 57,
     "completed_count": 0,
     "cached_count": 51,
-    "failed_count": 2,
+    "failed_count": 3,
     "fingerprints": [
-      "662b9aa1a4613af6e2e951770c0cbb726e03f4e7f4c5896d3c581de24b1b0328",
-      "5ced8a6854c44ad193cac125d282619e67712c170af638646f21be0b961f48d6"
-    ]
+      "1323ed69c601565434c0b754926d2d64b7b76c35c8f1804b36a972389b84ee9b",
+      "4885fb1ab99c736eb4e46bad8d714d4f6b7adb171cd10bc7e00771796efce9e0",
+      "df1c47efd95fc250c3ff27c6cc1a8b13f580e4efdbeb0d75a2643adf7f61525a"
+    ],
+    "http_status": 503
   },
   "failures": {
     "101df6aece80efda1804316fe3517d5260db894c3f51acb3521fa0f7b116dbf3": {

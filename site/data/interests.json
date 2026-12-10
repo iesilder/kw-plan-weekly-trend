@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-e4485346559eab1406ee",
-  "generated_at": "2026-12-09T21:06:00.815756+00:00",
+  "generation_id": "live-c5f0eece039f6c7eabc4",
+  "generated_at": "2026-12-10T09:42:41.615594+00:00",
   "registry": {
     "status": "success",
-    "last_attempt_at": "2026-12-09T21:06:00.815756+00:00",
-    "last_success_at": "2026-12-09T21:06:00.815756+00:00",
+    "last_attempt_at": "2026-12-10T09:42:41.615594+00:00",
+    "last_success_at": "2026-12-10T09:42:41.615594+00:00",
     "error_code": null
   },
   "last_collection": {
     "mode": "daily",
-    "started_at": "2026-12-09T21:06:00.815756+00:00",
-    "completed_at": "2026-12-09T21:06:00.815756+00:00",
+    "started_at": "2026-12-10T09:42:41.615594+00:00",
+    "completed_at": "2026-12-10T09:42:41.615594+00:00",
     "status": "success",
     "request_url": null,
     "error_code": null
@@ -36,10 +36,17 @@
       "source_url": "https://github.com/iesilder/kw-plan-weekly-trend/issues/10",
       "enabled": true,
       "state": "active",
-      "last_collected_at": "2026-12-09T21:06:00.815756+00:00",
+      "last_collected_at": "2026-12-10T09:42:41.615594+00:00",
       "collection_status": "success",
-      "match_count": 3,
+      "match_count": 4,
       "matches": [
+        {
+          "issue_id": "issue-a801151d0cecfd8a63bd",
+          "keywords": [
+            "AI",
+            "AI 전환"
+          ]
+        },
         {
           "issue_id": "issue-20f21aa366ce5bb3596e",
           "keywords": [

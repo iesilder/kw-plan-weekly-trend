@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-ad8e317001f1f45df862",
-  "generated_at": "2026-12-11T03:32:33.804253+00:00",
+  "generation_id": "finance-f8eb1d43ea927253f9ca",
+  "generated_at": "2026-12-11T17:37:29.339062+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 280,
+  "count": 287,
   "articles": [
+    {
+      "article_id": "article-dd7b7a1670ee849df04e",
+      "version_id": "version-111155209e3ce154bd8f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한투, 카디프생명 100% 인수 계약…KDB생명 포기 23일만",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449208",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "KDB생명"
+      ]
+    },
     {
       "article_id": "article-cab11a8fad387d0f31f2",
       "version_id": "version-f144c2f355976958d465",
@@ -20,6 +35,36 @@
       "institutions": [
         "KDB생명",
         "IBK기업은행"
+      ]
+    },
+    {
+      "article_id": "article-bdd8591f8b79b2326006",
+      "version_id": "version-6f78ea021a2509213caf",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "김태우 하나자산운용 대표 연임…임추위 만장일치 추천",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449229",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "하나자산운용"
+      ]
+    },
+    {
+      "article_id": "article-a2ae70fa099d6437990d",
+      "version_id": "version-a5ea7070bbc1bb1a231b",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "예탁결제원 증권대행 홈페이지 해킹…주주 63명 '이름·주소' 유출",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449202",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "한국예탁결제원"
       ]
     },
     {
@@ -38,6 +83,51 @@
       ]
     },
     {
+      "article_id": "article-8d57367c48655e1dcd48",
+      "version_id": "version-201d875394a2222b097f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금감원, '애널 차명거래·불법대출' 현대차證에 기관주의·과태료",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449237",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-713248511eb64811e291",
+      "version_id": "version-f04a4c477198c1cd71b9",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한투증권도 '펄스' 분산원장 쓴다…토큰화 앞두고 증권가 합종연횡",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449211",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "한국투자증권"
+      ]
+    },
+    {
+      "article_id": "article-56919492b7a00bad7a3e",
+      "version_id": "version-54dbe915aced4d80d0bb",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
+      "source_url": "https://www.fsc.go.kr/no010101/88352",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
       "article_id": "article-431e74e304b9eb45c428",
       "version_id": "version-b210240ef776d41987d5",
       "source_id": "einfomax-s1n2",
@@ -50,6 +140,21 @@
       "fetched_at": "2026-12-11T03:32:33.804253+00:00",
       "institutions": [
         "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-15207d55a3708b917471",
+      "version_id": "version-876af7606cf91cc9f6e4",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "로베코자산운용 \"한국 주식, 비중 확대…AI·기술주는 비중 축소\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449222",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T17:37:29.339062+00:00",
+      "institutions": [
+        "로베코자산운용"
       ]
     },
     {

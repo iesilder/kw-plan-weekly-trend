@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-10T16:23:49.843844+00:00",
+      "body_fetched_at": "2026-12-11T17:38:11.180859+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -3483,7 +3483,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448915",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "3ff63ad8368583ce7d4061da0b1d255c8dbc22cf83a6d4160a979adc21d9ac63",
-      "body_fetched_at": "2026-12-10T09:43:22.503595+00:00",
+      "body_fetched_at": "2026-12-11T17:38:11.180859+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-12-10T09:43:33.282036+00:00",
@@ -3621,6 +3621,110 @@
           {
             "id": "p10",
             "quote": ", 관계부처, 각계 전문가 등과 수시로 소통하며 자본시장 개혁 킹핀(Kingpin) 과제 중심으로 검토·논의를 가속화할"
+          }
+        ]
+      }
+    },
+    "issue-a2ae70fa099d6437990d": {
+      "metadata_fingerprint": "38b1e04ef644fe8b416d89a6d1382e1d9d3a2b36414090af88c2f2eea76f5bb1",
+      "input_fingerprint": "48341d5412d7b5017888e2ace165dd63cab64e9afea1c620f8ef660eaec33df3",
+      "evidence_ids": [
+        "version-a5ea7070bbc1bb1a231b"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449202",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "body_hash": "24d322f5008589cc81cf8959f63d19b3c620750863cc92b4b26b15bf7e228fff",
+      "body_fetched_at": "2026-12-11T17:38:11.180859+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-11T17:38:22.212932+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p2",
+              "p3"
+            ],
+            "text": "예탁결제원은 내부 정밀 조사를 통해 주주 63명의 개인정보가 외부로 유출된 사실을 확인"
+          },
+          {
+            "evidence_ids": [
+              "p4",
+              "p5"
+            ],
+            "text": "유출 항목은 암호화된 실명번호, 성명, 우편번호 포함 주소이며 실명번호는 실제 번호 식별이 불가능한 상태임"
+          },
+          {
+            "evidence_ids": [
+              "p6"
+            ],
+            "text": "1993년 금융실명제 도입 이전 등록된 주민등록번호 없는 개인주주 데이터 1만6천888건도 유출되었으나 피해 집계에서 제외됨"
+          },
+          {
+            "evidence_ids": [
+              "p7"
+            ],
+            "text": "예탁결제원은 지난 8일 침해 사고 인지 후 공격 의심 IP 차단 및 사이트 접속 전면 폐쇄 조치를 시행함"
+          },
+          {
+            "evidence_ids": [
+              "p8",
+              "p9"
+            ],
+            "text": "유출 정보에 금융거래정보는 포함되지 않았으며 예탁결제원은 대상 주주에게 개별 통지하고 관계기관에 보고함"
+          },
+          {
+            "evidence_ids": [
+              "p10"
+            ],
+            "text": "일시 폐쇄한 증권대행 홈페이지는 정밀 점검과 보안 보완 작업 후 다음 주 초 운영을 재개할 계획임"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p2",
+            "p3"
+          ],
+          "text": "한국예탁결제원 증권대행 홈페이지가 외부 해킹 공격을 받아 주주 63명의 개인정보가 유출됨"
+        },
+        "stage": "점검·조사",
+        "why_candidate": "자본시장 인프라 기관의 해킹 사고 발생 및 개인정보 유출 규모를 파악하기 위한 경영기획팀 점검 자료로 적합함",
+        "evidence": [
+          {
+            "id": "p2",
+            "quote": "킹 공격을 받아 주주 63명의 개인정보가"
+          },
+          {
+            "id": "p3",
+            "quote": "인 결과 주주 63명의 개인정보가 외부로"
+          },
+          {
+            "id": "p4",
+            "quote": "유출된 항목은 암호화된 실명번호와 이에"
+          },
+          {
+            "id": "p5",
+            "quote": "실명번호는 암호화 처리돼 실제 번호를 식"
+          },
+          {
+            "id": "p6",
+            "quote": "된 개인주주 관련 데이터 1만6천888건"
+          },
+          {
+            "id": "p7",
+            "quote": "예탁결제원은 지난 8일 침해 사고를 인지"
+          },
+          {
+            "id": "p8",
+            "quote": "지급 내역 같은 금융거래정보는 포함되지"
+          },
+          {
+            "id": "p9",
+            "quote": "게 피해 사실을 개별 통지하고 관계기관에"
+          },
+          {
+            "id": "p10",
+            "quote": "폐쇄한 증권대행 홈페이지는 정밀 점검과"
           }
         ]
       }
@@ -3777,7 +3881,7 @@
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-12-10T16:23:49.843844+00:00",
+      "checked_at": "2026-12-11T17:38:11.180859+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3809,7 +3913,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-10T16:23:49.843844+00:00",
+      "checked_at": "2026-12-11T17:38:11.180859+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -3943,7 +4047,7 @@
     },
     "issue-20f21aa366ce5bb3596e": {
       "metadata_fingerprint": "b185608c6b64b1f7d7efc6cd766f7380a797be1fd439beef9833fa1337f89e94",
-      "checked_at": "2026-12-10T09:43:22.503595+00:00",
+      "checked_at": "2026-12-11T17:38:11.180859+00:00",
       "reason_code": "output_number_mismatch",
       "status": "failed",
       "input_fingerprint": "d8f5e7054b91304212266815fe1d4eeb192c1685bdf7e202eb42510b752e3289",
@@ -3975,7 +4079,7 @@
     },
     "issue-a801151d0cecfd8a63bd": {
       "metadata_fingerprint": "12319ceb5dc12b8a6c20d1cc16ac0ac89f2a2b79541d00cb1e3a87d3d7a90061",
-      "checked_at": "2026-12-10T09:43:22.503595+00:00",
+      "checked_at": "2026-12-11T17:38:11.180859+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3992,17 +4096,23 @@
       "status": "failed",
       "input_fingerprint": "8fb5991a87fb22eb0130aa432e1a1c1378717f82bf839965d35036f718474353",
       "body_hash": "b0ddac797cee34a790c2deff493defb6bfcd0027efa306b0038ff2de3aa969f3"
+    },
+    "issue-a2ae70fa099d6437990d": {
+      "metadata_fingerprint": "38b1e04ef644fe8b416d89a6d1382e1d9d3a2b36414090af88c2f2eea76f5bb1",
+      "checked_at": "2026-12-11T17:38:11.180859+00:00",
+      "reason_code": null,
+      "status": "completed"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-10T16:23:49.843844+00:00",
-    "completed_at": "2026-12-10T16:23:57.162991+00:00",
+    "attempted_at": "2026-12-11T17:38:11.180859+00:00",
+    "completed_at": "2026-12-11T17:38:22.212958+00:00",
     "status": "partial_success",
     "error_code": null,
-    "request_count": 0,
+    "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 0,
-    "cached_count": 6,
+    "completed_count": 1,
+    "cached_count": 2,
     "failed_count": 1
   }
 }

@@ -1,11 +1,57 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a353531e022b709e6575",
-  "generated_at": "2026-12-10T09:42:41.615594+00:00",
+  "generation_id": "finance-ad8e317001f1f45df862",
+  "generated_at": "2026-12-11T03:32:33.804253+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 277,
+  "count": 280,
   "articles": [
+    {
+      "article_id": "article-cab11a8fad387d0f31f2",
+      "version_id": "version-f144c2f355976958d465",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"KDB생명 품어도 기업銀 자본비율 악화 '제한적'…효율성엔 부담\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449088",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T03:32:33.804253+00:00",
+      "institutions": [
+        "KDB생명",
+        "IBK기업은행"
+      ]
+    },
+    {
+      "article_id": "article-9d53bdb7c5aad28dc25b",
+      "version_id": "version-2117c858f4f25e030e2f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證 \"美 장비 규제에 中 메모리 증설 차질…삼성·하이닉스 수혜\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449092",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T03:32:33.804253+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-431e74e304b9eb45c428",
+      "version_id": "version-b210240ef776d41987d5",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "ETF 괴리율 초과에도 호가미제출…금감원, 미래에셋·메리츠 LP 개선요구",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449082",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-11T03:32:33.804253+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
     {
       "article_id": "article-efef2ee6b9abfcaf2e4f",
       "version_id": "version-b6b77d631aa36bf37d68",

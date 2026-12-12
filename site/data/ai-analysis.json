@@ -1,44 +1,51 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-c37c00086277ac100f27",
-  "generated_at": "2026-12-12T11:11:35.508166+00:00",
+  "generation_id": "live-f515afe19f98a95edf18",
+  "generated_at": "2026-12-12T16:30:40.032404+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-11T17:38:10.454797+00:00",
-    "completed_at": "2026-12-11T17:38:11.170895+00:00",
-    "status": "failed",
-    "error_code": "provider_unavailable",
+    "attempted_at": "2026-12-12T16:30:38.712774+00:00",
+    "completed_at": "2026-12-12T16:30:40.026619+00:00",
+    "status": "success",
+    "error_code": null,
     "request_count": 1,
     "eligible_count": 58,
-    "completed_count": 0,
+    "completed_count": 1,
     "cached_count": 54,
-    "failed_count": 1,
-    "http_status": 503
+    "failed_count": 0
   },
   "counts": {
     "blocked": 13,
-    "completed": 54,
+    "completed": 55,
     "stale": 0,
-    "failed": 4,
+    "failed": 3,
     "not_analyzed": 0,
     "eligible": 58
   },
   "items": {
     "issue-a2ae70fa099d6437990d": {
-      "status": "failed",
+      "status": "completed",
       "reason_code": null,
       "input_fingerprint": "2282ef84d7a08437ef413d0f3c86f17ee9a8e2b2d3783f76a1e19f87475322e7",
       "input_evidence_ids": [
         "version-a5ea7070bbc1bb1a231b"
       ],
-      "result_fingerprint": null,
-      "analyzed_at": null,
-      "error_code": "provider_unavailable",
-      "result": null
+      "result_fingerprint": "2282ef84d7a08437ef413d0f3c86f17ee9a8e2b2d3783f76a1e19f87475322e7",
+      "analyzed_at": "2026-12-12T16:30:40.026619+00:00",
+      "error_code": null,
+      "result": {
+        "check_points": [
+          "제공된 기사 제목에 따르면 예탁결제원 증권대행 홈페이지 해킹이 발생했는지 원본 기사에서 확인이 필요합니다."
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "제공된 기사 제목에 따르면 예탁결제원 증권대행 홈페이지 해킹으로 인해 주주 이름 및 주소가 유출되었다는 내용이 있어, 관련 리스크 관리와 보안 체계 점검을 위해 검토가 필요합니다.",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      }
     },
     "issue-ccd821f5554b4d833c27": {
       "status": "completed",

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "date_kst": "2026-12-12",
-  "started_at": "2026-12-11T17:37:29.339062+00:00",
-  "completed_at": "2026-12-11T17:38:24.983664+00:00",
+  "date_kst": "2026-12-13",
+  "started_at": "2026-12-12T16:29:46.523198+00:00",
+  "completed_at": "2026-12-12T16:30:52.411599+00:00",
   "status": "partial_success",
   "stages": {
     "collection": {
@@ -10,9 +10,8 @@
       "error_code": null
     },
     "titles": {
-      "status": "failed",
-      "error_code": "provider_unavailable",
-      "http_status": 503
+      "status": "partial_success",
+      "error_code": "unchanged_invalid_output"
     },
     "articles": {
       "status": "partial_success",

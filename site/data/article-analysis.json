@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-92d673567db016a47b58",
-  "generated_at": "2026-12-13T02:59:52.739303+00:00",
+  "generation_id": "live-721b63cd832fc5e8d791",
+  "generated_at": "2026-12-13T15:32:49.671090+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "not_applicable": 13,
-    "unavailable": 1,
-    "completed": 45,
-    "stale": 0,
     "pending": 0,
+    "not_applicable": 13,
+    "stale": 0,
+    "unavailable": 1,
     "failed": 12,
+    "completed": 45,
     "eligible": 58
   },
   "last_attempt": {
-    "attempted_at": "2026-12-12T16:30:40.040722+00:00",
-    "completed_at": "2026-12-12T16:30:48.446037+00:00",
+    "attempted_at": "2026-12-13T15:32:43.282282+00:00",
+    "completed_at": "2026-12-13T15:32:49.653402+00:00",
     "status": "partial_success",
     "error_code": null,
     "request_count": 0,
@@ -203,7 +203,7 @@
       "result_fingerprint": "727b431427217735350af2c6de85a0460df47affdd717f8f048f1171e25902e4",
       "analyzed_at": "2026-12-10T09:43:33.282036+00:00",
       "body_hash": "3ff63ad8368583ce7d4061da0b1d255c8dbc22cf83a6d4160a979adc21d9ac63",
-      "body_fetched_at": "2026-12-11T17:38:11.180859+00:00",
+      "body_fetched_at": "2026-12-13T15:32:43.282282+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -1818,7 +1818,7 @@
       "result_fingerprint": "42e077a882a3ce2a04bd1f98f248c356e716ea1f5853d881ad3a905c033fdc66",
       "analyzed_at": "2026-11-24T10:59:11.131162+00:00",
       "body_hash": "67c098749048d43137542ca86cb01ea80664965e179b4ff6d3f4c49a533707cd",
-      "body_fetched_at": "2026-11-24T10:58:56.201764+00:00",
+      "body_fetched_at": "2026-12-13T15:32:43.282282+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -2176,7 +2176,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-11T17:38:11.180859+00:00",
+      "body_fetched_at": "2026-12-13T15:32:43.282282+00:00",
       "truncated": false,
       "result": {
         "key_change": {

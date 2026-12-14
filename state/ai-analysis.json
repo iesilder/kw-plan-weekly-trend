@@ -1418,19 +1418,45 @@
         "suggested_topic_id": "risk"
       },
       "duplicate_context": {}
+    },
+    "5cafeb8caf2d1d8fbbfcbef0528740528eed18285d37f99800fdb6002f7052e3": {
+      "issue_id": "issue-87f71b47cbd514afd94e",
+      "input_fingerprint": "5cafeb8caf2d1d8fbbfcbef0528740528eed18285d37f99800fdb6002f7052e3",
+      "input_evidence_ids": [
+        "version-866904ac8e9d11b6a922"
+      ],
+      "provider": "google_gemini",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "metadata-review-v2",
+      "policy_version": "public-metadata-inference-v2",
+      "analyzed_at": "2026-12-14T16:52:13.222482+00:00",
+      "result": {
+        "check_points": [
+          "보도자료 제목에 언급된 가상자산사업자 변경신고 심사결과 내용을 확인한다",
+          "교환중개 업무 추가 변경신고 수리 결정의 배경을 확인한다",
+          "유의사항 안내에 포함된 내용을 확인한다"
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "금융위원회 보도자료 제목에 따르면 가상자산사업자의 변경신고 심사결과 및 유의사항 안내와 관련하여 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정이 이루어짐에 따라 정책 및 인허가 변동 사항에 대한 검토가 필요하다",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      },
+      "duplicate_context": {}
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-13T15:32:43.264101+00:00",
-    "completed_at": "2026-12-13T15:32:43.264101+00:00",
-    "status": "cached",
+    "attempted_at": "2026-12-14T16:52:11.989657+00:00",
+    "completed_at": "2026-12-14T16:52:13.222482+00:00",
+    "status": "success",
     "error_code": null,
-    "request_count": 0,
-    "eligible_count": 58,
-    "completed_count": 0,
+    "request_count": 1,
+    "eligible_count": 59,
+    "completed_count": 1,
     "cached_count": 55,
     "failed_count": 0,
-    "fingerprints": []
+    "fingerprints": [
+      "5cafeb8caf2d1d8fbbfcbef0528740528eed18285d37f99800fdb6002f7052e3"
+    ]
   },
   "failures": {
     "101df6aece80efda1804316fe3517d5260db894c3f51acb3521fa0f7b116dbf3": {

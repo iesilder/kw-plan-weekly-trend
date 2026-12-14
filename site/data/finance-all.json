@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-97030cf5cb95ad4372d5",
-  "generated_at": "2026-12-14T07:58:51.196215+00:00",
+  "generation_id": "finance-e17fb730793348e9b8d4",
+  "generated_at": "2026-12-14T16:51:28.282804+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 290,
+  "count": 291,
   "articles": [
     {
       "article_id": "article-d2f338bf86eccb16fdfd",
@@ -19,6 +19,21 @@
       "fetched_at": "2026-12-14T07:58:51.196215+00:00",
       "institutions": [
         "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-87f71b47cbd514afd94e",
+      "version_id": "version-866904ac8e9d11b6a922",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
+      "source_url": "https://www.fsc.go.kr/no010101/88365",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-14T16:51:28.282804+00:00",
+      "institutions": [
+        "금융정보분석원"
       ]
     },
     {

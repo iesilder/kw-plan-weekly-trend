@@ -1,32 +1,97 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-5d69265c98b404c35fb0",
-  "generated_at": "2026-12-14T07:58:51.196215+00:00",
+  "generation_id": "live-81b1e7eeb4af4c0d8b3f",
+  "generated_at": "2026-12-14T16:52:23.278897+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "completed": 45,
-    "stale": 0,
     "not_applicable": 13,
-    "failed": 12,
+    "completed": 46,
     "unavailable": 1,
+    "failed": 12,
+    "stale": 0,
     "pending": 0,
-    "eligible": 58
+    "eligible": 59
   },
   "last_attempt": {
-    "attempted_at": "2026-12-13T15:32:43.282282+00:00",
-    "completed_at": "2026-12-13T15:32:49.653402+00:00",
+    "attempted_at": "2026-12-14T16:52:13.237481+00:00",
+    "completed_at": "2026-12-14T16:52:23.265854+00:00",
     "status": "partial_success",
     "error_code": null,
-    "request_count": 0,
+    "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 0,
-    "cached_count": 7,
+    "completed_count": 1,
+    "cached_count": 2,
     "failed_count": 1
   },
   "items": {
+    "issue-87f71b47cbd514afd94e": {
+      "status": "completed",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-866904ac8e9d11b6a922"
+      ],
+      "source_url": "https://www.fsc.go.kr/no010101/88365",
+      "source_name": "금융위원회 · 보도자료",
+      "input_fingerprint": "c6ba59cd02b2ee93f126a58036f27ef2d20c064c2e66d3d9ae9efbc9fc009ea2",
+      "result_fingerprint": "c6ba59cd02b2ee93f126a58036f27ef2d20c064c2e66d3d9ae9efbc9fc009ea2",
+      "analyzed_at": "2026-12-14T16:52:23.265830+00:00",
+      "body_hash": "595365e47f7f2a6664c3c8c7bbb2d6bd6f38cd86c929a649fc17f7e42ed904fa",
+      "body_fetched_at": "2026-12-14T16:52:13.237481+00:00",
+      "truncated": false,
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "KDAC은 ’21.12월 가상자산 보관·관리업자로 신고수리된 사업자로 ’26.7.15일 변경신고서를 제출함"
+          },
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "추가 업무는 장외거래 데스크(OTC Desk)와 중개 게시판의 두 가지 방식으로 구성됨"
+          },
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "금융당국은 자금세탁 방지 및 이용자 보호 체계와 정보보호 관리체계(ISMS) 인증 여부를 중점 심사함"
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "미신고 영업 시 5년 이하의 징역 또는 5천만원 이하의 벌금, 변경신고 의무 위반 시 3년 이하의 징역 또는 3천만원 이하의 벌금이 부과됨"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "금융정보분석원은 ’26.12.8.(화) 가상자산사업자 신고심사위원회를 개최하여 한국디지털자산수탁(KDAC)의 가상자산 교환중개 업무 추가 변경신고를 수리하기로 결정함"
+        },
+        "stage": "출시·시행",
+        "why_candidate": "보관·관리업자의 가상자산 교환중개 업무 추가 변경신고 수리 사례 및 심사 기준 확인 필요",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "이하 ‘FIU’)은 ’26.12.8.(화) ‘가상자산사업자 신고심사위원회’를 개최하여 한국디지털자산수탁(이하 ‘KDAC"
+          },
+          {
+            "id": "p2",
+            "quote": "새롭게 관여함에 따라 발생할 수 있는 자금세탁위험 방지 및 이용자 보호 문제를 중점적으로 살펴보았다. 우선, 금융당국은"
+          },
+          {
+            "id": "p3",
+            "quote": ". * (미신고 영업) 5년 이하의 징역 또는 5천만원 이하의 벌금 (변경신고 의무 위반) 3년 이하의 징역 또는 3천"
+          }
+        ]
+      }
+    },
     "issue-a2ae70fa099d6437990d": {
       "status": "completed",
       "reason_code": null,
@@ -1993,7 +2058,7 @@
       "result_fingerprint": "fedbbac597720d7a2da2ebe89279391ebee754558201c15c07ae0dc35910f6d3",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-12T16:30:40.040722+00:00",
+      "body_fetched_at": "2026-12-14T16:52:13.237481+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -2176,7 +2241,7 @@
       "result_fingerprint": "aa2e3685277682fc2938544f2bc16504ac675094a5e51dc5509285c2142ae46d",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-13T15:32:43.282282+00:00",
+      "body_fetched_at": "2026-12-14T16:52:13.237481+00:00",
       "truncated": false,
       "result": {
         "key_change": {

@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-13T15:32:43.282282+00:00",
+      "body_fetched_at": "2026-12-14T16:52:13.237481+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -1770,7 +1770,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445702",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-12T16:30:40.040722+00:00",
+      "body_fetched_at": "2026-12-14T16:52:13.237481+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
@@ -3728,6 +3728,70 @@
           }
         ]
       }
+    },
+    "issue-87f71b47cbd514afd94e": {
+      "metadata_fingerprint": "8fbefe870e62c8b457072d11164ae516765b1d05d52cd6065d56d24dc2b062cb",
+      "input_fingerprint": "c6ba59cd02b2ee93f126a58036f27ef2d20c064c2e66d3d9ae9efbc9fc009ea2",
+      "evidence_ids": [
+        "version-866904ac8e9d11b6a922"
+      ],
+      "source_url": "https://www.fsc.go.kr/no010101/88365",
+      "source_name": "금융위원회 · 보도자료",
+      "body_hash": "595365e47f7f2a6664c3c8c7bbb2d6bd6f38cd86c929a649fc17f7e42ed904fa",
+      "body_fetched_at": "2026-12-14T16:52:13.237481+00:00",
+      "truncated": false,
+      "prompt_version": "article-bullets-v1",
+      "analyzed_at": "2026-12-14T16:52:23.265830+00:00",
+      "result": {
+        "facts": [
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "KDAC은 ’21.12월 가상자산 보관·관리업자로 신고수리된 사업자로 ’26.7.15일 변경신고서를 제출함"
+          },
+          {
+            "evidence_ids": [
+              "p1"
+            ],
+            "text": "추가 업무는 장외거래 데스크(OTC Desk)와 중개 게시판의 두 가지 방식으로 구성됨"
+          },
+          {
+            "evidence_ids": [
+              "p2"
+            ],
+            "text": "금융당국은 자금세탁 방지 및 이용자 보호 체계와 정보보호 관리체계(ISMS) 인증 여부를 중점 심사함"
+          },
+          {
+            "evidence_ids": [
+              "p3"
+            ],
+            "text": "미신고 영업 시 5년 이하의 징역 또는 5천만원 이하의 벌금, 변경신고 의무 위반 시 3년 이하의 징역 또는 3천만원 이하의 벌금이 부과됨"
+          }
+        ],
+        "key_change": {
+          "evidence_ids": [
+            "p1"
+          ],
+          "text": "금융정보분석원은 ’26.12.8.(화) 가상자산사업자 신고심사위원회를 개최하여 한국디지털자산수탁(KDAC)의 가상자산 교환중개 업무 추가 변경신고를 수리하기로 결정함"
+        },
+        "stage": "출시·시행",
+        "why_candidate": "보관·관리업자의 가상자산 교환중개 업무 추가 변경신고 수리 사례 및 심사 기준 확인 필요",
+        "evidence": [
+          {
+            "id": "p1",
+            "quote": "이하 ‘FIU’)은 ’26.12.8.(화) ‘가상자산사업자 신고심사위원회’를 개최하여 한국디지털자산수탁(이하 ‘KDAC"
+          },
+          {
+            "id": "p2",
+            "quote": "새롭게 관여함에 따라 발생할 수 있는 자금세탁위험 방지 및 이용자 보호 문제를 중점적으로 살펴보았다. 우선, 금융당국은"
+          },
+          {
+            "id": "p3",
+            "quote": ". * (미신고 영업) 5년 이하의 징역 또는 5천만원 이하의 벌금 (변경신고 의무 위반) 3년 이하의 징역 또는 3천"
+          }
+        ]
+      }
     }
   },
   "checks": {
@@ -3881,7 +3945,7 @@
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-12-13T15:32:43.282282+00:00",
+      "checked_at": "2026-12-14T16:52:13.237481+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3893,7 +3957,7 @@
     },
     "issue-5c71332f8908ccf9855f": {
       "metadata_fingerprint": "57fd1f94d4584c844e199c4686c28e0bfdb2b4caac5dbfde9e7fdcfe7019e414",
-      "checked_at": "2026-12-12T16:30:40.040722+00:00",
+      "checked_at": "2026-12-14T16:52:13.237481+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3913,7 +3977,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-13T15:32:43.282282+00:00",
+      "checked_at": "2026-12-14T16:52:13.237481+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -4047,7 +4111,7 @@
     },
     "issue-20f21aa366ce5bb3596e": {
       "metadata_fingerprint": "b185608c6b64b1f7d7efc6cd766f7380a797be1fd439beef9833fa1337f89e94",
-      "checked_at": "2026-12-13T15:32:43.282282+00:00",
+      "checked_at": "2026-12-14T16:52:13.237481+00:00",
       "reason_code": "output_number_mismatch",
       "status": "failed",
       "input_fingerprint": "d8f5e7054b91304212266815fe1d4eeb192c1685bdf7e202eb42510b752e3289",
@@ -4102,17 +4166,23 @@
       "checked_at": "2026-12-11T17:38:11.180859+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-87f71b47cbd514afd94e": {
+      "metadata_fingerprint": "8fbefe870e62c8b457072d11164ae516765b1d05d52cd6065d56d24dc2b062cb",
+      "checked_at": "2026-12-14T16:52:13.237481+00:00",
+      "reason_code": null,
+      "status": "completed"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-13T15:32:43.282282+00:00",
-    "completed_at": "2026-12-13T15:32:49.653402+00:00",
+    "attempted_at": "2026-12-14T16:52:13.237481+00:00",
+    "completed_at": "2026-12-14T16:52:23.265854+00:00",
     "status": "partial_success",
     "error_code": null,
-    "request_count": 0,
+    "request_count": 1,
     "fetch_count": 5,
-    "completed_count": 0,
-    "cached_count": 7,
+    "completed_count": 1,
+    "cached_count": 2,
     "failed_count": 1
   }
 }

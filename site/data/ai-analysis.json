@@ -1,32 +1,54 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-5d69265c98b404c35fb0",
-  "generated_at": "2026-12-14T07:58:51.196215+00:00",
+  "generation_id": "live-81b1e7eeb4af4c0d8b3f",
+  "generated_at": "2026-12-14T16:52:13.229368+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-13T15:32:43.264101+00:00",
-    "completed_at": "2026-12-13T15:32:43.264101+00:00",
-    "status": "cached",
+    "attempted_at": "2026-12-14T16:52:11.989657+00:00",
+    "completed_at": "2026-12-14T16:52:13.222482+00:00",
+    "status": "success",
     "error_code": null,
-    "request_count": 0,
-    "eligible_count": 58,
-    "completed_count": 0,
+    "request_count": 1,
+    "eligible_count": 59,
+    "completed_count": 1,
     "cached_count": 55,
     "failed_count": 0
   },
   "counts": {
     "blocked": 13,
-    "completed": 55,
+    "completed": 56,
     "stale": 0,
     "failed": 3,
     "not_analyzed": 0,
-    "eligible": 58
+    "eligible": 59
   },
   "items": {
+    "issue-87f71b47cbd514afd94e": {
+      "status": "completed",
+      "reason_code": null,
+      "input_fingerprint": "5cafeb8caf2d1d8fbbfcbef0528740528eed18285d37f99800fdb6002f7052e3",
+      "input_evidence_ids": [
+        "version-866904ac8e9d11b6a922"
+      ],
+      "result_fingerprint": "5cafeb8caf2d1d8fbbfcbef0528740528eed18285d37f99800fdb6002f7052e3",
+      "analyzed_at": "2026-12-14T16:52:13.222482+00:00",
+      "error_code": null,
+      "result": {
+        "check_points": [
+          "보도자료 제목에 언급된 가상자산사업자 변경신고 심사결과 내용을 확인한다",
+          "교환중개 업무 추가 변경신고 수리 결정의 배경을 확인한다",
+          "유의사항 안내에 포함된 내용을 확인한다"
+        ],
+        "duplicate_issue_ids": [],
+        "rationale": "금융위원회 보도자료 제목에 따르면 가상자산사업자의 변경신고 심사결과 및 유의사항 안내와 관련하여 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정이 이루어짐에 따라 정책 및 인허가 변동 사항에 대한 검토가 필요하다",
+        "relevance": "relevant",
+        "suggested_topic_id": "risk"
+      }
+    },
     "issue-a2ae70fa099d6437990d": {
       "status": "completed",
       "reason_code": null,

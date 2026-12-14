@@ -1,11 +1,56 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-f8eb1d43ea927253f9ca",
-  "generated_at": "2026-12-11T17:37:29.339062+00:00",
+  "generation_id": "finance-97030cf5cb95ad4372d5",
+  "generated_at": "2026-12-14T07:58:51.196215+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 287,
+  "count": 290,
   "articles": [
+    {
+      "article_id": "article-d2f338bf86eccb16fdfd",
+      "version_id": "version-e13490db683228f0310a",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"주주보호 미흡\"…금감원, 기업 조직개편 공시 21건에 '퇴짜'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449451",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-14T07:58:51.196215+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-30492a8c80b471a2c85c",
+      "version_id": "version-c7ba636d4d8d1fffd7b8",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "카디프생명 품는 한국금융지주, 13조 자본엔 '부담 없는 딜'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449408",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-14T07:58:51.196215+00:00",
+      "institutions": [
+        "한국투자금융지주"
+      ]
+    },
+    {
+      "article_id": "article-0e62bba327805bdfb86a",
+      "version_id": "version-806ce7d9f4594c865642",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "ETF 토큰화 추진…한화자산운용, 온도 파이낸스와 MOU",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449375",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-14T07:58:51.196215+00:00",
+      "institutions": [
+        "한화자산운용"
+      ]
+    },
     {
       "article_id": "article-dd7b7a1670ee849df04e",
       "version_id": "version-111155209e3ce154bd8f",

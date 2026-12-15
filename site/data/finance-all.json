@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-d9692cc6f1b2d2c395b0",
-  "generated_at": "2026-12-15T05:13:52.814340+00:00",
+  "generation_id": "finance-f587d1eb14baa5444b4b",
+  "generated_at": "2026-12-15T21:12:52.307315+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 295,
+  "count": 297,
   "articles": [
     {
       "article_id": "article-e4e117bee218935f037a",
@@ -62,6 +62,36 @@
       "published_at": null,
       "source_updated_at": null,
       "fetched_at": "2026-12-15T05:13:52.814340+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
+    {
+      "article_id": "article-740566c22ea4652c75a4",
+      "version_id": "version-c5cfefb961c5673a31b9",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "예탁결제원, 오는 21일 전자주주총회 사전예약 개시…'시범주총'서 실전 점검",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449697",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-15T21:12:52.307315+00:00",
+      "institutions": [
+        "한국예탁결제원"
+      ]
+    },
+    {
+      "article_id": "article-250492fb544307a07eb7",
+      "version_id": "version-b362f06653a3e8852d7d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국민연금, 결국 퇴직연금 진출 길 열린다",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449706",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-15T21:12:52.307315+00:00",
       "institutions": [
         "국민연금공단"
       ]

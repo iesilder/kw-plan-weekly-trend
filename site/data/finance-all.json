@@ -1,11 +1,71 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-e17fb730793348e9b8d4",
-  "generated_at": "2026-12-14T16:51:28.282804+00:00",
+  "generation_id": "finance-d9692cc6f1b2d2c395b0",
+  "generated_at": "2026-12-15T05:13:52.814340+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 291,
+  "count": 295,
   "articles": [
+    {
+      "article_id": "article-e4e117bee218935f037a",
+      "version_id": "version-813d9b1bcaeffb2ad2c3",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "라이프자산운용, '미래동행' 기부 펀드 결성…200억 규모",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449592",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-15T05:13:52.814340+00:00",
+      "institutions": [
+        "라이프자산운용"
+      ]
+    },
+    {
+      "article_id": "article-d7ed565e9b588f4aaee1",
+      "version_id": "version-5d5422671217dc8fa901",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "기관경고 삼성증권, '단골' 공무원연금 해외거래사 자리 위태",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449549",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-15T05:13:52.814340+00:00",
+      "institutions": [
+        "삼성증권"
+      ]
+    },
+    {
+      "article_id": "article-d0ee1fc414c05a949bd5",
+      "version_id": "version-15b6c201d6cb1471c651",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "황성엽 금융투자협회장 '사람 살리는 금융 캠페인' 동참",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449619",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-15T05:13:52.814340+00:00",
+      "institutions": [
+        "금융투자협회"
+      ]
+    },
+    {
+      "article_id": "article-cc49b6c8b28c8993881e",
+      "version_id": "version-bd17e8d8056991c7f305",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "김성주 국민연금 이사장 \"리밸런싱 유예 안했다면 지금도 매도\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449661",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-15T05:13:52.814340+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
     {
       "article_id": "article-d2f338bf86eccb16fdfd",
       "version_id": "version-e13490db683228f0310a",

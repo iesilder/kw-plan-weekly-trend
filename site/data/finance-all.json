@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-f587d1eb14baa5444b4b",
-  "generated_at": "2026-12-15T21:12:52.307315+00:00",
+  "generation_id": "finance-a2564e046c516af9749d",
+  "generated_at": "2026-12-16T01:16:34.699811+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 297,
+  "count": 298,
   "articles": [
+    {
+      "article_id": "article-507643f45283541e19be",
+      "version_id": "version-eb6c96e882dfc24ceea1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"자대위에 대통령실 파견까지\"…금융위, 복잡해진 인사 셈법",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449773",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-16T01:16:34.699811+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
     {
       "article_id": "article-e4e117bee218935f037a",
       "version_id": "version-813d9b1bcaeffb2ad2c3",

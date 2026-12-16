@@ -1,11 +1,41 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a2564e046c516af9749d",
-  "generated_at": "2026-12-16T01:16:34.699811+00:00",
+  "generation_id": "finance-79f34ec6017148da500d",
+  "generated_at": "2026-12-16T12:30:25.504802+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 298,
+  "count": 301,
   "articles": [
+    {
+      "article_id": "article-4c480a755746f7272216",
+      "version_id": "version-ce76e97f35a4daec9f53",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "신한투자증권, 퇴직연금 원리금보장상품 수익률 성과 부문 증권업권 최상위 사업자 선정",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1049625",
+      "published_date": null,
+      "published_at": "2026-12-16T01:09:32.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-16T12:30:25.504802+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
+    {
+      "article_id": "article-bd9d66fd8dae95296363",
+      "version_id": "version-71b1bd6959340a880c8c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "결국 국민연금에 길 터주나…퇴직연금 업계 '발칵'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449912",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-16T12:30:25.504802+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
     {
       "article_id": "article-507643f45283541e19be",
       "version_id": "version-eb6c96e882dfc24ceea1",
@@ -19,6 +49,22 @@
       "fetched_at": "2026-12-16T01:16:34.699811+00:00",
       "institutions": [
         "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-23a9c3250b1429a6db03",
+      "version_id": "version-2eac541cdbc88c436a02",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "iM증권 이어 BNK증권 수장도 '최희문의 남자들'…메리츠 DNA 눈길",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449844",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-16T12:30:25.504802+00:00",
+      "institutions": [
+        "iM증권",
+        "BNK증권"
       ]
     },
     {

@@ -1,11 +1,41 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-5fd2475adf14d1981f84",
-  "generated_at": "2026-12-17T02:29:57.543529+00:00",
+  "generation_id": "finance-fc61c7cf7659cf062487",
+  "generated_at": "2026-12-17T09:56:34.378570+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 309,
+  "count": 314,
   "articles": [
+    {
+      "article_id": "article-fc15185d36ba1072cbda",
+      "version_id": "version-4930ee4eb2747cd3b07c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한투증권, 12월물 ELB 발행 일시 중단…\"공정위 조사 불확실성 방지\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450161",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T09:56:34.378570+00:00",
+      "institutions": [
+        "한국투자증권"
+      ]
+    },
+    {
+      "article_id": "article-f184c1b7aa1751874937",
+      "version_id": "version-2ca8ec3712de7b0dd63d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "키움증권, 224억원 규모 자사주 매입…임직원 보상 목적",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450143",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T09:56:34.378570+00:00",
+      "institutions": [
+        "키움증권"
+      ]
+    },
     {
       "article_id": "article-ce85ed8c50c9dcdc9b34",
       "version_id": "version-37f6bbb06226d5eb303a",
@@ -19,6 +49,21 @@
       "fetched_at": "2026-12-17T02:29:57.543529+00:00",
       "institutions": [
         "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-bc6fb5f8bfc9c3235bc4",
+      "version_id": "version-045b89982e0030d5d752",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "떠나는 금융위 안창국·박민우…1급 인사 '물꼬'",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450155",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T09:56:34.378570+00:00",
+      "institutions": [
+        "금융위원회"
       ]
     },
     {
@@ -64,6 +109,36 @@
       "fetched_at": "2026-12-17T02:29:57.543529+00:00",
       "institutions": [
         "JP모건"
+      ]
+    },
+    {
+      "article_id": "article-a9eb02ef0662cd9ee158",
+      "version_id": "version-36270b0077902d960499",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "돌아온 금융위 '에이스'도 자본시장대전환委 합류",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450132",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T09:56:34.378570+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-10ec10655c0b3e5d61a5",
+      "version_id": "version-0b6802c709845c76c089",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "키움증권, 주당 1만8천원 배당…자사주 224억원 매입(종합)",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450145",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T09:56:34.378570+00:00",
+      "institutions": [
+        "키움증권"
       ]
     },
     {

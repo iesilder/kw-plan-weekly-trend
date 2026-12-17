@@ -1,11 +1,71 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-79f34ec6017148da500d",
-  "generated_at": "2026-12-16T12:30:25.504802+00:00",
+  "generation_id": "finance-5fd2475adf14d1981f84",
+  "generated_at": "2026-12-17T02:29:57.543529+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 301,
+  "count": 309,
   "articles": [
+    {
+      "article_id": "article-ce85ed8c50c9dcdc9b34",
+      "version_id": "version-37f6bbb06226d5eb303a",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證 \"사이버보안, AI 수익화 새 엔진…메모리 수요 더 키운다\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449996",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-b93a69fc7e5714a5d86b",
+      "version_id": "version-af22180422d1a13b96e4",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "하나증권, '삼전닉스' 신용거래 한도 풀었다…증권사 '빚투' 완화 확산",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449999",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "하나증권"
+      ]
+    },
+    {
+      "article_id": "article-b2937cec125c7ba37ad8",
+      "version_id": "version-93b223258ad99e8a70c9",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] NH투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450050",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "NH투자증권"
+      ]
+    },
+    {
+      "article_id": "article-aa307bf100b8b2bf5f69",
+      "version_id": "version-01b8c80131505611f2d1",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "롯데바이오, JP모건 헬스케어 콘퍼런스 참가…글로벌 수주 모색",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450077",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "JP모건"
+      ]
+    },
     {
       "article_id": "article-4c480a755746f7272216",
       "version_id": "version-ce76e97f35a4daec9f53",
@@ -52,6 +112,51 @@
       ]
     },
     {
+      "article_id": "article-4fe1d0ed6f8fd1cf5dfb",
+      "version_id": "version-06feffb6957773380b9d",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "제4차 「외환건전성협의회 겸 MSCI 선진국 지수 편입추진 TF」 개최",
+      "source_url": "https://www.fsc.go.kr/no010101/88375",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "MSCI"
+      ]
+    },
+    {
+      "article_id": "article-4c25d818f488e733823f",
+      "version_id": "version-4d3096f8d4cc26c30c8d",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 금융위원회(’26.12.16.) 조치 의결",
+      "source_url": "https://www.fsc.go.kr/no010101/88385",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-23b48f159fe55dd6688e",
+      "version_id": "version-414e24009925b66177bd",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "이억원 금융위원장, 금융연구기관과내년 금융정책방향 논의 - `27년 금융위원회 업무계획 수립을 위한 금융연구기관 간담회 개최",
+      "source_url": "https://www.fsc.go.kr/no010101/88379",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
       "article_id": "article-23a9c3250b1429a6db03",
       "version_id": "version-2eac541cdbc88c436a02",
       "source_id": "einfomax-s1n2",
@@ -65,6 +170,21 @@
       "institutions": [
         "iM증권",
         "BNK증권"
+      ]
+    },
+    {
+      "article_id": "article-0a915a4acb34e18769f4",
+      "version_id": "version-3ee6f442852dddc100d6",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "상호저축은행법 시행령·감독규정 개정안 입법·규정변경예고 실시(‘26.12.16.~‘27.1.25.)",
+      "source_url": "https://www.fsc.go.kr/no010101/88371",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-17T02:29:57.543529+00:00",
+      "institutions": [
+        "상호저축은행"
       ]
     },
     {

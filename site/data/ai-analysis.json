@@ -1,32 +1,45 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-eb32950cbbcceb4e4be0",
-  "generated_at": "2026-12-16T21:47:34.017176+00:00",
+  "generation_id": "live-a0dfbbd48f74ea8e34af",
+  "generated_at": "2026-12-17T02:30:55.194383+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-15T21:13:47.377303+00:00",
-    "completed_at": "2026-12-15T21:13:47.377303+00:00",
-    "status": "cached",
-    "error_code": null,
-    "request_count": 0,
-    "eligible_count": 59,
+    "attempted_at": "2026-12-17T02:30:55.128684+00:00",
+    "completed_at": "2026-12-17T02:30:55.186823+00:00",
+    "status": "failed",
+    "error_code": "authentication_failed",
+    "request_count": 1,
+    "eligible_count": 60,
     "completed_count": 0,
     "cached_count": 56,
-    "failed_count": 0
+    "failed_count": 1,
+    "http_status": 401
   },
   "counts": {
     "blocked": 13,
     "completed": 56,
     "stale": 0,
-    "failed": 3,
+    "failed": 4,
     "not_analyzed": 0,
-    "eligible": 59
+    "eligible": 60
   },
   "items": {
+    "issue-f50a5338960c8d3c3c09": {
+      "status": "failed",
+      "reason_code": null,
+      "input_fingerprint": "79155dd228d1ad7e4c34f957f3b4879662d645903d244ab384a663140f9c7e12",
+      "input_evidence_ids": [
+        "version-6d263c9dcc6425b5e164"
+      ],
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "error_code": "authentication_failed",
+      "result": null
+    },
     "issue-87f71b47cbd514afd94e": {
       "status": "completed",
       "reason_code": null,

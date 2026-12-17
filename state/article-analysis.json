@@ -1615,7 +1615,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445454",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "f7c3f4341dcace59d0b50347c462286a354a69d91e5eb99af41efa09ebe86a14",
-      "body_fetched_at": "2026-12-15T21:13:47.394118+00:00",
+      "body_fetched_at": "2026-12-17T02:30:55.203447+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-19T03:32:08.791323+00:00",
@@ -1770,7 +1770,7 @@
       "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445702",
       "source_name": "연합인포맥스(기사) · 증권",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-15T21:13:47.394118+00:00",
+      "body_fetched_at": "2026-12-17T02:30:55.203447+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
@@ -3945,7 +3945,7 @@
     },
     "issue-218742856bc89595a04d": {
       "metadata_fingerprint": "fd567ef2722f81c5e6e68b0d9b1dc0ab8d5dfd892840881b4cfe9de5841d8de8",
-      "checked_at": "2026-12-15T21:13:47.394118+00:00",
+      "checked_at": "2026-12-17T02:30:55.203447+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3957,7 +3957,7 @@
     },
     "issue-5c71332f8908ccf9855f": {
       "metadata_fingerprint": "57fd1f94d4584c844e199c4686c28e0bfdb2b4caac5dbfde9e7fdcfe7019e414",
-      "checked_at": "2026-12-15T21:13:47.394118+00:00",
+      "checked_at": "2026-12-17T02:30:55.203447+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -3977,7 +3977,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-15T21:13:47.394118+00:00",
+      "checked_at": "2026-12-17T02:30:55.203447+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -4111,7 +4111,7 @@
     },
     "issue-20f21aa366ce5bb3596e": {
       "metadata_fingerprint": "b185608c6b64b1f7d7efc6cd766f7380a797be1fd439beef9833fa1337f89e94",
-      "checked_at": "2026-12-15T21:13:47.394118+00:00",
+      "checked_at": "2026-12-17T02:30:55.203447+00:00",
       "reason_code": "output_number_mismatch",
       "status": "failed",
       "input_fingerprint": "d8f5e7054b91304212266815fe1d4eeb192c1685bdf7e202eb42510b752e3289",
@@ -4172,17 +4172,26 @@
       "checked_at": "2026-12-14T16:52:13.237481+00:00",
       "reason_code": null,
       "status": "completed"
+    },
+    "issue-f50a5338960c8d3c3c09": {
+      "metadata_fingerprint": "03666537c9bd91e1a9660c602fdb0ca9cf2a15b3d70d406709b5f9d209674342",
+      "checked_at": "2026-12-17T02:30:55.203447+00:00",
+      "reason_code": "authentication_failed",
+      "status": "failed",
+      "input_fingerprint": "f3b2a5f5015acc3a6a69ea703e87194ec9da3f64759454271ce88a47c561c582",
+      "body_hash": "54f8c58085d19d0686e0ff155350ccd52ee44921d2a7556ad8d13ebdeaf8b605"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-15T21:13:47.394118+00:00",
-    "completed_at": "2026-12-15T21:13:56.220739+00:00",
+    "attempted_at": "2026-12-17T02:30:55.203447+00:00",
+    "completed_at": "2026-12-17T02:31:04.803070+00:00",
     "status": "partial_success",
-    "error_code": null,
-    "request_count": 0,
+    "error_code": "authentication_failed",
+    "request_count": 1,
     "fetch_count": 5,
     "completed_count": 0,
-    "cached_count": 3,
-    "failed_count": 1
+    "cached_count": 2,
+    "failed_count": 2,
+    "http_status": 401
   }
 }

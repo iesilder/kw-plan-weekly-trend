@@ -1,11 +1,57 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-fc61c7cf7659cf062487",
-  "generated_at": "2026-12-17T09:56:34.378570+00:00",
+  "generation_id": "finance-a7a60831f37b75c03b0d",
+  "generated_at": "2026-12-18T00:46:38.269249+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 314,
+  "count": 317,
   "articles": [
+    {
+      "article_id": "article-f22583e4253e7319f172",
+      "version_id": "version-f1bd01b60f951d44525c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB증권 \"엔비디아, 고객 위험까지 떠안는데…주가엔 미반영\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450250",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-18T00:46:38.269249+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-a4cded7ac573c7e5450c",
+      "version_id": "version-cf5b382d514ab3d1af93",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB운용 대표에 'AI 전문가' 이현경 미래에셋운용 부사장",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450221",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-18T00:46:38.269249+00:00",
+      "institutions": [
+        "KB자산운용",
+        "미래에셋자산운용"
+      ]
+    },
+    {
+      "article_id": "article-93fc44921b7b4c583f0e",
+      "version_id": "version-e5a96eb1f6a3a9c2c129",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "SK증권 \"잠들지 않는 AI가 메모리 수요 바꾼다…비중 확대 적기\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450243",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-18T00:46:38.269249+00:00",
+      "institutions": [
+        "SK증권"
+      ]
+    },
     {
       "article_id": "article-fc15185d36ba1072cbda",
       "version_id": "version-4930ee4eb2747cd3b07c",

@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a7a60831f37b75c03b0d",
-  "generated_at": "2026-12-18T00:46:38.269249+00:00",
+  "generation_id": "finance-a27460ebb6d7eba39674",
+  "generated_at": "2026-12-18T06:39:24.453201+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 317,
+  "count": 318,
   "articles": [
     {
       "article_id": "article-f22583e4253e7319f172",
@@ -50,6 +50,21 @@
       "fetched_at": "2026-12-18T00:46:38.269249+00:00",
       "institutions": [
         "SK증권"
+      ]
+    },
+    {
+      "article_id": "article-5652a9bf9cf40a121950",
+      "version_id": "version-14435cdeae52ae853e86",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] NH투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450330",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-18T06:39:24.453201+00:00",
+      "institutions": [
+        "NH투자증권"
       ]
     },
     {

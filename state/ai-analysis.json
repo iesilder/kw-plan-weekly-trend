@@ -1445,8 +1445,8 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-17T02:30:55.128684+00:00",
-    "completed_at": "2026-12-17T02:30:55.186823+00:00",
+    "attempted_at": "2026-12-18T06:40:05.745219+00:00",
+    "completed_at": "2026-12-18T06:40:05.820228+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,

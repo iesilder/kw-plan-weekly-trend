@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date_kst": "2026-12-19",
-  "started_at": "2026-12-19T02:15:38.901725+00:00",
-  "completed_at": "2026-12-19T02:22:54.809279+00:00",
+  "date_kst": "2026-12-20",
+  "started_at": "2026-12-20T06:25:14.624053+00:00",
+  "completed_at": "2026-12-20T06:26:27.378737+00:00",
   "status": "partial_success",
   "stages": {
     "collection": {
-      "status": "partial_success",
+      "status": "success",
       "error_code": null
     },
     "titles": {
@@ -16,7 +16,8 @@
     },
     "articles": {
       "status": "partial_success",
-      "error_code": null
+      "error_code": "authentication_failed",
+      "http_status": 401
     }
   }
 }

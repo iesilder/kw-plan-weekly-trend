@@ -1,35 +1,36 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-e2024948fe6eb6d69d57",
-  "generated_at": "2026-12-20T01:02:06.540367+00:00",
+  "generation_id": "live-cf58ae3ef70a4324a341",
+  "generated_at": "2026-12-20T06:26:21.259572+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "stale": 0,
-    "pending": 0,
     "completed": 46,
+    "stale": 0,
+    "failed": 13,
+    "pending": 0,
+    "unavailable": 1,
     "not_applicable": 13,
-    "unavailable": 2,
-    "failed": 12,
     "eligible": 60
   },
   "last_attempt": {
-    "attempted_at": "2026-12-19T02:21:47.306989+00:00",
-    "completed_at": "2026-12-19T02:22:50.999579+00:00",
+    "attempted_at": "2026-12-20T06:26:14.173818+00:00",
+    "completed_at": "2026-12-20T06:26:21.242331+00:00",
     "status": "partial_success",
-    "error_code": null,
-    "request_count": 0,
+    "error_code": "authentication_failed",
+    "request_count": 1,
     "fetch_count": 5,
     "completed_count": 0,
-    "cached_count": 4,
-    "failed_count": 3
+    "cached_count": 2,
+    "failed_count": 2,
+    "http_status": 401
   },
   "items": {
     "issue-f50a5338960c8d3c3c09": {
-      "status": "unavailable",
-      "reason_code": "network_error",
+      "status": "failed",
+      "reason_code": "authentication_failed",
       "evidence_ids": [
         "version-6d263c9dcc6425b5e164"
       ],
@@ -284,7 +285,7 @@
       "result_fingerprint": "727b431427217735350af2c6de85a0460df47affdd717f8f048f1171e25902e4",
       "analyzed_at": "2026-12-10T09:43:33.282036+00:00",
       "body_hash": "3ff63ad8368583ce7d4061da0b1d255c8dbc22cf83a6d4160a979adc21d9ac63",
-      "body_fetched_at": "2026-12-18T06:40:05.830947+00:00",
+      "body_fetched_at": "2026-12-20T06:26:14.173818+00:00",
       "truncated": false,
       "result": {
         "facts": [
@@ -2074,7 +2075,7 @@
       "result_fingerprint": "fedbbac597720d7a2da2ebe89279391ebee754558201c15c07ae0dc35910f6d3",
       "analyzed_at": "2026-11-20T03:20:24.191498+00:00",
       "body_hash": "4e46fb4404bf1b1b86befd58ba2b857856e911aa3a037c180f5612b530cb14fb",
-      "body_fetched_at": "2026-12-18T06:40:05.830947+00:00",
+      "body_fetched_at": "2026-12-20T06:26:14.173818+00:00",
       "truncated": false,
       "result": {
         "facts": [

@@ -1,11 +1,41 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a27460ebb6d7eba39674",
-  "generated_at": "2026-12-18T06:39:24.453201+00:00",
+  "generation_id": "finance-f8e8e1b110787946ea92",
+  "generated_at": "2026-12-20T06:25:14.624053+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 318,
+  "count": 320,
   "articles": [
+    {
+      "article_id": "article-fb4b8e120e88d7828f2f",
+      "version_id": "version-534c117b3dd884302b60",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금감원, 개미들 '포모' 부추기는 증권사 MTS 손본다",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450499",
+      "published_date": "2026-12-20",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-20T06:25:14.624053+00:00",
+      "institutions": [
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-b3537252653fbd6973b3",
+      "version_id": "version-cc59db5ed8c5afd159fe",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금투협, 종투사 리포트 '중소형주' 25% 의무화 추진",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450509",
+      "published_date": "2026-12-20",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-20T06:25:14.624053+00:00",
+      "institutions": [
+        "금융투자협회"
+      ]
+    },
     {
       "article_id": "article-f22583e4253e7319f172",
       "version_id": "version-f1bd01b60f951d44525c",

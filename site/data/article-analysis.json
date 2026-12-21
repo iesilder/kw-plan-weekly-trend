@@ -1,33 +1,49 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-fe578c947495e1760342",
-  "generated_at": "2026-12-20T22:28:20.483959+00:00",
+  "generation_id": "live-f00661e250ef2d64d0df",
+  "generated_at": "2026-12-21T02:16:04.497908+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "failed": 13,
+    "unavailable": 1,
     "stale": 0,
     "not_applicable": 13,
-    "unavailable": 1,
     "pending": 0,
     "completed": 46,
-    "eligible": 60
+    "failed": 14,
+    "eligible": 61
   },
   "last_attempt": {
-    "attempted_at": "2026-12-20T06:26:14.173818+00:00",
-    "completed_at": "2026-12-20T06:26:21.242331+00:00",
+    "attempted_at": "2026-12-21T02:15:50.142410+00:00",
+    "completed_at": "2026-12-21T02:16:04.487198+00:00",
     "status": "partial_success",
     "error_code": "authentication_failed",
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 0,
-    "cached_count": 2,
-    "failed_count": 2,
+    "cached_count": 3,
+    "failed_count": 3,
     "http_status": 401
   },
   "items": {
+    "issue-7009b09fc1ab02570bea": {
+      "status": "failed",
+      "reason_code": "authentication_failed",
+      "evidence_ids": [
+        "version-1c02036b755c2293a84c"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450562",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": null,
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "body_hash": null,
+      "body_fetched_at": null,
+      "truncated": false,
+      "result": null
+    },
     "issue-f50a5338960c8d3c3c09": {
       "status": "failed",
       "reason_code": "authentication_failed",
@@ -1712,7 +1728,7 @@
       "result_fingerprint": "188f3e9c8032e1393109027842b20ac2ebe3362fa1bde80f197b04154cc19f5b",
       "analyzed_at": "2026-11-24T10:59:11.131199+00:00",
       "body_hash": "39d85fba9c487c54c26229fab668908db482f2abdc83001e098669eb8ddd3da9",
-      "body_fetched_at": "2026-11-24T10:58:56.201764+00:00",
+      "body_fetched_at": "2026-12-21T02:15:50.142410+00:00",
       "truncated": false,
       "result": {
         "facts": [

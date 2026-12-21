@@ -2168,7 +2168,7 @@
       "source_url": "https://www.fsc.go.kr/no010101/88195",
       "source_name": "금융위원회 · 보도자료",
       "body_hash": "39d85fba9c487c54c26229fab668908db482f2abdc83001e098669eb8ddd3da9",
-      "body_fetched_at": "2026-11-24T10:58:56.201764+00:00",
+      "body_fetched_at": "2026-12-21T02:15:50.142410+00:00",
       "truncated": false,
       "prompt_version": "article-bullets-v1",
       "analyzed_at": "2026-11-24T10:59:11.131199+00:00",
@@ -3859,7 +3859,7 @@
     },
     "issue-d9fb63dca1fe16a50763": {
       "metadata_fingerprint": "daa9fc86b72052797efb1408e0b7b851868817634c34a63712995847c19bd062",
-      "checked_at": "2026-11-25T04:16:31.477817+00:00",
+      "checked_at": "2026-12-21T02:15:50.142410+00:00",
       "reason_code": "output_number_mismatch",
       "status": "failed",
       "input_fingerprint": "c5be86c3728e1f4dc600561af7c91744cdeaaa2e8e6d7a00c8965c923614782e",
@@ -3977,7 +3977,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-20T06:26:14.173818+00:00",
+      "checked_at": "2026-12-21T02:15:50.142410+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -4001,7 +4001,7 @@
     },
     "issue-f56397cafa534d689a1b": {
       "metadata_fingerprint": "84038d497a4e7ddae0a0b86afa74980809dda196266f77cc17b0f01fd07144f8",
-      "checked_at": "2026-11-24T10:58:56.201764+00:00",
+      "checked_at": "2026-12-21T02:15:50.142410+00:00",
       "reason_code": null,
       "status": "completed"
     },
@@ -4175,23 +4175,31 @@
     },
     "issue-f50a5338960c8d3c3c09": {
       "metadata_fingerprint": "03666537c9bd91e1a9660c602fdb0ca9cf2a15b3d70d406709b5f9d209674342",
-      "checked_at": "2026-12-20T06:26:14.173818+00:00",
+      "checked_at": "2026-12-21T02:15:50.142410+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "f3b2a5f5015acc3a6a69ea703e87194ec9da3f64759454271ce88a47c561c582",
       "body_hash": "54f8c58085d19d0686e0ff155350ccd52ee44921d2a7556ad8d13ebdeaf8b605"
+    },
+    "issue-7009b09fc1ab02570bea": {
+      "metadata_fingerprint": "0e07b8cad7bd8ac21f1244d6f23b90cc0049e04a5250ab63a90dcd5d14da701a",
+      "checked_at": "2026-12-21T02:15:50.142410+00:00",
+      "reason_code": "authentication_failed",
+      "status": "failed",
+      "input_fingerprint": "bd34f2b33b7ac40032ec60c2e9fe2b9bcfbca65e36601ef71199775d877873df",
+      "body_hash": "c1cb9ae74169b3e8a2dfcc4950693120a2baae79b2052bef4d450286bc0cd0e4"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-20T06:26:14.173818+00:00",
-    "completed_at": "2026-12-20T06:26:21.242331+00:00",
+    "attempted_at": "2026-12-21T02:15:50.142410+00:00",
+    "completed_at": "2026-12-21T02:16:04.487198+00:00",
     "status": "partial_success",
     "error_code": "authentication_failed",
     "request_count": 1,
     "fetch_count": 5,
     "completed_count": 0,
-    "cached_count": 2,
-    "failed_count": 2,
+    "cached_count": 3,
+    "failed_count": 3,
     "http_status": 401
   }
 }

@@ -1445,16 +1445,17 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-20T06:26:14.070004+00:00",
-    "completed_at": "2026-12-20T06:26:14.155130+00:00",
+    "attempted_at": "2026-12-21T02:15:50.102128+00:00",
+    "completed_at": "2026-12-21T02:15:50.130501+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,
-    "eligible_count": 60,
+    "eligible_count": 61,
     "completed_count": 0,
     "cached_count": 56,
-    "failed_count": 1,
+    "failed_count": 2,
     "fingerprints": [
+      "a6306461d0f5f3f29d2c1be7e229403b5ea8a7f41849beb5898dbf8342d92bbb",
       "79155dd228d1ad7e4c34f957f3b4879662d645903d244ab384a663140f9c7e12"
     ],
     "http_status": 401

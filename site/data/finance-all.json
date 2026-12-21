@@ -1,11 +1,41 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-f8e8e1b110787946ea92",
-  "generated_at": "2026-12-20T06:25:14.624053+00:00",
+  "generation_id": "finance-8fb684f0d711f5551a9e",
+  "generated_at": "2026-12-21T02:10:10.960087+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 320,
+  "count": 322,
   "articles": [
+    {
+      "article_id": "article-7e6494655466f70e7b18",
+      "version_id": "version-16c9c9e893d194bf48c1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "월말 분배금 매월 첫 영업일 수령…삼성운용, 분배시기 하루 단축",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450578",
+      "published_date": "2026-12-21",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-21T02:10:10.960087+00:00",
+      "institutions": [
+        "삼성자산운용"
+      ]
+    },
+    {
+      "article_id": "article-7009b09fc1ab02570bea",
+      "version_id": "version-1c02036b755c2293a84c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "메리츠증권, 'AI 해킹'대비 해외 IP 접속 일시차단…업계 선제 대응 확산",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450562",
+      "published_date": "2026-12-21",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-21T02:10:10.960087+00:00",
+      "institutions": [
+        "메리츠증권"
+      ]
+    },
     {
       "article_id": "article-fb4b8e120e88d7828f2f",
       "version_id": "version-534c117b3dd884302b60",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-fe578c947495e1760342",
-  "generated_at": "2026-12-20T22:28:20.483959+00:00",
+  "generation_id": "live-f00661e250ef2d64d0df",
+  "generated_at": "2026-12-21T02:10:10.960087+00:00",
   "report_week": "2026-W52",
   "is_demo": false,
   "topics": [
@@ -27,6 +27,51 @@
     }
   ],
   "candidates": [
+    {
+      "issue_id": "issue-7009b09fc1ab02570bea",
+      "title": "메리츠증권, 'AI 해킹'대비 해외 IP 접속 일시차단…업계 선제 대응 확산",
+      "company": "메리츠증권",
+      "company_ids": [
+        "company-8"
+      ],
+      "companies": [
+        "메리츠증권"
+      ],
+      "topic_id": "risk",
+      "topic": "정책·인허가·리스크",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(해킹)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-1c02036b755c2293a84c"
+      ],
+      "detail_path": "data/issues/issue-7009b09fc1ab02570bea.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "published_at": null,
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:10:10.960087+00:00",
+      "matched_keywords": [
+        "해킹"
+      ],
+      "matched_topic_ids": [
+        "digital",
+        "expansion",
+        "risk"
+      ],
+      "tags": [
+        "AI",
+        "해외사업",
+        "리스크"
+      ],
+      "event_stage": "사고·제재",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_4f5b3edf25e4ff4a"
+    },
     {
       "issue_id": "issue-f50a5338960c8d3c3c09",
       "title": "증권사 유동성 관리 강화를 위한 ｢금융투자업규정｣ 개정안 의결",

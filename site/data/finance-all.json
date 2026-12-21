@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-8fb684f0d711f5551a9e",
-  "generated_at": "2026-12-21T02:10:10.960087+00:00",
+  "generation_id": "finance-e92cbb554b4442157a1b",
+  "generated_at": "2026-12-21T09:00:22.116414+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 322,
+  "count": 323,
   "articles": [
+    {
+      "article_id": "article-f9dc0a627d26d085a3c6",
+      "version_id": "version-150ecb554d1900701d49",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "한국거래소 차기 이사장 인선 시동…민간 출신 인사 하마평",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450636",
+      "published_date": "2026-12-21",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-21T09:00:22.116414+00:00",
+      "institutions": [
+        "한국거래소"
+      ]
+    },
     {
       "article_id": "article-7e6494655466f70e7b18",
       "version_id": "version-16c9c9e893d194bf48c1",

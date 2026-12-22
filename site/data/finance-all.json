@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-b268fcdf7dd97fb467d8",
-  "generated_at": "2026-12-22T01:29:17.308077+00:00",
+  "generation_id": "finance-a22084047188fd79cd8b",
+  "generated_at": "2026-12-22T08:29:21.589123+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 325,
+  "count": 330,
   "articles": [
+    {
+      "article_id": "article-fd2c22081b03faa16585",
+      "version_id": "version-3498f47f26f78fdd7932",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "자본시장연구원, 신임 부원장에 백인석 선임연구위원 선임",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450866",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T08:29:21.589123+00:00",
+      "institutions": [
+        "자본시장연구원"
+      ]
+    },
     {
       "article_id": "article-d0b1c86421cb2f2b8ebd",
       "version_id": "version-4e32a3ac3edbe3031d4f",
@@ -35,6 +50,37 @@
       "fetched_at": "2026-12-22T01:29:17.308077+00:00",
       "institutions": [
         "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-af20560577f9f7ab71b7",
+      "version_id": "version-ed70acaad4ee86163e69",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "공정위‧금융위‧국세청‧금감원, 민생침해 불법행위 공동대응을 위한 MOU 체결",
+      "source_url": "https://www.fsc.go.kr/no010101/88440",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T08:29:21.589123+00:00",
+      "institutions": [
+        "금융위원회",
+        "금융감독원"
+      ]
+    },
+    {
+      "article_id": "article-4177980042b250e70ab2",
+      "version_id": "version-62f4301db4acf738a435",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "NH아문디운용 차기 대표에 신용인 부사장 내정",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450830",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T08:29:21.589123+00:00",
+      "institutions": [
+        "NH아문디자산운용"
       ]
     },
     {
@@ -80,6 +126,36 @@
       "fetched_at": "2026-12-21T02:10:10.960087+00:00",
       "institutions": [
         "메리츠증권"
+      ]
+    },
+    {
+      "article_id": "article-6476c8f52cb00aa06443",
+      "version_id": "version-ad238f13c7e16ceba2cd",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "이억원 금융위원장, 포용금융을 확산하는 ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "source_url": "https://www.fsc.go.kr/no010101/88429",
+      "published_date": "2026-12-21",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T08:29:21.589123+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-013342b09758be5c70ca",
+      "version_id": "version-854f9b84f103e051448d",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "국민성장펀드가 K-바이오 산업의 글로벌 도약을 뒷받침하겠습니다. - 이억원 금융위원장, 대전 바이오산업 현장을 찾아 업계의견 청취",
+      "source_url": "https://www.fsc.go.kr/no010101/88431",
+      "published_date": "2026-12-21",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T08:29:21.589123+00:00",
+      "institutions": [
+        "금융위원회"
       ]
     },
     {

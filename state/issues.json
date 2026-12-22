@@ -1,8 +1,47 @@
 {
   "schema_version": "1.0",
   "is_demo": false,
-  "generation_id": "live-bd682727428c76d687b8",
+  "generation_id": "live-2c6d384740eaf2b34417",
   "issues": [
+    {
+      "issue_id": "issue-aa0836c00db3b864725a",
+      "title": "제6차 「생산적 금융 협의체」 개최 - 지주, 보험, 증권, 정책금융과 ’26년 추진 경과, ’27년 계획 등 논의",
+      "company": "금융위원회",
+      "company_ids": [],
+      "companies": [
+        "금융위원회"
+      ],
+      "topic_id": "risk",
+      "topic": "정책·인허가·리스크",
+      "priority": "unranked",
+      "report_status": "no_history",
+      "why_now": "제목의 회사·업권 정보와 주제 키워드(정책)를 기준으로 분류했습니다. 중요도·시사점은 아직 분석하지 않았습니다.",
+      "bullets": [],
+      "evidence_ids": [
+        "version-d8c4f6e0fc11d2db1274"
+      ],
+      "detail_path": "data/issues/issue-aa0836c00db3b864725a.json",
+      "is_demo": false,
+      "analysis_status": "pending_ai",
+      "evidence_confidence": "metadata_only",
+      "source_name": "금융위원회 · 보도자료",
+      "published_at": null,
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T08:29:21.589123+00:00",
+      "matched_keywords": [
+        "정책"
+      ],
+      "matched_topic_ids": [
+        "risk"
+      ],
+      "tags": [
+        "정책"
+      ],
+      "event_stage": "검토",
+      "classification_rules_version": "news-events-v2",
+      "content_filter": "topics",
+      "content_policy_version": "news-events-v2_06ff3f3f95045b8f"
+    },
     {
       "issue_id": "issue-900367af2a61a089cc4d",
       "title": "발행어음 인가 1년 맞은 신한證, 생산적 금융 확대 앞장…\"내년 2조원 목표\"",

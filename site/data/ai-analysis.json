@@ -1,35 +1,47 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-bd682727428c76d687b8",
-  "generated_at": "2026-12-22T01:29:17.308077+00:00",
+  "generation_id": "live-2c6d384740eaf2b34417",
+  "generated_at": "2026-12-22T08:30:23.734370+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-21T02:15:50.102128+00:00",
-    "completed_at": "2026-12-21T02:15:50.130501+00:00",
+    "attempted_at": "2026-12-22T08:30:23.669731+00:00",
+    "completed_at": "2026-12-22T08:30:23.726232+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,
-    "eligible_count": 61,
+    "eligible_count": 63,
     "completed_count": 0,
     "cached_count": 56,
-    "failed_count": 2,
+    "failed_count": 4,
     "http_status": 401
   },
   "counts": {
     "blocked": 13,
     "completed": 56,
     "stale": 0,
-    "failed": 5,
-    "not_analyzed": 1,
-    "eligible": 62
+    "failed": 7,
+    "not_analyzed": 0,
+    "eligible": 63
   },
   "items": {
+    "issue-aa0836c00db3b864725a": {
+      "status": "failed",
+      "reason_code": null,
+      "input_fingerprint": "821a179abe2588388307042c8331981aade2d94b149f6765e0c9ae842c03a073",
+      "input_evidence_ids": [
+        "version-d8c4f6e0fc11d2db1274"
+      ],
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "error_code": "authentication_failed",
+      "result": null
+    },
     "issue-900367af2a61a089cc4d": {
-      "status": "not_analyzed",
+      "status": "failed",
       "reason_code": null,
       "input_fingerprint": "a907e24b04f6623bccf325d18c700155efdf1e36fc2230f72c7134f23acc4ba5",
       "input_evidence_ids": [
@@ -37,7 +49,7 @@
       ],
       "result_fingerprint": null,
       "analyzed_at": null,
-      "error_code": null,
+      "error_code": "authentication_failed",
       "result": null
     },
     "issue-7009b09fc1ab02570bea": {

@@ -1,11 +1,42 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-e92cbb554b4442157a1b",
-  "generated_at": "2026-12-21T09:00:22.116414+00:00",
+  "generation_id": "finance-b268fcdf7dd97fb467d8",
+  "generated_at": "2026-12-22T01:29:17.308077+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 323,
+  "count": 325,
   "articles": [
+    {
+      "article_id": "article-d0b1c86421cb2f2b8ebd",
+      "version_id": "version-4e32a3ac3edbe3031d4f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "\"한은, 대형사 모두 유턴\"…KRX금시장, 큰손 등장에 '김프' 경계",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450726",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T01:29:17.308077+00:00",
+      "institutions": [
+        "한국은행",
+        "한국거래소"
+      ]
+    },
+    {
+      "article_id": "article-cbee0cf8bd2e85eeed91",
+      "version_id": "version-55b6c1bc91c537aff7de",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB證 \"삼전, 내년 HBM 점유율 1위 탈환…주도권 회복 가시화\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450696",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-22T01:29:17.308077+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
     {
       "article_id": "article-f9dc0a627d26d085a3c6",
       "version_id": "version-150ecb554d1900701d49",

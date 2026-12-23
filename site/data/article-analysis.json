@@ -1,18 +1,18 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-d5f0b5349b382671a28d",
-  "generated_at": "2026-12-23T17:22:29.766111+00:00",
+  "generation_id": "live-e643a875a7da3da46309",
+  "generated_at": "2026-12-23T23:01:07.025434+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "not_applicable": 13,
+    "failed": 16,
     "pending": 2,
+    "not_applicable": 13,
+    "stale": 0,
     "unavailable": 1,
     "completed": 46,
-    "stale": 0,
-    "failed": 16,
     "eligible": 65
   },
   "last_attempt": {

@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a6f5a6f92966def306f6",
-  "generated_at": "2026-12-23T17:22:29.766111+00:00",
+  "generation_id": "finance-b3c011106cf429faf2ed",
+  "generated_at": "2026-12-23T23:01:07.025434+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 332,
+  "count": 333,
   "articles": [
+    {
+      "article_id": "article-80575f3da418cb4a6b11",
+      "version_id": "version-c047c14b4e505bbd813c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 신한투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451123",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-23T23:01:07.025434+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
     {
       "article_id": "article-ddccc4408b4091ee4ef4",
       "version_id": "version-611db75ff72ebc18d7fd",

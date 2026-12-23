@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-4a76cfe0db80eefaa387",
-  "generated_at": "2026-12-23T02:31:22.399363+00:00",
+  "generation_id": "live-85f6e651fc5a8eb504b9",
+  "generated_at": "2026-12-23T10:07:21.204383+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
     "unavailable": 1,
-    "completed": 46,
-    "pending": 0,
+    "pending": 1,
     "stale": 0,
+    "completed": 46,
     "failed": 16,
     "not_applicable": 13,
-    "eligible": 63
+    "eligible": 64
   },
   "last_attempt": {
     "attempted_at": "2026-12-23T02:31:14.549771+00:00",
@@ -28,6 +28,22 @@
     "http_status": 401
   },
   "items": {
+    "issue-ddccc4408b4091ee4ef4": {
+      "status": "pending",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-611db75ff72ebc18d7fd"
+      ],
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1050237",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "input_fingerprint": null,
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "body_hash": null,
+      "body_fetched_at": null,
+      "truncated": false,
+      "result": null
+    },
     "issue-aa0836c00db3b864725a": {
       "status": "failed",
       "reason_code": "authentication_failed",

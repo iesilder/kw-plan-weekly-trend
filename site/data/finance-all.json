@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a22084047188fd79cd8b",
-  "generated_at": "2026-12-22T08:29:21.589123+00:00",
+  "generation_id": "finance-479f8ee9012de194d93a",
+  "generated_at": "2026-12-23T10:07:21.204383+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 330,
+  "count": 331,
   "articles": [
+    {
+      "article_id": "article-ddccc4408b4091ee4ef4",
+      "version_id": "version-611db75ff72ebc18d7fd",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "신한투자증권, 2027년 정기 임원 인사 실시",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1050237",
+      "published_date": null,
+      "published_at": "2026-12-23T09:12:23.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-23T10:07:21.204383+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
     {
       "article_id": "article-fd2c22081b03faa16585",
       "version_id": "version-3498f47f26f78fdd7932",

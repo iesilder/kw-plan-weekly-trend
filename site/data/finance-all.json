@@ -1,11 +1,56 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-e58c1e81601b5c2846bc",
-  "generated_at": "2026-12-24T03:19:41.747985+00:00",
+  "generation_id": "finance-0edf5477894fc9eea266",
+  "generated_at": "2026-12-24T10:42:59.184260+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 336,
+  "count": 344,
   "articles": [
+    {
+      "article_id": "article-d2b612655b75809e1dbe",
+      "version_id": "version-e844f74d5a5b5089e1e1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "KB증권, 조직개편 단행…AI·디지털 강화하고 IB는 2그룹 체제로",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451284",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-b92465b3eff69a65e703",
+      "version_id": "version-58f7e6d081cd5e60a5ea",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] KB손해보험",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451271",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "KB손해보험"
+      ]
+    },
+    {
+      "article_id": "article-9602d802b92d94e44ae7",
+      "version_id": "version-badd5e219bb41c8c300d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "외부 CEO 영입 이어 역대급 칼바람…인력조정 단행하는 BNK투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451261",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "BNK투자증권"
+      ]
+    },
     {
       "article_id": "article-8f68b3ef12fd89691ce6",
       "version_id": "version-8c68d2b152960ffafa55",
@@ -52,6 +97,66 @@
       ]
     },
     {
+      "article_id": "article-61b2cfbe98b2078fdef2",
+      "version_id": "version-c2b29f46d1180d44e793",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "내년 KRX 주식파생 시장조성자 21개사로 확대…한양·DB·IBK 신규",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451245",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "한국거래소"
+      ]
+    },
+    {
+      "article_id": "article-5a16fef57d3ddcd0e10e",
+      "version_id": "version-345c4480ea1a2f162a39",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] KB자산운용",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451279",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "KB자산운용"
+      ]
+    },
+    {
+      "article_id": "article-51a24d9c5179025c10aa",
+      "version_id": "version-486ba6d768c7b60a1b92",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국민연금 '퇴직연금 등판론'에 소환된 증권가 담합 의혹",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451240",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
+    {
+      "article_id": "article-48f7db2825ddb557c66e",
+      "version_id": "version-3ef1cd8b339c4af709ce",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] KB증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451281",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
       "article_id": "article-411f33112f217f69215f",
       "version_id": "version-65611f15276216ee06d2",
       "source_id": "einfomax-s1n2",
@@ -64,6 +169,21 @@
       "fetched_at": "2026-12-24T03:19:41.747985+00:00",
       "institutions": [
         "하나증권"
+      ]
+    },
+    {
+      "article_id": "article-0bbc7d52b7d22e4ecf2c",
+      "version_id": "version-8dc75fdd77e9c17d4cb4",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 디에스자산운용",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451251",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T10:42:59.184260+00:00",
+      "institutions": [
+        "디에스자산운용"
       ]
     },
     {

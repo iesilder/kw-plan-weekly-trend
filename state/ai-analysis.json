@@ -1445,20 +1445,22 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-23T02:31:14.481572+00:00",
-    "completed_at": "2026-12-23T02:31:14.536508+00:00",
+    "attempted_at": "2026-12-24T03:20:34.840813+00:00",
+    "completed_at": "2026-12-24T03:20:34.932362+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,
-    "eligible_count": 63,
+    "eligible_count": 65,
     "completed_count": 0,
     "cached_count": 56,
-    "failed_count": 4,
+    "failed_count": 6,
     "fingerprints": [
       "a6306461d0f5f3f29d2c1be7e229403b5ea8a7f41849beb5898dbf8342d92bbb",
+      "5aa8581366d939a9cddf7d7f5abe82f145fc0d57140db12b954f87e417b671a3",
       "79155dd228d1ad7e4c34f957f3b4879662d645903d244ab384a663140f9c7e12",
       "a907e24b04f6623bccf325d18c700155efdf1e36fc2230f72c7134f23acc4ba5",
-      "821a179abe2588388307042c8331981aade2d94b149f6765e0c9ae842c03a073"
+      "821a179abe2588388307042c8331981aade2d94b149f6765e0c9ae842c03a073",
+      "119cab2988a7070ac5885257eb8d06c1c7b12b402e0c174e3caf3cc9d61de987"
     ],
     "http_status": 401
   },

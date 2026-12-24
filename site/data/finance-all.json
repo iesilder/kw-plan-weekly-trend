@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-b3c011106cf429faf2ed",
-  "generated_at": "2026-12-23T23:01:07.025434+00:00",
+  "generation_id": "finance-e58c1e81601b5c2846bc",
+  "generated_at": "2026-12-24T03:19:41.747985+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 333,
+  "count": 336,
   "articles": [
+    {
+      "article_id": "article-8f68b3ef12fd89691ce6",
+      "version_id": "version-8c68d2b152960ffafa55",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "제4회 ‘금융위人상’, 혁신적인 성과에 파격포상",
+      "source_url": "https://www.fsc.go.kr/no010101/88461",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T03:19:41.747985+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
     {
       "article_id": "article-80575f3da418cb4a6b11",
       "version_id": "version-c047c14b4e505bbd813c",
@@ -19,6 +34,36 @@
       "fetched_at": "2026-12-23T23:01:07.025434+00:00",
       "institutions": [
         "신한투자증권"
+      ]
+    },
+    {
+      "article_id": "article-6d419955b7fe3d379620",
+      "version_id": "version-ac94d396706722ef8618",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국민연금 국내주식 거래증권사 판도 '흔들'…키움·메리츠 최고등급",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451203",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T03:19:41.747985+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
+    {
+      "article_id": "article-411f33112f217f69215f",
+      "version_id": "version-65611f15276216ee06d2",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 하나증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451160",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-24T03:19:41.747985+00:00",
+      "institutions": [
+        "하나증권"
       ]
     },
     {

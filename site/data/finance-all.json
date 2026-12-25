@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-a5784e4abe21ad49ded2",
-  "generated_at": "2026-12-25T03:11:58.193349+00:00",
+  "generation_id": "finance-96f58a2f56569c704488",
+  "generated_at": "2026-12-25T10:39:15.435970+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 345,
+  "count": 346,
   "articles": [
+    {
+      "article_id": "article-b84dfa5ef5ec193f463e",
+      "version_id": "version-e343b3fb685e28e14bb1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451329",
+      "published_date": "2026-12-25",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-25T10:39:15.435970+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
     {
       "article_id": "article-d2b612655b75809e1dbe",
       "version_id": "version-e844f74d5a5b5089e1e1",

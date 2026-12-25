@@ -4183,7 +4183,7 @@
     },
     "issue-7009b09fc1ab02570bea": {
       "metadata_fingerprint": "0e07b8cad7bd8ac21f1244d6f23b90cc0049e04a5250ab63a90dcd5d14da701a",
-      "checked_at": "2026-12-24T03:20:34.948151+00:00",
+      "checked_at": "2026-12-25T03:12:50.465722+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "bd34f2b33b7ac40032ec60c2e9fe2b9bcfbca65e36601ef71199775d877873df",
@@ -4191,7 +4191,7 @@
     },
     "issue-900367af2a61a089cc4d": {
       "metadata_fingerprint": "e6304a96f886b51b5caa25cc9362362eda10e41e128e6a62faa18f178f5b1f12",
-      "checked_at": "2026-12-23T02:31:14.549771+00:00",
+      "checked_at": "2026-12-25T03:12:50.465722+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "44b208b129181f6b67782ad6cc1b7b9f41b25965d6cbf61d57edd22660ecc5f3",
@@ -4199,7 +4199,7 @@
     },
     "issue-aa0836c00db3b864725a": {
       "metadata_fingerprint": "58f2564a16b259ebd544fa26d3a5dde0cc33d94c53c064acdb43f87a22918071",
-      "checked_at": "2026-12-23T02:31:14.549771+00:00",
+      "checked_at": "2026-12-25T03:12:50.465722+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "74616fd5b2ae75d3f028db43a066309dacabb34783c74e9e5b6a6a2a94204309",
@@ -4207,7 +4207,7 @@
     },
     "issue-7ad5495abf4f527eaa65": {
       "metadata_fingerprint": "53ed4a4640c4796a76a04fc0a32a07648ce10027ed2f24f69b299c9e1f50a3e4",
-      "checked_at": "2026-12-24T03:20:34.948151+00:00",
+      "checked_at": "2026-12-25T03:12:50.465722+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "55fe7644de6a9ca4a602e84d272fd1cdd1987197dab090e8650348e7c4f8dc1f",
@@ -4220,11 +4220,19 @@
       "status": "failed",
       "input_fingerprint": "8d87d41329d1e7a9d667c5d9e79da0cb1f67ffec5690eed21b56e47c0866c954",
       "body_hash": "52d1dcfa0eb3371995a49be5d783ad6e7a1babd592c8868440f45e951e4f877c"
+    },
+    "issue-d2b612655b75809e1dbe": {
+      "metadata_fingerprint": "4cc27b39e4ddf4671c9009c9e5741ab5492db3a9877b64ba95aa68cafe9b33cb",
+      "checked_at": "2026-12-25T03:12:50.465722+00:00",
+      "reason_code": "authentication_failed",
+      "status": "failed",
+      "input_fingerprint": "d626e96814912bfc4af65d6f54bedfe92d61807c4018676937724ae619e56609",
+      "body_hash": "230019926ff47cd018e52371b1b32f0f7722023a3b3dcb98ca2bb5e6fea7993a"
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-24T03:20:34.948151+00:00",
-    "completed_at": "2026-12-24T03:20:41.969855+00:00",
+    "attempted_at": "2026-12-25T03:12:50.465722+00:00",
+    "completed_at": "2026-12-25T03:12:58.985071+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,

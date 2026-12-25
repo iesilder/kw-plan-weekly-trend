@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-0edf5477894fc9eea266",
-  "generated_at": "2026-12-24T10:42:59.184260+00:00",
+  "generation_id": "finance-a5784e4abe21ad49ded2",
+  "generated_at": "2026-12-25T03:11:58.193349+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 344,
+  "count": 345,
   "articles": [
     {
       "article_id": "article-d2b612655b75809e1dbe",
@@ -62,6 +62,21 @@
       "published_at": null,
       "source_updated_at": null,
       "fetched_at": "2026-12-24T03:19:41.747985+00:00",
+      "institutions": [
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-8c6e04b790374f3135cc",
+      "version_id": "version-5d61bab0ea6496f323ea",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "금융위원회 인사보도(금정국장)",
+      "source_url": "https://www.fsc.go.kr/no010101/88466",
+      "published_date": "2026-12-24",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-25T03:11:58.193349+00:00",
       "institutions": [
         "금융위원회"
       ]

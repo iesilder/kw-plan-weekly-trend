@@ -3977,7 +3977,7 @@
     },
     "issue-de60dffe14727669f60b": {
       "metadata_fingerprint": "1e42f2014b372d226b1ed835ecfcac80f450a1992c8a5c0a770dcad06513ca86",
-      "checked_at": "2026-12-24T03:20:34.948151+00:00",
+      "checked_at": "2026-12-26T03:07:31.497146+00:00",
       "reason_code": "body_not_found",
       "status": "unavailable"
     },
@@ -4175,7 +4175,7 @@
     },
     "issue-f50a5338960c8d3c3c09": {
       "metadata_fingerprint": "03666537c9bd91e1a9660c602fdb0ca9cf2a15b3d70d406709b5f9d209674342",
-      "checked_at": "2026-12-24T03:20:34.948151+00:00",
+      "checked_at": "2026-12-26T03:07:31.497146+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "f3b2a5f5015acc3a6a69ea703e87194ec9da3f64759454271ce88a47c561c582",
@@ -4183,7 +4183,7 @@
     },
     "issue-7009b09fc1ab02570bea": {
       "metadata_fingerprint": "0e07b8cad7bd8ac21f1244d6f23b90cc0049e04a5250ab63a90dcd5d14da701a",
-      "checked_at": "2026-12-25T03:12:50.465722+00:00",
+      "checked_at": "2026-12-26T03:07:31.497146+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "bd34f2b33b7ac40032ec60c2e9fe2b9bcfbca65e36601ef71199775d877873df",
@@ -4207,7 +4207,7 @@
     },
     "issue-7ad5495abf4f527eaa65": {
       "metadata_fingerprint": "53ed4a4640c4796a76a04fc0a32a07648ce10027ed2f24f69b299c9e1f50a3e4",
-      "checked_at": "2026-12-25T03:12:50.465722+00:00",
+      "checked_at": "2026-12-26T03:07:31.497146+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "55fe7644de6a9ca4a602e84d272fd1cdd1987197dab090e8650348e7c4f8dc1f",
@@ -4223,7 +4223,7 @@
     },
     "issue-d2b612655b75809e1dbe": {
       "metadata_fingerprint": "4cc27b39e4ddf4671c9009c9e5741ab5492db3a9877b64ba95aa68cafe9b33cb",
-      "checked_at": "2026-12-25T03:12:50.465722+00:00",
+      "checked_at": "2026-12-26T03:07:31.497146+00:00",
       "reason_code": "authentication_failed",
       "status": "failed",
       "input_fingerprint": "d626e96814912bfc4af65d6f54bedfe92d61807c4018676937724ae619e56609",
@@ -4231,8 +4231,8 @@
     }
   },
   "last_attempt": {
-    "attempted_at": "2026-12-25T03:12:50.465722+00:00",
-    "completed_at": "2026-12-25T03:12:58.985071+00:00",
+    "attempted_at": "2026-12-26T03:07:31.497146+00:00",
+    "completed_at": "2026-12-26T03:07:39.338498+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,

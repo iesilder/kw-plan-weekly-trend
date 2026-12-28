@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-151e6961f84ec5cebc9e",
-  "generated_at": "2026-12-28T01:10:03.949599+00:00",
+  "generation_id": "finance-9b736498c494bf7f7e7b",
+  "generated_at": "2026-12-28T08:10:55.363949+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 347,
+  "count": 348,
   "articles": [
+    {
+      "article_id": "article-710759626cc1be8a2d52",
+      "version_id": "version-47dd67fc99e598425b8b",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금투협, '넷마블에프앤씨·대양제지공업' K-OTC 신규지정",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451466",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-28T08:10:55.363949+00:00",
+      "institutions": [
+        "금융투자협회"
+      ]
+    },
     {
       "article_id": "article-48f988e5fafea35bf760",
       "version_id": "version-1dfb8d11d7fc94145373",

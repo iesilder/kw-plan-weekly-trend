@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-9b736498c494bf7f7e7b",
-  "generated_at": "2026-12-28T08:10:55.363949+00:00",
+  "generation_id": "finance-9cac450d873143aafda1",
+  "generated_at": "2026-12-28T19:04:46.798666+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 348,
+  "count": 349,
   "articles": [
     {
       "article_id": "article-710759626cc1be8a2d52",
@@ -19,6 +19,21 @@
       "fetched_at": "2026-12-28T08:10:55.363949+00:00",
       "institutions": [
         "금융투자협회"
+      ]
+    },
+    {
+      "article_id": "article-6c37b24a95f6a13d617c",
+      "version_id": "version-7b1da47a4eb62b99121c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "교보증권도 해킹 피해…고객·임직원 992명 개인정보 유출",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451536",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-28T19:04:46.798666+00:00",
+      "institutions": [
+        "교보증권"
       ]
     },
     {

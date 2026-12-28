@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-9898e0e04c00ba24e954",
-  "generated_at": "2026-12-28T08:17:37.390509+00:00",
+  "generation_id": "live-5df56c7e8fb09330d6b3",
+  "generated_at": "2026-12-28T19:04:46.798666+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "unavailable": 2,
-    "pending": 0,
-    "completed": 46,
     "not_applicable": 13,
+    "completed": 46,
     "failed": 18,
+    "unavailable": 2,
+    "pending": 1,
     "stale": 0,
-    "eligible": 66
+    "eligible": 67
   },
   "last_attempt": {
     "attempted_at": "2026-12-28T08:17:02.999365+00:00",
@@ -28,6 +28,22 @@
     "http_status": 401
   },
   "items": {
+    "issue-6c37b24a95f6a13d617c": {
+      "status": "pending",
+      "reason_code": null,
+      "evidence_ids": [
+        "version-7b1da47a4eb62b99121c"
+      ],
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451536",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "input_fingerprint": null,
+      "result_fingerprint": null,
+      "analyzed_at": null,
+      "body_hash": null,
+      "body_fetched_at": null,
+      "truncated": false,
+      "result": null
+    },
     "issue-d2b612655b75809e1dbe": {
       "status": "failed",
       "reason_code": "authentication_failed",

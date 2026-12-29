@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-92c9d016cd21e6b731b3",
-  "generated_at": "2026-12-29T02:28:15.407507+00:00",
+  "generation_id": "live-6b9f916645fdd48d973c",
+  "generated_at": "2026-12-29T11:02:10.134332+00:00",
   "registry": {
     "status": "success",
-    "last_attempt_at": "2026-12-29T02:28:15.407507+00:00",
-    "last_success_at": "2026-12-29T02:28:15.407507+00:00",
+    "last_attempt_at": "2026-12-29T11:02:10.134332+00:00",
+    "last_success_at": "2026-12-29T11:02:10.134332+00:00",
     "error_code": null
   },
   "last_collection": {
     "mode": "daily",
-    "started_at": "2026-12-29T02:28:15.407507+00:00",
-    "completed_at": "2026-12-29T02:28:15.407507+00:00",
+    "started_at": "2026-12-29T11:02:10.134332+00:00",
+    "completed_at": "2026-12-29T11:02:10.134332+00:00",
     "status": "success",
     "request_url": null,
     "error_code": null
@@ -36,7 +36,7 @@
       "source_url": "https://github.com/iesilder/kw-plan-weekly-trend/issues/10",
       "enabled": true,
       "state": "active",
-      "last_collected_at": "2026-12-29T02:28:15.407507+00:00",
+      "last_collected_at": "2026-12-29T11:02:10.134332+00:00",
       "collection_status": "success",
       "match_count": 5,
       "matches": [

@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-c476dca360ca351970ac",
-  "generated_at": "2026-12-29T02:28:15.407507+00:00",
+  "generation_id": "finance-59f2ed31dc227267081c",
+  "generated_at": "2026-12-29T11:02:10.134332+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 353,
+  "count": 357,
   "articles": [
+    {
+      "article_id": "article-45376ba7430e46317db1",
+      "version_id": "version-219917a101cbc403d597",
+      "source_id": "newswire-securities",
+      "source_name": "뉴스와이어(보도자료) · 증권",
+      "title": "신한투자증권 인사",
+      "source_url": "https://www.newswire.co.kr/newsRead.php?no=1050446",
+      "published_date": null,
+      "published_at": "2026-12-29T05:20:01.000000+00:00",
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T11:02:10.134332+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
     {
       "article_id": "article-bdd9374a1bc4c13c661e",
       "version_id": "version-1eca6a19534ca994be42",
@@ -19,6 +34,51 @@
       "fetched_at": "2026-12-29T02:28:15.407507+00:00",
       "institutions": [
         "금융정보분석원"
+      ]
+    },
+    {
+      "article_id": "article-afae387d302e1e238a6e",
+      "version_id": "version-998bb98b14420cd6a83d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 신한투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451734",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T11:02:10.134332+00:00",
+      "institutions": [
+        "신한투자증권"
+      ]
+    },
+    {
+      "article_id": "article-9d6705507a0e821f6119",
+      "version_id": "version-1cd9c1123f602f78a2e3",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] KB증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451775",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T11:02:10.134332+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-95e25b41d8ed1c469487",
+      "version_id": "version-d80623bb88d8db2f6df2",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "김용범號에 밀린다던 금융위…되레 힘 싣는 속내는",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451728",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T11:02:10.134332+00:00",
+      "institutions": [
+        "금융위원회"
       ]
     },
     {

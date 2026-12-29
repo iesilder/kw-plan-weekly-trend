@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-6b9f916645fdd48d973c",
-  "generated_at": "2026-12-29T11:02:10.134332+00:00",
+  "generation_id": "live-29ce881969096926d854",
+  "generated_at": "2026-12-29T18:53:29.580211+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
@@ -9,10 +9,10 @@
   "counts": {
     "failed": 19,
     "stale": 0,
+    "pending": 0,
+    "completed": 46,
     "unavailable": 2,
     "not_applicable": 13,
-    "completed": 46,
-    "pending": 0,
     "eligible": 67
   },
   "last_attempt": {

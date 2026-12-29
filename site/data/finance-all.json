@@ -1,11 +1,56 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-9cac450d873143aafda1",
-  "generated_at": "2026-12-28T19:04:46.798666+00:00",
+  "generation_id": "finance-c476dca360ca351970ac",
+  "generated_at": "2026-12-29T02:28:15.407507+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 349,
+  "count": 353,
   "articles": [
+    {
+      "article_id": "article-bdd9374a1bc4c13c661e",
+      "version_id": "version-1eca6a19534ca994be42",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "자금세탁방지 주요 제재 사례 100選을 정리한 「제재사례집」을 발간·배포합니다. - FIU,「자금세탁방지 제재사례집」발간·배포",
+      "source_url": "https://www.fsc.go.kr/no010101/88480",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T02:28:15.407507+00:00",
+      "institutions": [
+        "금융정보분석원"
+      ]
+    },
+    {
+      "article_id": "article-0aec80e670cdba399e84",
+      "version_id": "version-fa29306852ba5d96fbc8",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "HSBC \"韓 기업, 관세부담 글로벌 평균 웃돌아…무역성장엔 낙관\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451670",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T02:28:15.407507+00:00",
+      "institutions": [
+        "HSBC"
+      ]
+    },
+    {
+      "article_id": "article-9c05cfe82b127251eb70",
+      "version_id": "version-2a3cf6bfb51552dd166d",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "불법 가상자산 취급업자(특금법상 미신고 가상자산사업자)에 대한 수사의뢰(DAXA, 9건) 및 접속차단(9건) 요청",
+      "source_url": "https://www.fsc.go.kr/no010101/88475",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T02:28:15.407507+00:00",
+      "institutions": [
+        "디지털자산거래소 공동협의체"
+      ]
+    },
     {
       "article_id": "article-710759626cc1be8a2d52",
       "version_id": "version-47dd67fc99e598425b8b",
@@ -49,6 +94,21 @@
       "fetched_at": "2026-12-28T01:10:03.949599+00:00",
       "institutions": [
         "JP모건"
+      ]
+    },
+    {
+      "article_id": "article-41534a09dba133998359",
+      "version_id": "version-5b5c08ee79648c71f627",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "신임 금융감독원 부원장 임명",
+      "source_url": "https://www.fsc.go.kr/no010101/88469",
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-29T02:28:15.407507+00:00",
+      "institutions": [
+        "금융감독원"
       ]
     },
     {

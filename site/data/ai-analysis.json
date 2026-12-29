@@ -1,35 +1,35 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-5df56c7e8fb09330d6b3",
-  "generated_at": "2026-12-28T19:04:46.798666+00:00",
+  "generation_id": "live-92c9d016cd21e6b731b3",
+  "generated_at": "2026-12-29T02:29:27.432078+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",
   "policy_version": "public-metadata-inference-v2",
   "auto_analysis_enabled": true,
   "last_attempt": {
-    "attempted_at": "2026-12-28T08:17:02.936266+00:00",
-    "completed_at": "2026-12-28T08:17:02.986950+00:00",
+    "attempted_at": "2026-12-29T02:29:27.392692+00:00",
+    "completed_at": "2026-12-29T02:29:27.422900+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,
-    "eligible_count": 66,
+    "eligible_count": 67,
     "completed_count": 0,
     "cached_count": 56,
-    "failed_count": 7,
+    "failed_count": 8,
     "http_status": 401
   },
   "counts": {
     "blocked": 13,
     "completed": 56,
     "stale": 0,
-    "failed": 10,
-    "not_analyzed": 1,
+    "failed": 11,
+    "not_analyzed": 0,
     "eligible": 67
   },
   "items": {
     "issue-6c37b24a95f6a13d617c": {
-      "status": "not_analyzed",
+      "status": "failed",
       "reason_code": null,
       "input_fingerprint": "8d8001e4cbc008ad75b3094fbda513d2f14a45654ae9260d4c2332f64a83dc54",
       "input_evidence_ids": [
@@ -37,7 +37,7 @@
       ],
       "result_fingerprint": null,
       "analyzed_at": null,
-      "error_code": null,
+      "error_code": "authentication_failed",
       "result": null
     },
     "issue-d2b612655b75809e1dbe": {

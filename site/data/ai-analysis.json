@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-92095ea10f49e02c0d99",
-  "generated_at": "2026-12-30T07:58:03.151128+00:00",
+  "generation_id": "live-8feb79443b64df2f4774",
+  "generated_at": "2026-12-30T16:09:26.016408+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "metadata-review-v2",

@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-59f2ed31dc227267081c",
-  "generated_at": "2026-12-29T11:02:10.134332+00:00",
+  "generation_id": "finance-bb0586eed176699fc97a",
+  "generated_at": "2026-12-30T00:43:19.978342+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 357,
+  "count": 358,
   "articles": [
+    {
+      "article_id": "article-49f333531575f0ba1dba",
+      "version_id": "version-36db920d272c7b2ee0bb",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[2027 증시전망] 하나證 김두언 \"연준 조기 피벗 땐 전고점 도전도\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451820",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T00:43:19.978342+00:00",
+      "institutions": [
+        "하나증권"
+      ]
+    },
     {
       "article_id": "article-45376ba7430e46317db1",
       "version_id": "version-219917a101cbc403d597",

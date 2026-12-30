@@ -1,11 +1,102 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-bb0586eed176699fc97a",
-  "generated_at": "2026-12-30T00:43:19.978342+00:00",
+  "generation_id": "finance-2ad293089e5e1c2d77c8",
+  "generated_at": "2026-12-30T07:57:13.941015+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 358,
+  "count": 371,
   "articles": [
+    {
+      "article_id": "article-d9e81136311f0e88105c",
+      "version_id": "version-49006d2185dae8977e5d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "코스피, 새해 첫거래일 1월4일 오전 10시 개장…NXT도 프리마켓 미운영",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451856",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "넥스트레이드"
+      ]
+    },
+    {
+      "article_id": "article-d79c16a7ba67344f82d3",
+      "version_id": "version-33e5d87123bdbf15323f",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "국민연금, 외환운용·채권 등 기금운용 전문가 20명 모집",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451953",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "국민연금공단"
+      ]
+    },
+    {
+      "article_id": "article-8e7345d741c8b42d4ef1",
+      "version_id": "version-6b9fef1463eb9d57779c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 교보증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451908",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "교보증권"
+      ]
+    },
+    {
+      "article_id": "article-7c2d1712964dca9313a6",
+      "version_id": "version-66219eea0893eb4be14c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "금감원 첫 출근한 안창국 \"금융위와 엇박 해소하겠다\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451848",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "금융감독원",
+        "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-725c38f3fd87e6df8f72",
+      "version_id": "version-431926d72ff4e8ecbfb6",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "DB증권, 각자대표 체제 추진…최종천 신임 부사장 선임",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451920",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "DB증권"
+      ]
+    },
+    {
+      "article_id": "article-6b9c43358d88cf856114",
+      "version_id": "version-e14c92c0d3fefdd6110e",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "공정위, 네이버페이·업비트 결합금지…1위 뭉치면 경쟁사 밀려난다",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451905",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "업비트"
+      ]
+    },
     {
       "article_id": "article-49f333531575f0ba1dba",
       "version_id": "version-36db920d272c7b2ee0bb",
@@ -22,6 +113,67 @@
       ]
     },
     {
+      "article_id": "article-3c74aa04175b9cb42e6e",
+      "version_id": "version-d8e6e2595fa700bc0936",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] DB증권·DB자산운용",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451921",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "DB증권",
+        "DB자산운용"
+      ]
+    },
+    {
+      "article_id": "article-30d4f05dc68b3c0825b3",
+      "version_id": "version-3fedea5e1e7ea17bcb09",
+      "source_id": "einfomax-s1n7",
+      "source_name": "연합인포맥스(기사) · IB·기업",
+      "title": "정보 유출·먹통에 '책임 없다'…네이버·카카오페이 약관 제동",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451901",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "카카오페이"
+      ]
+    },
+    {
+      "article_id": "article-25671dc9a37196418666",
+      "version_id": "version-3bfd4b329cb3f1e814d6",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] iM증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451847",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "iM증권"
+      ]
+    },
+    {
+      "article_id": "article-0a1459efb4afa53f8312",
+      "version_id": "version-1fa8dc981bf78439197c",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "iM증권, 디지털 관련 조직 확대 개편…마케팅본부는 WM본부에 통합",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451858",
+      "published_date": "2026-12-30",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "iM증권"
+      ]
+    },
+    {
       "article_id": "article-45376ba7430e46317db1",
       "version_id": "version-219917a101cbc403d597",
       "source_id": "newswire-securities",
@@ -34,6 +186,21 @@
       "fetched_at": "2026-12-29T11:02:10.134332+00:00",
       "institutions": [
         "신한투자증권"
+      ]
+    },
+    {
+      "article_id": "article-fb1511c1fdb9f9fb15aa",
+      "version_id": "version-ec743177b8a3b101b43d",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "이억원 금융위원장, ‘서민금융’ 민생대책을 알리고, 현장에서 듣는다.",
+      "source_url": "https://www.fsc.go.kr/no010101/88489",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "금융위원회"
       ]
     },
     {
@@ -94,6 +261,36 @@
       "fetched_at": "2026-12-29T11:02:10.134332+00:00",
       "institutions": [
         "금융위원회"
+      ]
+    },
+    {
+      "article_id": "article-1ebc128279e80242916e",
+      "version_id": "version-6af4d50364e84f0c79f1",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "상호저축은행 구조조정 특별계정 1년 연장으로 예금보험기금의 건전성을 높이겠습니다. ｢예금자보호법｣ 개정안 국회 본회의 통과",
+      "source_url": "https://www.fsc.go.kr/no010101/88488",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "상호저축은행"
+      ]
+    },
+    {
+      "article_id": "article-1863924f2173782d82c0",
+      "version_id": "version-d3c7a32f14aee172596d",
+      "source_id": "fsc-press-releases",
+      "source_name": "금융위원회 · 보도자료",
+      "title": "국민성장펀드가 우주항공산업과 양자산업까지 지원을 확대합니다. - 「한국산업은행법 시행령」개정안 국무회의 의결",
+      "source_url": "https://www.fsc.go.kr/no010101/88485",
+      "published_date": "2026-12-29",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-30T07:57:13.941015+00:00",
+      "institutions": [
+        "한국산업은행"
       ]
     },
     {

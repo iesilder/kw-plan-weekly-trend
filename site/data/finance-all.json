@@ -1,11 +1,26 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-24d8b7252a99f9a3dd2a",
-  "generated_at": "2026-12-31T02:46:32.915154+00:00",
+  "generation_id": "finance-d650284ea5fa92222441",
+  "generated_at": "2026-12-31T11:01:38.070219+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 375,
+  "count": 377,
   "articles": [
+    {
+      "article_id": "article-92dadbdc760eba0cf9e7",
+      "version_id": "version-f911346714500c09c0b9",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 한양증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452103",
+      "published_date": "2026-12-31",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-31T11:01:38.070219+00:00",
+      "institutions": [
+        "한양증권"
+      ]
+    },
     {
       "article_id": "article-745624a7ae28b88ad102",
       "version_id": "version-ddd6213c98bb55cb4352",
@@ -19,6 +34,21 @@
       "fetched_at": "2026-12-31T02:46:32.915154+00:00",
       "institutions": [
         "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-6a8891797d2164758866",
+      "version_id": "version-6dcb7c15326e805762b1",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[인사] 우리투자증권",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452140",
+      "published_date": "2026-12-31",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-31T11:01:38.070219+00:00",
+      "institutions": [
+        "우리투자증권"
       ]
     },
     {

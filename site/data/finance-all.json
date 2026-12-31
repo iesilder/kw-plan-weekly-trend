@@ -1,11 +1,71 @@
 {
   "schema_version": "1.0",
-  "generation_id": "finance-2ad293089e5e1c2d77c8",
-  "generated_at": "2026-12-30T07:57:13.941015+00:00",
+  "generation_id": "finance-24d8b7252a99f9a3dd2a",
+  "generated_at": "2026-12-31T02:46:32.915154+00:00",
   "is_demo": false,
   "match_basis": "title_institution_name",
-  "count": 371,
+  "count": 375,
   "articles": [
+    {
+      "article_id": "article-745624a7ae28b88ad102",
+      "version_id": "version-ddd6213c98bb55cb4352",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[2026 리그테이블-채권인수] KB證에 내줬던 정상 되찾은 한국투자證",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452044",
+      "published_date": "2026-12-31",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-31T02:46:32.915154+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-6026cc068ea28c1be531",
+      "version_id": "version-1fd7751fd68453d0c88d",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[2026 리그테이블-IPO주관] 삼성증권, 사상 첫 1위…미래에셋·NH투자 추격",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452040",
+      "published_date": "2026-12-31",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-31T02:46:32.915154+00:00",
+      "institutions": [
+        "삼성증권"
+      ]
+    },
+    {
+      "article_id": "article-3d30d19fb8da417645b9",
+      "version_id": "version-fffa8de489f1d62d7d49",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[2026 리그테이블-채권주관] KB證, 올해도 빛난 일반회사채 저력",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452043",
+      "published_date": "2026-12-31",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-31T02:46:32.915154+00:00",
+      "institutions": [
+        "KB증권"
+      ]
+    },
+    {
+      "article_id": "article-26c9aa7c9ae986295b1d",
+      "version_id": "version-8879d72edd6463485737",
+      "source_id": "einfomax-s1n2",
+      "source_name": "연합인포맥스(기사) · 증권",
+      "title": "[2027 신년사] 황성엽 금투협회장 \"'줄탁동시' 자세로 문제 해결하는 엔진 될 것\"",
+      "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452079",
+      "published_date": "2026-12-31",
+      "published_at": null,
+      "source_updated_at": null,
+      "fetched_at": "2026-12-31T02:46:32.915154+00:00",
+      "institutions": [
+        "금융투자협회"
+      ]
+    },
     {
       "article_id": "article-d9e81136311f0e88105c",
       "version_id": "version-49006d2185dae8977e5d",

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "generation_id": "live-b475237b310b18387d63",
-  "generated_at": "2026-12-30T22:09:51.683990+00:00",
+  "generation_id": "live-84d410d62e1fad3333e0",
+  "generated_at": "2026-12-31T02:52:23.679059+00:00",
   "provider": "google_gemini",
   "model": "gemini-3.5-flash-lite",
   "prompt_version": "article-bullets-v1",
   "auto_analysis_enabled": true,
   "counts": {
-    "stale": 0,
-    "completed": 46,
-    "failed": 19,
-    "not_applicable": 13,
-    "unavailable": 2,
+    "unavailable": 1,
+    "failed": 20,
     "pending": 0,
+    "completed": 46,
+    "not_applicable": 13,
+    "stale": 0,
     "eligible": 67
   },
   "last_attempt": {
-    "attempted_at": "2026-12-30T07:58:03.157227+00:00",
-    "completed_at": "2026-12-30T07:58:11.376817+00:00",
+    "attempted_at": "2026-12-31T02:52:17.016788+00:00",
+    "completed_at": "2026-12-31T02:52:23.667389+00:00",
     "status": "failed",
     "error_code": "authentication_failed",
     "request_count": 1,
@@ -93,8 +93,8 @@
       "result": null
     },
     "issue-aa0836c00db3b864725a": {
-      "status": "unavailable",
-      "reason_code": "network_error",
+      "status": "failed",
+      "reason_code": "authentication_failed",
       "evidence_ids": [
         "version-d8c4f6e0fc11d2db1274"
       ],

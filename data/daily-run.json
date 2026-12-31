@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "date_kst": "2026-12-30",
-  "started_at": "2026-12-30T07:57:13.941015+00:00",
-  "completed_at": "2026-12-30T07:58:15.346715+00:00",
+  "date_kst": "2026-12-31",
+  "started_at": "2026-12-31T02:46:32.915154+00:00",
+  "completed_at": "2026-12-31T02:52:28.179956+00:00",
   "status": "partial_success",
   "stages": {
     "collection": {
-      "status": "success",
+      "status": "partial_success",
       "error_code": null
     },
     "titles": {
